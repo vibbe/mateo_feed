@@ -1,0 +1,170 @@
+{
+ "id": 496,
+ "name": "Tegs central",
+ "type": "school",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sojakorv med mos och tillbehör",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Julkorv med potatismos och tillbehör",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding med tillbehör",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304217036,
+       "meals_id": 713602458,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304217037,
+       "meals_id": 713602458,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304217038,
+       "meals_id": 713602461,
+       "name": "Ägg"
+      },
+      {
+       "id": 304217039,
+       "meals_id": 713602461,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord vegetariskt med tillbehör och julmust",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Julbord med tillbehör och julmust",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Smått och gott",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304217040,
+       "meals_id": 713602479,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304217041,
+       "meals_id": 713602479,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Smått och gott",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304217042,
+       "meals_id": 713602480,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 304217043,
+       "meals_id": 713602480,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304217044,
+       "meals_id": 713602480,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med mjukt bröd julskinka",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Clementin",
+     "type": "Extra",
+     "allergens": [
+      {
+       "id": 304217045,
+       "meals_id": 713602490,
+       "name": "Ägg"
+      },
+      {
+       "id": 304217046,
+       "meals_id": 713602490,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": 456,
+ "name": "Haga förskola",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk grekisk pytt i panna",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304218072,
+       "meals_id": 713604429,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 304218073,
+       "meals_id": 713604429,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304218074,
+       "meals_id": 713604429,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304218075,
+       "meals_id": 713604429,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingbiffar serveras med potatis och sås",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetariska biffar serveras med potatis och sås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304218076,
+       "meals_id": 713604436,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Asiatisk fisk med smak av mango serveras med ris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304218077,
+       "meals_id": 713604442,
+       "name": "Fisk"
+      },
+      {
+       "id": 304218078,
+       "meals_id": 713604442,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt serveras med, julskinka och tunnbröd",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304218079,
+       "meals_id": 713604449,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304218080,
+       "meals_id": 713604452,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  }
+ ]
+}

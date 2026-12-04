@@ -1,0 +1,231 @@
+{
+ "id": 331,
+ "name": "Skärgårdsholken",
+ "type": "school",
+ "organization": "Vaxholm",
+ "organizationSlug": "vaxholm",
+ "county": "Stockholms län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Basilika- och parmesansås serveras med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 304205116,
+       "meals_id": 713583763,
+       "name": "Vete"
+      },
+      {
+       "id": 304205117,
+       "meals_id": 713583763,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304205118,
+       "meals_id": 713583763,
+       "name": "Ägg"
+      },
+      {
+       "id": 304205119,
+       "meals_id": 713583763,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125394097,
+       "meals_id": 713583763,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      },
+      {
+       "id": 125394098,
+       "meals_id": 713583763,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgratäng med vitvinssås serveras med kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 304205132,
+       "meals_id": 713583775,
+       "name": "Fisk"
+      },
+      {
+       "id": 304205133,
+       "meals_id": 713583775,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304205134,
+       "meals_id": 713583775,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125394101,
+       "meals_id": 713583775,
+       "name": "Fisk",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Broccolisoppa serveras med nybakat bröd",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 304205151,
+       "meals_id": 713583793,
+       "name": "Vete"
+      },
+      {
+       "id": 304205152,
+       "meals_id": 713583793,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304205153,
+       "meals_id": 713583793,
+       "name": "Havre"
+      },
+      {
+       "id": 304205154,
+       "meals_id": 713583793,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304205155,
+       "meals_id": 713583793,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304205156,
+       "meals_id": 713583793,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125394103,
+       "meals_id": 713583793,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 125394104,
+       "meals_id": 713583793,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "NOBEL: Stekt kycklinglårfile med potatisgratäng och bearnaisesås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 304205175,
+       "meals_id": 713583816,
+       "name": "Selleri"
+      },
+      {
+       "id": 304205176,
+       "meals_id": 713583816,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304205177,
+       "meals_id": 713583816,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125394109,
+       "meals_id": 713583816,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "pytt i panna med rödbetor",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 304205191,
+       "meals_id": 713583833,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125394112,
+       "meals_id": 713583833,
+       "name": "Potatis",
+       "color": "yellow",
+       "icon": null
+      },
+      {
+       "id": 125394113,
+       "meals_id": 713583833,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

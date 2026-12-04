@@ -1,0 +1,176 @@
+{
+ "id": 516,
+ "name": "Marieberg",
+ "type": "school",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Morotsbollar i ugn, pasta, varm majs",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar, pasta, ketchup",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Nudelwok med äggnudlar och sojafärs, tai grönsaker, sweet chilisås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304222671,
+       "meals_id": 713609161,
+       "name": "Ägg"
+      },
+      {
+       "id": 304222672,
+       "meals_id": 713609161,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304222673,
+       "meals_id": 713609161,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kryddiga falafelbiffar , bulgur, dressing",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig sojagryta med grönsaker",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304222674,
+       "meals_id": 713609167,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 304222675,
+       "meals_id": 713609167,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklinggryta med kokos och sweet chili, jasminris / havreris, wokgrönsaker, sweet chilisås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304222676,
+       "meals_id": 713609170,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk schnitzel",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304222677,
+       "meals_id": 713609173,
+       "name": "Vete"
+      },
+      {
+       "id": 304222678,
+       "meals_id": 713609173,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ostpanerad kycklingschnitzel / kycklingspannbiffar , pommes, bearnaisesås, ketchup",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304222679,
+       "meals_id": 713609175,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304222680,
+       "meals_id": 713609175,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304222681,
+       "meals_id": 713609175,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Soppa",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt, kanelbulle, skinka, socker & kanel, apelsin",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304222682,
+       "meals_id": 713609180,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  }
+ ]
+}

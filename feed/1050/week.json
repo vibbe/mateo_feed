@@ -1,0 +1,182 @@
+{
+ "id": 1050,
+ "name": "Derome skola",
+ "type": "school",
+ "organization": "Varberg",
+ "organizationSlug": "varberg",
+ "county": "Hallands län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med köttfärssås",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394831,
+       "meals_id": 713586678,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk färssås",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394832,
+       "meals_id": 713586685,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": "LOVDAG. Inga utskick.",
+   "meals": [
+    {
+     "name": "Kockens val (lovdag)",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394833,
+       "meals_id": 713586705,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgryta med tomat och kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394834,
+       "meals_id": 713586723,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Linsgryta",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394835,
+       "meals_id": 713586728,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": "Nobeldagen. Ni ordnar dessert",
+   "meals": [
+    {
+     "name": "Stekt kyckling med klyftpotatis och varm sås",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394836,
+       "meals_id": 713586739,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Vegetariska biffar",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394837,
+       "meals_id": 713586742,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Högsbosoppa med husets bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394838,
+       "meals_id": 713586756,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk ärtsoppa",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125394839,
+       "meals_id": 713586763,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

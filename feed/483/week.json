@@ -1,0 +1,133 @@
+{
+ "id": 483,
+ "name": "Myrstacken",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar och makaroner, sås",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fisk med kokosmjölk",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304224257,
+       "meals_id": 713609979,
+       "name": "Fisk"
+      },
+      {
+       "id": 304224258,
+       "meals_id": 713609979,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingsoppa med linser",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304224259,
+       "meals_id": 713609980,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304224260,
+       "meals_id": 713609980,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Parisare med bröd och potatismos",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kebabjärpar på kyckling och bulgur",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304224261,
+       "meals_id": 713609982,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 304224262,
+       "meals_id": 713609982,
+       "name": "Ägg"
+      },
+      {
+       "id": 304224263,
+       "meals_id": 713609982,
+       "name": "Senap"
+      },
+      {
+       "id": 304224264,
+       "meals_id": 713609982,
+       "name": "Havre"
+      },
+      {
+       "id": 304224265,
+       "meals_id": 713609982,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304224266,
+       "meals_id": 713609982,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  }
+ ]
+}

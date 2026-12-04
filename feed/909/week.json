@@ -1,0 +1,230 @@
+{
+ "id": 909,
+ "name": "Grisbacka tillagning",
+ "type": "school",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "vegsås",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och skinksås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304225206,
+       "meals_id": 713610301,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304225207,
+       "meals_id": 713610301,
+       "name": "Vete"
+      },
+      {
+       "id": 304225208,
+       "meals_id": 713610301,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304225209,
+       "meals_id": 713610301,
+       "name": "Senap"
+      },
+      {
+       "id": 304225210,
+       "meals_id": 713610301,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Spenatsoppa",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304225211,
+       "meals_id": 713610302,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304225212,
+       "meals_id": 713610302,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatis och purjolökssoppa",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304225213,
+       "meals_id": 713610303,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304225214,
+       "meals_id": 713610303,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rotfruktsmedaljong",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304225215,
+       "meals_id": 713610304,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Cornflakesfisk med kokt potatis, vitlökssås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304225216,
+       "meals_id": 713610305,
+       "name": "Fisk"
+      },
+      {
+       "id": 304225217,
+       "meals_id": 713610305,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "quornfile",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304225218,
+       "meals_id": 713610306,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklingpannbiff, klyftpotatis bearnaise",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304225219,
+       "meals_id": 713610307,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304225220,
+       "meals_id": 713610307,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Nobellunch",
+     "type": "Extra",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med sojafärssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304225221,
+       "meals_id": 713610309,
+       "name": "Vete"
+      },
+      {
+       "id": 304225222,
+       "meals_id": 713610309,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304225223,
+       "meals_id": 713610309,
+       "name": "Senap"
+      },
+      {
+       "id": 304225224,
+       "meals_id": 713610309,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 304225225,
+       "meals_id": 713610309,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "pasta med köttfärssås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304225226,
+       "meals_id": 713610310,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  }
+ ]
+}

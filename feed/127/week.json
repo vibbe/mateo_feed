@@ -1,0 +1,203 @@
+{
+ "id": 127,
+ "name": "Almåsskolan",
+ "type": "school",
+ "organization": "Mölndal - Skola och förskola",
+ "organizationSlug": "molndal",
+ "county": "Västra Götalands län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttfärssås och spaghetti",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393201,
+       "meals_id": 713580084,
+       "name": "Nötkött ",
+       "color": "red",
+       "icon": "meat"
+      },
+      {
+       "id": 125393202,
+       "meals_id": 713580084,
+       "name": "Klimartsmart",
+       "color": "light-green",
+       "icon": "climate"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk Bolognese med spaghetti",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393205,
+       "meals_id": 713580091,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding och potatisbullar med tillbehör",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393212,
+       "meals_id": 713580116,
+       "name": "Fläskkött",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Morotsbiffar med bulgur och vitlökssås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393216,
+       "meals_id": 713580121,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ost och broccolisoppa serveras med mjukt bröd och färskost",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393224,
+       "meals_id": 713580139,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 125393225,
+       "meals_id": 713580139,
+       "name": "Soppa",
+       "color": "amber",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Fried rice",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393227,
+       "meals_id": 713580149,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": "Nobeldagen",
+   "meals": [
+    {
+     "name": "Stekt kycklinglårfilé, rostad potatis och bearnaises",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393232,
+       "meals_id": 713580161,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Zucchinibiffar med rostad potatis och bearnaisesås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": "Lucia",
+   "meals": [
+    {
+     "name": "Risgrynsgröt, mjukt bröd, julskinka, clementin",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393236,
+       "meals_id": 713580176,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 125393237,
+       "meals_id": 713580176,
+       "name": "Chark",
+       "color": "deep-orange",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Kökets val av vegetarisk",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125393240,
+       "meals_id": 713580182,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

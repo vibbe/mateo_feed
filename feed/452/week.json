@@ -1,0 +1,143 @@
+{
+ "id": 452,
+ "name": "Eriksdal förskola",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304217532,
+       "meals_id": 713603279,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304217533,
+       "meals_id": 713603279,
+       "name": "Ägg"
+      },
+      {
+       "id": 304217534,
+       "meals_id": 713603279,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Apelsin och chilibakad fisk med kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304217535,
+       "meals_id": 713603285,
+       "name": "Fisk"
+      },
+      {
+       "id": 304217536,
+       "meals_id": 713603285,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304217537,
+       "meals_id": 713603285,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304217538,
+       "meals_id": 713603293,
+       "name": "Fisk"
+      },
+      {
+       "id": 304217539,
+       "meals_id": 713603293,
+       "name": "Senap"
+      },
+      {
+       "id": 304217540,
+       "meals_id": 713603293,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304217541,
+       "meals_id": 713603293,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304217542,
+       "meals_id": 713603293,
+       "name": "Ägg"
+      },
+      {
+       "id": 304217543,
+       "meals_id": 713603293,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": 454,
+ "name": "Glaciären",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Nudel wok/gryta",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304217979,
+       "meals_id": 713604124,
+       "name": "Ägg"
+      },
+      {
+       "id": 304217980,
+       "meals_id": 713604124,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304217981,
+       "meals_id": 713604124,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fisknuggets, potatis kallsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304217982,
+       "meals_id": 713604133,
+       "name": "Vete"
+      },
+      {
+       "id": 304217983,
+       "meals_id": 713604133,
+       "name": "Fisk"
+      },
+      {
+       "id": 304217984,
+       "meals_id": 713604133,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Soppa, mjukt bröd pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304217985,
+       "meals_id": 713604139,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 304217986,
+       "meals_id": 713604139,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kebabgryta, ris",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  }
+ ]
+}

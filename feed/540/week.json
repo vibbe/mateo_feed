@@ -1,0 +1,243 @@
+{
+ "id": 540,
+ "name": "Rödäng",
+ "type": "school",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "week": {
+  "from": "2026-12-07",
+  "to": "2026-12-11"
+ },
+ "fetched": "2026-12-04T10:47:05+00:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Grönsaksbiff med brunsås kokt potatis",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kycklingpannbiff med brunsås kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304213308,
+       "meals_id": 713596009,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med pastasås vegonara",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304213309,
+       "meals_id": 713596021,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 304213310,
+       "meals_id": 713596021,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304213311,
+       "meals_id": 713596021,
+       "name": "Vete"
+      },
+      {
+       "id": 304213312,
+       "meals_id": 713596021,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304213313,
+       "meals_id": 713596021,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och skinksås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304213314,
+       "meals_id": 713596023,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304213315,
+       "meals_id": 713596023,
+       "name": "Vete"
+      },
+      {
+       "id": 304213316,
+       "meals_id": 713596023,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304213317,
+       "meals_id": 713596023,
+       "name": "Senap"
+      },
+      {
+       "id": 304213318,
+       "meals_id": 713596023,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Apelsin- och chilibakad broccoli med pannoumi och kokt potatis",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304213319,
+       "meals_id": 713596039,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Apelsin- och chilibakad fisk med kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304213320,
+       "meals_id": 713596044,
+       "name": "Fisk"
+      },
+      {
+       "id": 304213321,
+       "meals_id": 713596044,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig tomatsoppa med mjukt bröd och pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 304213322,
+       "meals_id": 713596055,
+       "name": "Mjölk"
+      },
+      {
+       "id": 304213323,
+       "meals_id": 713596055,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304213324,
+       "meals_id": 713596055,
+       "name": "Senap"
+      },
+      {
+       "id": 304213325,
+       "meals_id": 713596055,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304213326,
+       "meals_id": 713596061,
+       "name": "Vete"
+      },
+      {
+       "id": 304213327,
+       "meals_id": 713596061,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 304213328,
+       "meals_id": 713596061,
+       "name": "Råg"
+      },
+      {
+       "id": 304213329,
+       "meals_id": 713596061,
+       "name": "Korn"
+      },
+      {
+       "id": 304213330,
+       "meals_id": 713596061,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Linsgryta med havreris",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Chili con carne med havreris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 304213331,
+       "meals_id": 713596077,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 304213332,
+       "meals_id": 713596077,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  }
+ ]
+}
