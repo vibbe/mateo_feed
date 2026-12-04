@@ -2,10 +2,21 @@ name: Build menu feed
 
 on:
   schedule:
-    # Fridays 17:00 UTC = 18:00 Swedish winter time / 19:00 summer time.
-    # Fetches the coming week's menus and refreshes the unit list once a week, at a fixed time.
+    # Weekly, Fridays 17:00 UTC = 18:00 Swedish winter time / 19:00 summer time.
+    # The only run that calls Mateo's API: fetches the coming week's menus
+    # (plus yesterday/weekend for the 3-day feed) and refreshes the unit list.
     - cron: "0 17 * * 5"
+    # Daily, 23:05 UTC = 00:05 / 01:05 Swedish time.
+    # Rebuilds only the 3-day feeds (yesterday, today, tomorrow) from the stored data.
+    # Makes no API requests.
+    - cron: "5 23 * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = fetch from the API (weekly run), daily = rebuild 3-day feeds only"
+        type: choice
+        options: [full, daily]
+        default: full
 
 permissions:
   contents: write
@@ -26,7 +37,14 @@ jobs:
           python-version: "3.12"
 
       - name: Build feed
-        run: python3 scripts/build_feed.py
+        run: |
+          if [ "${{ github.event.schedule }}" = "5 23 * * *" ] || [ "${{ inputs.mode }}" = "daily" ]; then
+            python3 scripts/build_feed.py --daily
+            echo "KIND=3-day feed" >> "$GITHUB_ENV"
+          else
+            python3 scripts/build_feed.py
+            echo "KIND=menu feed and unit list" >> "$GITHUB_ENV"
+          fi
 
       - name: Commit if changed
         run: |
@@ -36,6 +54,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Update menu feed ($(date -u +%Y-%m-%d))"
+            git commit -m "Update ${KIND} ($(TZ=Europe/Stockholm date +%Y-%m-%d))"
             git push
           fi

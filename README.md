@@ -4,18 +4,20 @@ Weekly **RSS and JSON feeds** of Swedish school lunch menus (and preschools, ret
 
 - **Feeds:** [vibbe.github.io/mateo_feed/feed/index.json](https://vibbe.github.io/mateo_feed/feed/index.json) lists all units with their feed URLs.
 - **The list:** [mateo_open_list_en.md](mateo_open_list_en.md) has all units by county and municipality, with menu and feed links.
-- **Updated:** automatically every **Friday evening** by GitHub Actions.
+- **Updated:** the menus are fetched every **Friday evening** by GitHub Actions. The 3-day feed (yesterday, today, tomorrow) is rebuilt every night from that data.
 
 > **Please be gentle:** The data comes from an **unofficial API** that may change without notice. Use the feeds below instead of polling the API directly. They are fetched once a week at a fixed time, so the API is only queried then.
 
 ## Quick start
 
 1. **Find your unit's `unitId`.** Open your school on meny.mateo.se. The number at the end of the URL is the id, for example `https://meny.mateo.se/mateo/23` → `23`. You can also search for it in [the list](mateo_open_list_en.md).
-2. **Use the feed:**
-   - RSS: `https://vibbe.github.io/mateo_feed/feed/{unitId}/rss.xml`
-   - JSON: `https://vibbe.github.io/mateo_feed/feed/{unitId}/week.json`
+2. **Use a feed:**
+   - Week, RSS: `https://vibbe.github.io/mateo_feed/feed/{unitId}/rss.xml`
+   - Week, JSON: `https://vibbe.github.io/mateo_feed/feed/{unitId}/week.json`
+   - Yesterday, today and tomorrow, RSS: `https://vibbe.github.io/mateo_feed/feed/{unitId}/3day.xml`
+   - Yesterday, today and tomorrow, JSON: `https://vibbe.github.io/mateo_feed/feed/{unitId}/3day.json`
 
-Example, Mateo's demo school Sundvikensskola (`unitId` 23): [RSS](https://vibbe.github.io/mateo_feed/feed/23/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/23/week.json)
+Example, Mateo's demo school Sundvikensskola (`unitId` 23): week [RSS](https://vibbe.github.io/mateo_feed/feed/23/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/23/week.json), 3-day [RSS](https://vibbe.github.io/mateo_feed/feed/23/3day.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/23/3day.json)
 
 ## Feeds (RSS & JSON)
 
@@ -24,6 +26,9 @@ Example, Mateo's demo school Sundvikensskola (`unitId` 23): [RSS](https://vibbe.
 | All units with their feed URLs | [`feed/index.json`](https://vibbe.github.io/mateo_feed/feed/index.json) |
 | One unit, RSS (one item per day) | `https://vibbe.github.io/mateo_feed/feed/{unitId}/rss.xml` |
 | One unit, JSON | `https://vibbe.github.io/mateo_feed/feed/{unitId}/week.json` |
+| One unit, yesterday/today/tomorrow, RSS | `https://vibbe.github.io/mateo_feed/feed/{unitId}/3day.xml` |
+| One unit, yesterday/today/tomorrow, JSON | `https://vibbe.github.io/mateo_feed/feed/{unitId}/3day.json` |
+| One unit, every fetched day | `https://vibbe.github.io/mateo_feed/feed/{unitId}/days.json` |
 
 **Which week?** The feed is built on Friday evening and contains the **coming** week, Monday to Friday. From Friday evening and over the weekend it therefore shows next week's menu, and during the week it shows the current week.
 
@@ -48,6 +53,8 @@ Example, Mateo's demo school Sundvikensskola (`unitId` 23): [RSS](https://vibbe.
 }
 ```
 
+**3-day feed:** `3day.xml` and `3day.json` always cover yesterday, today and tomorrow (Swedish time), weekends included. They are rebuilt every night just after midnight. RSS item titles say which day it is, e.g. `Idag – Fredag 4/12`, `Imorgon – Måndag 7/12`. Weekend days have no RSS item. In JSON each day has `"relative": "yesterday" | "today" | "tomorrow"`, an empty `meals` list on weekends, and `"missing": true` if the day was outside the fetched data (only happens if a weekly run failed).
+
 **Missing menus:** Days without a published menu (holidays, closed) have no RSS item and an empty `meals` list in JSON. If a unit could not be fetched, its previous week's files are kept and it is marked `"stale": true` in `index.json`.
 
 ## How it is updated
@@ -55,9 +62,11 @@ Example, Mateo's demo school Sundvikensskola (`unitId` 23): [RSS](https://vibbe.
 Every Friday at 17:00 UTC (18:00 Swedish winter time, 19:00 summer time), [`.github/workflows/feed.yml`](.github/workflows/feed.yml) runs [`scripts/build_feed.py`](scripts/build_feed.py). The script uses only the Python standard library. It:
 
 1. fetches all counties, organizations and units from the API,
-2. fetches the coming week's menu for every unit (with a pause between requests),
-3. writes `feed/`, regenerates [mateo_open_list_en.md](mateo_open_list_en.md) and refreshes the unit counts below,
+2. fetches, in one request per unit and with a pause between requests, every day from yesterday through Sunday of the coming week,
+3. writes `feed/` (week, 3-day and `days.json` files), regenerates [mateo_open_list_en.md](mateo_open_list_en.md) and refreshes the unit counts below,
 4. commits the result, after which GitHub Pages publishes it.
+
+Every night at 23:05 UTC (00:05 / 01:05 Swedish time) the same workflow runs `build_feed.py --daily`, which only rebuilds the 3-day files from `days.json`. **It makes no API requests**, so Mateo's API is still only queried once a week. GitHub sometimes starts scheduled runs some minutes late, so right after midnight the 3-day feed may briefly still show the previous day.
 
 If more than 20 % of the units fail, nothing is written and the previous week's feed stays online. The workflow can also be started manually from the Actions tab.
 
@@ -87,9 +96,10 @@ The feeds change **once a week** (Friday evening), so frequent requests are unne
 
 ## Integration Tips (e.g., MagicMirror)
 
-* **Weekend rollover is built in:** The feed already switches to next week's menu on Friday evening.
+* **Weekend rollover is built in:** The week feed already switches to next week's menu on Friday evening.
+* **Just want today's lunch?** Use the 3-day feed and pick the day with `"relative": "today"` (JSON) or the item whose title starts with `Idag` (RSS).
 * **Empty weekdays:** A weekday without an RSS item, or with an empty `meals` list, usually means a public holiday, school break, or that the facility is closed.
-* **Today's menu:** Pick the item or day whose date matches today. Use local Swedish time, not UTC, or the wrong day will be shown just after midnight.
+* **Picking today from the week feed:** Match the date against local Swedish time, not UTC, or the wrong day will be shown just after midnight.
 
 ## Disclaimer
 

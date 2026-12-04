@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
 """Build RSS and JSON feeds of school lunch menus from Mateo's open menu API.
 
-Runs once a week (Friday evening, see .github/workflows/feed.yml) and fetches
-the menu for the coming week for every published unit.
+Runs once a week (Friday evening, see .github/workflows/feed.yml) and fetches,
+in one request per unit, every day from yesterday through Sunday of the coming week.
 
 Output (under feed/):
   index.json            all units with names, types, municipality and feed URLs
-  <unitId>/week.json    the week's menu for one unit
+  <unitId>/week.json    the coming week's menu (Monday-Friday) for one unit
   <unitId>/rss.xml      the same menu as RSS 2.0, one item per day
+  <unitId>/days.json    every fetched day (the raw range the other files are cut from)
+  <unitId>/3day.json    yesterday, today and tomorrow
+  <unitId>/3day.xml     the same three days as RSS 2.0
+
+Run with --daily (once a day, just after midnight) to rebuild only the 3day files
+from days.json. That mode makes no API requests.
 
 It also regenerates mateo_open_list_en.md and the stats block in README.md
 (between the <!-- stats:start --> and <!-- stats:end --> markers).
@@ -35,7 +41,8 @@ UA = {"User-Agent": "mateo_feed/1.0 (+https://github.com/vibbe/mateo_feed)"}
 DELAY = 0.5             # seconds between requests
 MAX_FAIL_RATIO = 0.2    # abort without writing anything if more than this share of units fail
 TZ = ZoneInfo("Europe/Stockholm")
-WEEKDAYS = ["Måndag", "Tisdag", "Onsdag", "Torsdag", "Fredag"]
+WEEKDAYS = ["Måndag", "Tisdag", "Onsdag", "Torsdag", "Fredag", "Lördag", "Söndag"]
+RELATIVE = [("yesterday", "Igår"), ("today", "Idag"), ("tomorrow", "Imorgon")]
 
 
 def get_json(path):
@@ -85,49 +92,107 @@ def load_catalog():
     return catalog, sorted(units, key=lambda u: u["id"])
 
 
-def build_days(raw, monday):
-    by_date = {d["date"][:10]: d for d in raw}
-    days = []
-    for i, name in enumerate(WEEKDAYS):
-        date = (monday + dt.timedelta(days=i)).isoformat()
-        d = by_date.get(date, {})
+def parse_days(raw):
+    """API response -> {date: day} with cleaned meal names."""
+    out = {}
+    for d in raw:
+        date = d["date"][:10]
         meals = [{"name": " ".join((m.get("name") or "").split()),
                   "type": m.get("type"),
                   "allergens": m.get("allergens") or [],
                   "labels": m.get("labels") or []}
                  for m in d.get("meals") or [] if (m.get("name") or "").strip()]
-        days.append({"date": date, "weekday": name,
-                     "deviation": d.get("deviation"), "meals": meals})
-    return days
+        out[date] = {"deviation": d.get("deviation"), "meals": meals}
+    return out
 
 
-def rss(unit, week, fetched):
-    page = f"{SITE}/{urllib.parse.quote(unit['organizationSlug'])}/{unit['id']}"
+def day_entry(date, by_date):
+    d = by_date.get(date.isoformat(), {})
+    return {"date": date.isoformat(), "weekday": WEEKDAYS[date.weekday()],
+            "deviation": d.get("deviation"), "meals": d.get("meals", [])}
+
+
+def date_range(start, end):
+    return [start + dt.timedelta(days=i) for i in range((end - start).days + 1)]
+
+
+def unit_page(unit):
+    return f"{SITE}/{urllib.parse.quote(unit['organizationSlug'])}/{unit['id']}"
+
+
+def rss(unit, items, built, title, description, guid_suffix=None):
+    """items: list of (item title, day dict). Days without meals or deviation are skipped."""
+    page = unit_page(unit)
     root = ET.Element("rss", version="2.0")
     ch = ET.SubElement(root, "channel")
-    ET.SubElement(ch, "title").text = f"{unit['name']} ({unit['organization']}) – lunch menu"
+    ET.SubElement(ch, "title").text = f"{unit['name']} ({unit['organization']}) – {title}"
     ET.SubElement(ch, "link").text = page
     ET.SubElement(ch, "description").text = (
-        f"Menu for {unit['name']}, {unit['organization']}. "
-        "Unofficial mirror of Mateo's menu data, updated weekly.")
+        f"{description} for {unit['name']}, {unit['organization']}. "
+        "Unofficial mirror of Mateo's menu data.")
     ET.SubElement(ch, "language").text = "sv"
-    ET.SubElement(ch, "lastBuildDate").text = email.utils.format_datetime(fetched)
-    for day in week["days"]:
+    ET.SubElement(ch, "lastBuildDate").text = email.utils.format_datetime(built)
+    for item_title, day in items:
         lines = [m["name"] for m in day["meals"]]
         if day["deviation"]:
             lines.insert(0, str(day["deviation"]))
         if not lines:
-            continue  # holiday / closed / not published
+            continue  # weekend / holiday / closed / not published
         date = dt.date.fromisoformat(day["date"])
         it = ET.SubElement(ch, "item")
-        ET.SubElement(it, "title").text = f"{day['weekday']} {date.day}/{date.month}"
+        ET.SubElement(it, "title").text = item_title
         ET.SubElement(it, "description").text = "\n".join(lines)
         ET.SubElement(it, "link").text = page
-        ET.SubElement(it, "guid", isPermaLink="false").text = f"mateo-{unit['id']}-{day['date']}"
+        guid = f"mateo-{unit['id']}-{day['date']}"
+        if guid_suffix:
+            guid += "-" + guid_suffix(day)
+        ET.SubElement(it, "guid", isPermaLink="false").text = guid
         ET.SubElement(it, "pubDate").text = email.utils.format_datetime(
             dt.datetime.combine(date, dt.time(6, 0), TZ))
     ET.indent(root)
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(root, encoding="unicode") + "\n"
+
+
+def short_date(day):
+    date = dt.date.fromisoformat(day["date"])
+    return f"{day['weekday']} {date.day}/{date.month}"
+
+
+def unit_fields(stored):
+    return {k: stored[k] for k in ("id", "name", "type", "organization", "organizationSlug", "county")}
+
+
+def write_3day(stored, today, built):
+    """Write <id>/3day.json and 3day.xml (yesterday, today, tomorrow) from a days.json dict."""
+    unit = unit_fields(stored)
+    by_date = {d["date"]: d for d in stored["days"]}
+    lo, hi = stored["range"]["from"], stored["range"]["to"]
+    days, items = [], []
+    for offset, (rel, label) in zip((-1, 0, 1), RELATIVE):
+        date = today + dt.timedelta(days=offset)
+        day = dict(day_entry(date, by_date), relative=rel)
+        # outside the fetched range: we simply do not know (e.g. the weekly run failed)
+        day["missing"] = not (lo <= day["date"] <= hi)
+        days.append(day)
+        items.append((f"{label} – {short_date(day)}", day))
+    data = dict(unit, today=today.isoformat(), built=built.isoformat(),
+                fetched=stored["fetched"], days=days)
+    base = f"{OUT}/{unit['id']}"
+    write(f"{base}/3day.json", json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    write(f"{base}/3day.xml", rss(unit, items, built, "yesterday, today, tomorrow",
+                                  "Lunch menu for yesterday, today and tomorrow",
+                                  guid_suffix=lambda d: d["relative"]))
+
+
+def build_3day_all(today, built):
+    n = 0
+    for name in sorted(os.listdir(OUT)):
+        path = os.path.join(OUT, name, "days.json")
+        if name.isdigit() and os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                write_3day(json.load(f), today, built)
+            n += 1
+    return n
 
 
 TYPE_NAMES = {
@@ -181,7 +246,8 @@ def build_list(catalog, date, monday, friday):
         "It may change without notice.",
         "",
         "**Feeds:** every unit has a weekly RSS and JSON feed with the coming week's menu, linked in the tables "
-        f"below. See the [README](README.md) for details, or [{PAGES}/{OUT}/index.json]({PAGES}/{OUT}/index.json) "
+        "below, and a 3-day feed (yesterday, today, tomorrow) at the same address with `3day.xml` / `3day.json` "
+        f"instead. See the [README](README.md) for details, or [{PAGES}/{OUT}/index.json]({PAGES}/{OUT}/index.json) "
         "for all units in machine-readable form.",
         "",
         f"**Fetched:** {date} (updated automatically every Friday)",
@@ -293,6 +359,12 @@ def main():
     now = dt.datetime.now(TZ)
     monday, friday = target_week(now)
 
+    if "--daily" in sys.argv:
+        built = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+        n = build_3day_all(now.date(), built)
+        print(f"3-day feeds for {now.date()} written for {n} units", file=sys.stderr)
+        return
+
     if "--list-only" in sys.argv:
         # Only refresh mateo_open_list_en.md and the README stats (no menu requests).
         catalog, _ = load_catalog()
@@ -301,17 +373,20 @@ def main():
         update_readme(catalog, date)
         print("List and README updated", file=sys.stderr)
         return
-    print(f"Week {monday} – {friday}", file=sys.stderr)
+    # One request per unit covers yesterday (for the 3-day feed) through the coming Sunday.
+    range_from = min(now.date() - dt.timedelta(days=1), monday)
+    range_to = friday + dt.timedelta(days=2)  # through Sunday, so Friday's "tomorrow" is covered
+    print(f"Week {monday} – {friday}, fetching {range_from} – {range_to}", file=sys.stderr)
 
     catalog, units = load_catalog()
     print(f"{len(units)} units", file=sys.stderr)
 
-    weeks, failed = {}, []
+    fetched_days, failed = {}, []
     for i, u in enumerate(units, 1):
         time.sleep(DELAY)
         try:
-            raw = get_json(f"/days/{u['id']}?from={monday}&to={friday}")
-            weeks[u["id"]] = build_days(raw, monday)
+            raw = get_json(f"/days/{u['id']}?from={range_from}&to={range_to}")
+            fetched_days[u["id"]] = parse_days(raw)
         except Exception as e:
             failed.append(u["id"])
             print(f"FAIL {u['id']}: {e}", file=sys.stderr)
@@ -326,12 +401,19 @@ def main():
     for u in units:
         base = f"{PAGES}/{OUT}/{u['id']}"
         entry = dict(u, json=f"{base}/week.json", rss=f"{base}/rss.xml",
-                     page=f"{SITE}/{urllib.parse.quote(u['organizationSlug'])}/{u['id']}")
-        if u["id"] in weeks:
+                     json3day=f"{base}/3day.json", rss3day=f"{base}/3day.xml", page=unit_page(u))
+        if u["id"] in fetched_days:
+            by_date = fetched_days[u["id"]]
+            week_days = [day_entry(d, by_date) for d in date_range(monday, friday)]
             week = dict(u, week={"from": monday.isoformat(), "to": friday.isoformat()},
-                        fetched=fetched.isoformat(), days=weeks[u["id"]])
+                        fetched=fetched.isoformat(), days=week_days)
+            stored = dict(u, range={"from": range_from.isoformat(), "to": range_to.isoformat()},
+                          fetched=fetched.isoformat(),
+                          days=[day_entry(d, by_date) for d in date_range(range_from, range_to)])
             write(f"{OUT}/{u['id']}/week.json", json.dumps(week, ensure_ascii=False, indent=1) + "\n")
-            write(f"{OUT}/{u['id']}/rss.xml", rss(u, week, fetched))
+            write(f"{OUT}/{u['id']}/days.json", json.dumps(stored, ensure_ascii=False, indent=1) + "\n")
+            write(f"{OUT}/{u['id']}/rss.xml", rss(u, [(short_date(d), d) for d in week_days], fetched,
+                                                  "lunch menu", "Lunch menu for the coming week"))
             entry["stale"] = False
         else:
             # keep last week's files (if any) and flag them
@@ -350,13 +432,15 @@ def main():
     write(f"{OUT}/index.json", json.dumps({
         "fetched": fetched.isoformat(),
         "week": {"from": monday.isoformat(), "to": friday.isoformat()},
+        "range": {"from": range_from.isoformat(), "to": range_to.isoformat()},
         "source": API,
         "units": index,
     }, ensure_ascii=False, indent=1) + "\n")
     date = now.date().isoformat()
     write(LIST_FILE, build_list(catalog, date, monday, friday))
     update_readme(catalog, date)
-    print(f"Done: {len(weeks)} ok, {len(failed)} failed", file=sys.stderr)
+    build_3day_all(now.date(), fetched)
+    print(f"Done: {len(fetched_days)} ok, {len(failed)} failed", file=sys.stderr)
 
 
 if __name__ == "__main__":
