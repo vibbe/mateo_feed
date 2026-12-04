@@ -73,7 +73,7 @@ If more than 20 % of the units fail, nothing is written and the previous week's 
 ## Overview of Units
 
 <!-- stats:start -->
-The list was last updated on 2026-12-04. It covers **911 units** from 45 organizations. Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization. 290 organizations are registered in the API, but most have not published any units yet.
+The list was last updated on 2026-12-05. It covers **911 units** from 45 organizations. Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization. 290 organizations are registered in the API, but most have not published any units yet.
 
 | Type | Count |
 | :--- | ---: |

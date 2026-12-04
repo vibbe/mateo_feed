@@ -1,0 +1,76 @@
+{
+ "id": 651,
+ "name": "Hemtjänst",
+ "type": "homecare",
+ "organization": "Malå",
+ "organizationSlug": "mala",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinggryta Tikka Masala med ris, vitkålssallad med ananas.",
+     "type": "Lunch ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ostgratinerad skivad falukorv med senapssås och potatismos, rivna morötter.",
+     "type": "Middag ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Plommonspäckad karré med sås och potatisgratäng, kokta grönsaker. Moussé",
+     "type": "Lunch ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fisksoppa med aioli",
+     "type": "Middag ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kyckling á la Jakob med ris, kokta grönsaker.",
+     "type": "Lunch ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kokt skinka med mimosasallad och kokt potatis.",
+     "type": "Middag ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

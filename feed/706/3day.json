@@ -1,0 +1,82 @@
+{
+ "id": 706,
+ "name": "Matsedel förskola",
+ "type": "preschool",
+ "organization": "Strömsund",
+ "organizationSlug": "stromsund",
+ "county": "Jämtlands län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biff stroganoff, ris",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305689805,
+       "meals_id": 715491320,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Svamp- och rotsaksstroganoff, ris",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305689811,
+       "meals_id": 715491323,
+       "name": "Selleri"
+      },
+      {
+       "id": 305689812,
+       "meals_id": 715491323,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305689813,
+       "meals_id": 715491323,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305689814,
+       "meals_id": 715491323,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689815,
+       "meals_id": 715491323,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

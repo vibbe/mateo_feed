@@ -1,0 +1,129 @@
+{
+ "id": 109,
+ "name": "Svidjan",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Linsgryta med pasta",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305662563,
+       "meals_id": 715456223,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305662564,
+       "meals_id": 715456223,
+       "name": "Vete"
+      },
+      {
+       "id": 305662565,
+       "meals_id": 715456223,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305662566,
+       "meals_id": 715456223,
+       "name": "Senap"
+      },
+      {
+       "id": 305662567,
+       "meals_id": 715456223,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mangokycklinggryta med pasta",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305662571,
+       "meals_id": 715456225,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305662572,
+       "meals_id": 715456225,
+       "name": "Vete"
+      },
+      {
+       "id": 305662573,
+       "meals_id": 715456225,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305662574,
+       "meals_id": 715456225,
+       "name": "Senap"
+      },
+      {
+       "id": 305662575,
+       "meals_id": 715456225,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Sallad",
+     "allergens": [
+      {
+       "id": 305662578,
+       "meals_id": 715456227,
+       "name": "Ägg"
+      },
+      {
+       "id": 305662579,
+       "meals_id": 715456227,
+       "name": "Senap"
+      },
+      {
+       "id": 305662580,
+       "meals_id": 715456227,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305662581,
+       "meals_id": 715456227,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

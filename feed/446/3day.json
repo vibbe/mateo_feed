@@ -1,0 +1,70 @@
+{
+ "id": 446,
+ "name": "Bergatrollet",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegoburgare med klyftpotatis och hamburgardressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305703616,
+       "meals_id": 715511742,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305703617,
+       "meals_id": 715511742,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305703618,
+       "meals_id": 715511742,
+       "name": "Senap"
+      },
+      {
+       "id": 305703619,
+       "meals_id": 715511742,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305703620,
+       "meals_id": 715511742,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

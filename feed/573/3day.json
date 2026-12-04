@@ -1,0 +1,167 @@
+{
+ "id": 573,
+ "name": "Matsedel hemtjänst Glommers",
+ "type": "homecare",
+ "organization": "Arvidsjaur",
+ "organizationSlug": "arvidsjaur",
+ "county": "Norrbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pannbiff, gräddsås, potatis",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 305689124,
+       "meals_id": 715490814,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689125,
+       "meals_id": 715490814,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fläsklägg Rotmos Senapsås",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 305689137,
+       "meals_id": 715490818,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689138,
+       "meals_id": 715490818,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305689139,
+       "meals_id": 715490818,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fläskkarré, potatis, gräddsås",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 305689164,
+       "meals_id": 715490847,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689165,
+       "meals_id": 715490847,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Grekisk biff potatis gräddsås",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 305689177,
+       "meals_id": 715490852,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689178,
+       "meals_id": 715490852,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305689179,
+       "meals_id": 715490852,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingspett, currysås, ris",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 305689197,
+       "meals_id": 715490881,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305689198,
+       "meals_id": 715490881,
+       "name": "Senap"
+      },
+      {
+       "id": 305689199,
+       "meals_id": 715490881,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305689200,
+       "meals_id": 715490881,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305689201,
+       "meals_id": 715490881,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Laxlåda",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 305689213,
+       "meals_id": 715490887,
+       "name": "Fisk"
+      },
+      {
+       "id": 305689214,
+       "meals_id": 715490887,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

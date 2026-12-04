@@ -1,0 +1,73 @@
+{
+ "id": 988,
+ "name": "Matsedel Skola",
+ "type": "school",
+ "organization": "Östhammar",
+ "organizationSlug": "osthammar",
+ "county": "Uppsala län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig tomatsoppa med pasta, hembakat bröd",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802042,
+       "meals_id": 715484017,
+       "name": "Soppor",
+       "color": "light-green",
+       "icon": "soup"
+      },
+      {
+       "id": 125802043,
+       "meals_id": 715484017,
+       "name": "Grönsaksrätt",
+       "color": "lime",
+       "icon": "climate"
+      }
+     ]
+    },
+    {
+     "name": "Krämig currygryta med blomkål, bulgur och hembakat bröd",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802044,
+       "meals_id": 715484020,
+       "name": "Vegetarisk",
+       "color": "teal",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

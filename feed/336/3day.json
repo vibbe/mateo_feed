@@ -1,0 +1,105 @@
+{
+ "id": 336,
+ "name": "Överby förskola",
+ "type": "preschool",
+ "organization": "Vaxholm",
+ "organizationSlug": "vaxholm",
+ "county": "Stockholms län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tacos serveras med grönsaker efter säsong, nacho och goda såser och tillbehör",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305666305,
+       "meals_id": 715459722,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796806,
+       "meals_id": 715459722,
+       "name": "Prot.växlad",
+       "color": "deep-orange",
+       "icon": null
+      },
+      {
+       "id": 125796807,
+       "meals_id": 715459722,
+       "name": "Färs",
+       "color": "red",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Kökets mellanmåls val",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305666307,
+       "meals_id": 715459729,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305666308,
+       "meals_id": 715459729,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305666309,
+       "meals_id": 715459729,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305666310,
+       "meals_id": 715459729,
+       "name": "Råg"
+      },
+      {
+       "id": 305666311,
+       "meals_id": 715459729,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796810,
+       "meals_id": 715459729,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

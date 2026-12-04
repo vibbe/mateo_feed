@@ -1,0 +1,82 @@
+{
+ "id": 128,
+ "name": "Malmaskolans restaurang",
+ "type": "school",
+ "organization": "Flen Utbildning",
+ "organizationSlug": "flen-utbildning",
+ "county": "Södermanlands län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Falukorv serveras med makaroner och tillbehör",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305662610,
+       "meals_id": 715456242,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305662611,
+       "meals_id": 715456242,
+       "name": "Senap"
+      },
+      {
+       "id": 305662612,
+       "meals_id": 715456242,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegkorv serveras med makaroner och tillbehör",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305662622,
+       "meals_id": 715456250,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305662623,
+       "meals_id": 715456250,
+       "name": "Senap"
+      },
+      {
+       "id": 305662624,
+       "meals_id": 715456250,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

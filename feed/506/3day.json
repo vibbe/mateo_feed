@@ -1,0 +1,87 @@
+{
+ "id": 506,
+ "name": "Hörnefors",
+ "type": "school",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pytt i panna med vitlöksdressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305708019,
+       "meals_id": 715517374,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305708020,
+       "meals_id": 715517374,
+       "name": "Selleri"
+      },
+      {
+       "id": 305708021,
+       "meals_id": 715517374,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305708022,
+       "meals_id": 715517374,
+       "name": "Ägg"
+      },
+      {
+       "id": 305708023,
+       "meals_id": 715517374,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Regnbågslaxfilé med hollandaiesås och kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305708024,
+       "meals_id": 715517376,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305708025,
+       "meals_id": 715517376,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

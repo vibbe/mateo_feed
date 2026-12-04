@@ -1,0 +1,108 @@
+{
+ "id": 368,
+ "name": "Måltider Förskola",
+ "type": "preschool",
+ "organization": "Tierp",
+ "organizationSlug": "tierp",
+ "county": "Uppsala län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Couscous schnitzel med kall dillsås, kokt potatis",
+     "type": "Alt1",
+     "allergens": [
+      {
+       "id": 305657922,
+       "meals_id": 715450147,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305657923,
+       "meals_id": 715450147,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657924,
+       "meals_id": 715450147,
+       "name": "Vete"
+      },
+      {
+       "id": 305657925,
+       "meals_id": 715450147,
+       "name": "Senap"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794640,
+       "meals_id": 715450147,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Panerad fisk med kall citron och örtsås, kokt potatis",
+     "type": "Alt2",
+     "allergens": [
+      {
+       "id": 305657934,
+       "meals_id": 715450160,
+       "name": "Senap"
+      },
+      {
+       "id": 305657935,
+       "meals_id": 715450160,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305657936,
+       "meals_id": 715450160,
+       "name": "Fisk"
+      },
+      {
+       "id": 305657937,
+       "meals_id": 715450160,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794644,
+       "meals_id": 715450160,
+       "name": "Fisk",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

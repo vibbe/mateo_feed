@@ -1,0 +1,92 @@
+{
+ "id": 518,
+ "name": "Maja Beskowgymnasiet",
+ "type": "highschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Crispy nuggets ärta med potatis & bea",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305709718,
+       "meals_id": 715518980,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305709719,
+       "meals_id": 715518980,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305709720,
+       "meals_id": 715518980,
+       "name": "Senap"
+      },
+      {
+       "id": 305709721,
+       "meals_id": 715518980,
+       "name": "Vete"
+      },
+      {
+       "id": 305709722,
+       "meals_id": 715518980,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnsbakad kycklingfilé med smör/örtslungad potatis & bea",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305709723,
+       "meals_id": 715518982,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305709724,
+       "meals_id": 715518982,
+       "name": "Ägg"
+      },
+      {
+       "id": 305709725,
+       "meals_id": 715518982,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

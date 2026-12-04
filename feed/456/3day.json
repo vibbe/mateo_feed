@@ -1,0 +1,65 @@
+{
+ "id": 456,
+ "name": "Haga förskola",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tortellini med ricotta och spenat i tomatsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305704764,
+       "meals_id": 715513877,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305704765,
+       "meals_id": 715513877,
+       "name": "Vete"
+      },
+      {
+       "id": 305704766,
+       "meals_id": 715513877,
+       "name": "Ägg"
+      },
+      {
+       "id": 305704767,
+       "meals_id": 715513877,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

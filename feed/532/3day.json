@@ -1,0 +1,82 @@
+{
+ "id": 532,
+ "name": "Tränset",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Falafel i pitabröd med salsasås och vitlöksdressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305710893,
+       "meals_id": 715519519,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305710894,
+       "meals_id": 715519519,
+       "name": "Ägg"
+      },
+      {
+       "id": 305710895,
+       "meals_id": 715519519,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttfärsröra med pitabröd, vitlöksdressing och salsasås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305710896,
+       "meals_id": 715519520,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305710897,
+       "meals_id": 715519520,
+       "name": "Ägg"
+      },
+      {
+       "id": 305710898,
+       "meals_id": 715519520,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

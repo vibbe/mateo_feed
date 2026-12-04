@@ -1,0 +1,133 @@
+{
+ "id": 333,
+ "name": "Förskolan Blynäsviken",
+ "type": "preschool",
+ "organization": "Vaxholm",
+ "organizationSlug": "vaxholm",
+ "county": "Stockholms län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": "2 I ADVENT",
+   "meals": [
+    {
+     "name": "Currykyckling med kokosgrädde serveras med Blynäsris",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305665414,
+       "meals_id": 715458858,
+       "name": "Vete"
+      },
+      {
+       "id": 305665415,
+       "meals_id": 715458858,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305665416,
+       "meals_id": 715458858,
+       "name": "Havre"
+      },
+      {
+       "id": 305665417,
+       "meals_id": 715458858,
+       "name": "Råg"
+      },
+      {
+       "id": 305665418,
+       "meals_id": 715458858,
+       "name": "Korn"
+      },
+      {
+       "id": 305665419,
+       "meals_id": 715458858,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665420,
+       "meals_id": 715458858,
+       "name": "Laktos"
+      },
+      {
+       "id": 305665421,
+       "meals_id": 715458858,
+       "name": "Selleri"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796593,
+       "meals_id": 715458858,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Kökets mellanmåls val",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305665428,
+       "meals_id": 715458867,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665429,
+       "meals_id": 715458867,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305665430,
+       "meals_id": 715458867,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305665431,
+       "meals_id": 715458867,
+       "name": "Råg"
+      },
+      {
+       "id": 305665432,
+       "meals_id": 715458867,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796597,
+       "meals_id": 715458867,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

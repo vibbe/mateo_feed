@@ -1,0 +1,90 @@
+{
+ "id": 327,
+ "name": "Montessori förskola",
+ "type": "school",
+ "organization": "Vaxholm",
+ "organizationSlug": "vaxholm",
+ "county": "Stockholms län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "carbonara serveras med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305663284,
+       "meals_id": 715456952,
+       "name": "Vete"
+      },
+      {
+       "id": 305663285,
+       "meals_id": 715456952,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305663286,
+       "meals_id": 715456952,
+       "name": "Havre"
+      },
+      {
+       "id": 305663287,
+       "meals_id": 715456952,
+       "name": "Råg"
+      },
+      {
+       "id": 305663288,
+       "meals_id": 715456952,
+       "name": "Korn"
+      },
+      {
+       "id": 305663289,
+       "meals_id": 715456952,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796087,
+       "meals_id": 715456952,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      },
+      {
+       "id": 125796088,
+       "meals_id": 715456952,
+       "name": "Korv",
+       "color": "blue",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

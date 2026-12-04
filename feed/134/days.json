@@ -1,0 +1,358 @@
+{
+ "id": 134,
+ "name": "Matgrottan",
+ "type": "school",
+ "organization": "Flen Utbildning",
+ "organizationSlug": "flen-utbildning",
+ "county": "Södermanlands län",
+ "range": {
+  "from": "2026-12-04",
+  "to": "2026-12-13"
+ },
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Grillkorv serveras med makaroner och tillbehör",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305664897,
+       "meals_id": 715458420,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305664898,
+       "meals_id": 715458420,
+       "name": "Senap"
+      },
+      {
+       "id": 305664899,
+       "meals_id": 715458420,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegkorv serveras med makaroner och tillbehör",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305664908,
+       "meals_id": 715458426,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305664909,
+       "meals_id": 715458426,
+       "name": "Senap"
+      },
+      {
+       "id": 305664910,
+       "meals_id": 715458426,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingpanna med krämig sås på champinjoner och paprika serveras med ris",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305664919,
+       "meals_id": 715458449,
+       "name": "Vete"
+      },
+      {
+       "id": 305664920,
+       "meals_id": 715458449,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305664921,
+       "meals_id": 715458449,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305664922,
+       "meals_id": 715458449,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Krämig gryta på rostad svamp och örter serveras med ris",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305664924,
+       "meals_id": 715458454,
+       "name": "Vete"
+      },
+      {
+       "id": 305664925,
+       "meals_id": 715458454,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305664926,
+       "meals_id": 715458454,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305664927,
+       "meals_id": 715458454,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar serveras med kokt potatis, gräddsås och tillbehör",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305664932,
+       "meals_id": 715458466,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305664933,
+       "meals_id": 715458466,
+       "name": "Laktos"
+      },
+      {
+       "id": 305664934,
+       "meals_id": 715458466,
+       "name": "Vete"
+      },
+      {
+       "id": 305664935,
+       "meals_id": 715458466,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Rödbetsbiffar serveras med kokt potatis och kall sås",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305664940,
+       "meals_id": 715458472,
+       "name": "Ägg"
+      },
+      {
+       "id": 305664941,
+       "meals_id": 715458472,
+       "name": "Senap"
+      },
+      {
+       "id": 305664942,
+       "meals_id": 715458472,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305664943,
+       "meals_id": 715458472,
+       "name": "Laktos"
+      },
+      {
+       "id": 305664944,
+       "meals_id": 715458472,
+       "name": "Vete"
+      },
+      {
+       "id": 305664945,
+       "meals_id": 715458472,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305664946,
+       "meals_id": 715458472,
+       "name": "deleted:Mjölkprotein"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sej i krämig tomatsås serveras med kokt potatis",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305664964,
+       "meals_id": 715458497,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305664965,
+       "meals_id": 715458497,
+       "name": "Laktos"
+      },
+      {
+       "id": 305664966,
+       "meals_id": 715458497,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blomkålsgratäng serveras med kokt potatis",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305664971,
+       "meals_id": 715458506,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305664972,
+       "meals_id": 715458506,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305664973,
+       "meals_id": 715458506,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305664974,
+       "meals_id": 715458506,
+       "name": "Laktos"
+      },
+      {
+       "id": 305664975,
+       "meals_id": 715458506,
+       "name": "Vete"
+      },
+      {
+       "id": 305664976,
+       "meals_id": 715458506,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ajvargratinerad korv serveras med kokt potatis",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305664991,
+       "meals_id": 715458531,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ajvargratinerad vegokorv serveras med kokt potatis",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305664992,
+       "meals_id": 715458537,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Luciagröt med klassiska tillbehör",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305665009,
+       "meals_id": 715458550,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305665010,
+       "meals_id": 715458550,
+       "name": "Laktos"
+      },
+      {
+       "id": 305665011,
+       "meals_id": 715458550,
+       "name": "Ägg"
+      },
+      {
+       "id": 305665012,
+       "meals_id": 715458550,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  }
+ ]
+}

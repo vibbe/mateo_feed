@@ -1,0 +1,97 @@
+{
+ "id": 472,
+ "name": "Sanda",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sojastrimlor i sås klyftpotatis",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305706644,
+       "meals_id": 715515840,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305706645,
+       "meals_id": 715515840,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305706646,
+       "meals_id": 715515840,
+       "name": "Senap"
+      },
+      {
+       "id": 305706647,
+       "meals_id": 715515840,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305706648,
+       "meals_id": 715515840,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kotlettrad i ugn klyftpotatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305706649,
+       "meals_id": 715515841,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305706650,
+       "meals_id": 715515841,
+       "name": "Senap"
+      },
+      {
+       "id": 305706651,
+       "meals_id": 715515841,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305706652,
+       "meals_id": 715515841,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

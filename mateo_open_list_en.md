@@ -4,9 +4,9 @@ A list of all units (schools, preschools, retirement homes etc.) available in Ma
 
 The API is undocumented but public and needs no key. It was found in the JS bundle of https://meny.mateo.se. It may change without notice.
 
-**Feeds:** every unit has a weekly RSS and JSON feed with the coming week's menu, linked in the tables below. See the [README](README.md) for details, or [https://vibbe.github.io/mateo_feed/feed/index.json](https://vibbe.github.io/mateo_feed/feed/index.json) for all units in machine-readable form.
+**Feeds:** every unit has a weekly RSS and JSON feed with the coming week's menu, linked in the tables below, and a 3-day feed (yesterday, today, tomorrow) at the same address with `3day.xml` / `3day.json` instead. See the [README](README.md) for details, or [https://vibbe.github.io/mateo_feed/feed/index.json](https://vibbe.github.io/mateo_feed/feed/index.json) for all units in machine-readable form.
 
-**Fetched:** 2026-12-04 (updated automatically every Friday)
+**Fetched:** 2026-12-05 (updated automatically every Friday)
 
 - 22 counties (21 Swedish counties plus "Övrigt", which holds organizations not tied to a county: Mateo)
 - 290 organizations (45 with published units). Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization.

@@ -1,0 +1,102 @@
+{
+ "id": 541,
+ "name": "Västangård",
+ "type": "school",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Mac and cheese",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305700102,
+       "meals_id": 715505813,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305700103,
+       "meals_id": 715505813,
+       "name": "Vete"
+      },
+      {
+       "id": 305700104,
+       "meals_id": 715505813,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305700105,
+       "meals_id": 715505813,
+       "name": "Senap"
+      },
+      {
+       "id": 305700106,
+       "meals_id": 715505813,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lasagne med vegofärs",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305700107,
+       "meals_id": 715505815,
+       "name": "Vete"
+      },
+      {
+       "id": 305700108,
+       "meals_id": 715505815,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305700109,
+       "meals_id": 715505815,
+       "name": "Senap"
+      },
+      {
+       "id": 305700110,
+       "meals_id": 715505815,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305700111,
+       "meals_id": 715505815,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

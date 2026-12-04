@@ -1,0 +1,107 @@
+{
+ "id": 475,
+ "name": "Smöret",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med ost- och grönsakssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305707022,
+       "meals_id": 715516164,
+       "name": "Selleri"
+      },
+      {
+       "id": 305707023,
+       "meals_id": 715516164,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305707024,
+       "meals_id": 715516164,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305707025,
+       "meals_id": 715516164,
+       "name": "Vete"
+      },
+      {
+       "id": 305707026,
+       "meals_id": 715516164,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305707027,
+       "meals_id": 715516164,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och skinksås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305707028,
+       "meals_id": 715516165,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305707029,
+       "meals_id": 715516165,
+       "name": "Vete"
+      },
+      {
+       "id": 305707030,
+       "meals_id": 715516165,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305707031,
+       "meals_id": 715516165,
+       "name": "Senap"
+      },
+      {
+       "id": 305707032,
+       "meals_id": 715516165,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

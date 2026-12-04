@@ -1,0 +1,82 @@
+{
+ "id": 491,
+ "name": "Ersäng",
+ "type": "school",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305702631,
+       "meals_id": 715510548,
+       "name": "Vete"
+      },
+      {
+       "id": 305702632,
+       "meals_id": 715510548,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305702633,
+       "meals_id": 715510548,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnspannkaka, hallonberedning",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305702634,
+       "meals_id": 715510552,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305702635,
+       "meals_id": 715510552,
+       "name": "Ägg"
+      },
+      {
+       "id": 305702636,
+       "meals_id": 715510552,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

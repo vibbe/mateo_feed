@@ -1,0 +1,82 @@
+{
+ "id": 145,
+ "name": "Knekten förskola",
+ "type": "preschool",
+ "organization": "Flen Utbildning",
+ "organizationSlug": "flen-utbildning",
+ "county": "Södermanlands län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Falukorv serveras med makaroner och tillbehör",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305667657,
+       "meals_id": 715461540,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305667658,
+       "meals_id": 715461540,
+       "name": "Senap"
+      },
+      {
+       "id": 305667659,
+       "meals_id": 715461540,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegkorv serveras med makaroner och tillbehör",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305667665,
+       "meals_id": 715461546,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305667666,
+       "meals_id": 715461546,
+       "name": "Senap"
+      },
+      {
+       "id": 305667667,
+       "meals_id": 715461546,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

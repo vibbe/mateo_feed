@@ -1,0 +1,117 @@
+{
+ "id": 847,
+ "name": "Kulturkompaniet",
+ "type": "dayprogram",
+ "organization": "Mölndal - vård och omsorg\n",
+ "organizationSlug": "molndal-ao",
+ "county": "Västra Götalands län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Spättafilé fylld med laxmousse och vitvinssås",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125807034,
+       "meals_id": 715505654,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Duchesse potatis",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125807036,
+       "meals_id": 715505656,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Svensk Moussaka med tomat och olivsallad",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125807038,
+       "meals_id": 715505668,
+       "name": "Färs",
+       "color": "red",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Burgundisk köttgryta",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125807041,
+       "meals_id": 715505680,
+       "name": "nötkött",
+       "color": "deep-orange",
+       "icon": "meat"
+      },
+      {
+       "id": 125807042,
+       "meals_id": 715505680,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Ugnsrostade potatis och rotfrukter",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125807043,
+       "meals_id": 715505681,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

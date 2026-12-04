@@ -1,0 +1,90 @@
+{
+ "id": 331,
+ "name": "Skärgårdsholken",
+ "type": "school",
+ "organization": "Vaxholm",
+ "organizationSlug": "vaxholm",
+ "county": "Stockholms län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "carbonara serveras med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305664249,
+       "meals_id": 715457853,
+       "name": "Vete"
+      },
+      {
+       "id": 305664250,
+       "meals_id": 715457853,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305664251,
+       "meals_id": 715457853,
+       "name": "Havre"
+      },
+      {
+       "id": 305664252,
+       "meals_id": 715457853,
+       "name": "Råg"
+      },
+      {
+       "id": 305664253,
+       "meals_id": 715457853,
+       "name": "Korn"
+      },
+      {
+       "id": 305664254,
+       "meals_id": 715457853,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796258,
+       "meals_id": 715457853,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      },
+      {
+       "id": 125796259,
+       "meals_id": 715457853,
+       "name": "Korv",
+       "color": "blue",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

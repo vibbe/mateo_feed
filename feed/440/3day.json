@@ -1,0 +1,87 @@
+{
+ "id": 440,
+ "name": "Morgongåva",
+ "type": "preschool",
+ "organization": "Heby",
+ "organizationSlug": "heby",
+ "county": "Uppsala län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pannbiff med gräddsås, potatis och lingonsylt",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305694652,
+       "meals_id": 715496144,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305694653,
+       "meals_id": 715496144,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305694654,
+       "meals_id": 715496144,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blomkålsbiffar med gräddsås och kokt potatis",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305694655,
+       "meals_id": 715496146,
+       "name": "Vete"
+      },
+      {
+       "id": 305694656,
+       "meals_id": 715496146,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305694657,
+       "meals_id": 715496146,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305694658,
+       "meals_id": 715496146,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

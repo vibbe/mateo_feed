@@ -1,0 +1,418 @@
+{
+ "id": 290,
+ "name": "Bosgårdsskolan",
+ "type": "school",
+ "organization": "Mölndal - Skola och förskola",
+ "organizationSlug": "molndal",
+ "county": "Västra Götalands län",
+ "range": {
+  "from": "2026-12-04",
+  "to": "2026-12-13"
+ },
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Frukost ägg",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Middagskorv och potatismos",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800203,
+       "meals_id": 715471964,
+       "name": "Fläskkött",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Tortellini serveras med italiensk tomatsås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800204,
+       "meals_id": 715471968,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Salladsbuffé",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800205,
+       "meals_id": 715471970,
+       "name": "Tillbehör",
+       "color": "light-green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Frukost yoghurt",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttfärssås och spaghetti",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800207,
+       "meals_id": 715471981,
+       "name": "Nötkött ",
+       "color": "red",
+       "icon": "meat"
+      },
+      {
+       "id": 125800208,
+       "meals_id": 715471981,
+       "name": "Klimartsmart",
+       "color": "light-green",
+       "icon": "climate"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk Bolognese med spaghetti",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800210,
+       "meals_id": 715471985,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Salladsbuffé",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800211,
+       "meals_id": 715471987,
+       "name": "Tillbehör",
+       "color": "light-green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Frukost havregrynsgröt",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding och potatisbullar med tillbehör",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800213,
+       "meals_id": 715471999,
+       "name": "Fläskkött",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Morotsbiffar med bulgur och vitlökssås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800214,
+       "meals_id": 715472000,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Salladsbuffé",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800216,
+       "meals_id": 715472003,
+       "name": "Tillbehör",
+       "color": "light-green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Frukost yoghurt",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ost och broccolisoppa serveras med mjukt bröd och färskost",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800217,
+       "meals_id": 715472014,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 125800218,
+       "meals_id": 715472014,
+       "name": "Soppa",
+       "color": "amber",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Fried rice",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800219,
+       "meals_id": 715472015,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Salladsbuffé",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800220,
+       "meals_id": 715472017,
+       "name": "Tillbehör",
+       "color": "light-green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": "Nobeldagen",
+   "meals": [
+    {
+     "name": "Frukost grahamsgröt",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stekt kycklinglårfilé, rostad potatis och bearnaises",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800222,
+       "meals_id": 715472023,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Zucchinibiffar med rostad potatis och bearnaisesås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kladdkaka",
+     "type": "Salladsbuffé",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800223,
+       "meals_id": 715472028,
+       "name": "Tillbehör",
+       "color": "light-green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": "Lucia",
+   "meals": [
+    {
+     "name": "Frukost ägg",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt, mjukt bröd, julskinka, clementin",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800226,
+       "meals_id": 715472035,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 125800227,
+       "meals_id": 715472035,
+       "name": "Chark",
+       "color": "deep-orange",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Kökets val av vegetarisk",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800228,
+       "meals_id": 715472037,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Salladsbuffé",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800229,
+       "meals_id": 715472042,
+       "name": "Tillbehör",
+       "color": "light-green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  }
+ ]
+}

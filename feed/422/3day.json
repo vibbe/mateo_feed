@@ -1,0 +1,87 @@
+{
+ "id": 422,
+ "name": "Marinan",
+ "type": "preschool",
+ "organization": "Umeå",
+ "organizationSlug": "umea",
+ "county": "Västerbottens län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Falafel med ris och vitlöksdressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305699428,
+       "meals_id": 715503775,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305699429,
+       "meals_id": 715503775,
+       "name": "Ägg"
+      },
+      {
+       "id": 305699430,
+       "meals_id": 715503775,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Koreansk bulgogi “firemeat” med ris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305699431,
+       "meals_id": 715503785,
+       "name": "Vete"
+      },
+      {
+       "id": 305699432,
+       "meals_id": 715503785,
+       "name": "Havre"
+      },
+      {
+       "id": 305699433,
+       "meals_id": 715503785,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305699434,
+       "meals_id": 715503785,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}

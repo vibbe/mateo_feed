@@ -1,0 +1,182 @@
+{
+ "id": 344,
+ "name": "Söderfjärdsskolan",
+ "type": "school",
+ "organization": "Vaxholm",
+ "organizationSlug": "vaxholm",
+ "county": "Stockholms län",
+ "today": "2026-12-05",
+ "built": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-04T23:53:47+00:00",
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "carbonara serveras med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305668477,
+       "meals_id": 715462509,
+       "name": "Vete"
+      },
+      {
+       "id": 305668478,
+       "meals_id": 715462509,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305668479,
+       "meals_id": 715462509,
+       "name": "Havre"
+      },
+      {
+       "id": 305668480,
+       "meals_id": 715462509,
+       "name": "Råg"
+      },
+      {
+       "id": 305668481,
+       "meals_id": 715462509,
+       "name": "Korn"
+      },
+      {
+       "id": 305668482,
+       "meals_id": 715462509,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125797435,
+       "meals_id": 715462509,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      },
+      {
+       "id": 125797436,
+       "meals_id": 715462509,
+       "name": "Korv",
+       "color": "blue",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "ostsås med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305668489,
+       "meals_id": 715462515,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305668490,
+       "meals_id": 715462515,
+       "name": "Vete"
+      },
+      {
+       "id": 305668491,
+       "meals_id": 715462515,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305668492,
+       "meals_id": 715462515,
+       "name": "Havre"
+      },
+      {
+       "id": 305668493,
+       "meals_id": 715462515,
+       "name": "Råg"
+      },
+      {
+       "id": 305668494,
+       "meals_id": 715462515,
+       "name": "Korn"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125797438,
+       "meals_id": 715462515,
+       "name": "Korv",
+       "color": "blue",
+       "icon": null
+      },
+      {
+       "id": 125797439,
+       "meals_id": 715462515,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets mellanmåls val",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305668505,
+       "meals_id": 715462523,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305668506,
+       "meals_id": 715462523,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305668507,
+       "meals_id": 715462523,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305668508,
+       "meals_id": 715462523,
+       "name": "Råg"
+      },
+      {
+       "id": 305668509,
+       "meals_id": 715462523,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125797443,
+       "meals_id": 715462523,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "tomorrow",
+   "missing": false
+  }
+ ]
+}
