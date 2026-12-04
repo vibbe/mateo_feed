@@ -101,6 +101,15 @@ The feeds change **once a week** (Friday evening), so frequent requests are unne
 * **Empty weekdays:** A weekday without an RSS item, or with an empty `meals` list, usually means a public holiday, school break, or that the facility is closed.
 * **Picking today from the week feed:** Match the date against local Swedish time, not UTC, or the wrong day will be shown just after midnight.
 
-## Disclaimer
+## License
 
-This is an unofficial, community-maintained resource provided as-is. The menu and unit data belong to Mateo and the respective municipalities. Please use responsibly.
+The **code and documentation** in this repository (the scripts, the workflow and this README) are released under the [MIT License](LICENSE).
+
+## Data
+
+The menu and unit data (everything under `feed/` and the units in [mateo_open_list_en.md](mateo_open_list_en.md)) are **not** covered by the MIT License or by any other license from this repository. They belong to the respective municipalities and Mateo.
+
+- This is an unofficial, **non-commercial** mirror, provided as-is with no guarantee of accuracy or availability. It is not affiliated with or endorsed by Mateo or any municipality.
+- **For commercial use** of the data, contact Mateo ([mateo.se](https://mateo.se)) and the municipalities concerned. Do not build commercial services on this feed.
+- Always check allergens and special diets with the school or kitchen. Do not rely on this feed for them.
+- If you represent Mateo or a municipality and want something changed or removed, please open an issue.
