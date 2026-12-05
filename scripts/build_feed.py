@@ -145,6 +145,12 @@ def unit_page(unit):
     return f"{SITE}/{urllib.parse.quote(unit['organizationSlug'])}/{unit['id']}"
 
 
+def meal_line(meal):
+    """Dish name prefixed with Mateo's own meal type, e.g. 'Lunch 2: ...', when there is one."""
+    kind = (meal.get("type") or "").strip().rstrip(":").strip()
+    return f"{kind}: {meal['name']}" if kind else meal["name"]
+
+
 def rss(unit, items, built, title, description, guid_suffix=None):
     """items: list of (item title, day dict). Days without meals or deviation are skipped."""
     page = unit_page(unit)
@@ -158,7 +164,7 @@ def rss(unit, items, built, title, description, guid_suffix=None):
     ET.SubElement(ch, "language").text = "sv"
     ET.SubElement(ch, "lastBuildDate").text = email.utils.format_datetime(built)
     for item_title, day in items:
-        lines = [m["name"] for m in day["meals"]]
+        lines = [meal_line(m) for m in day["meals"]]
         if day["deviation"]:
             lines.insert(0, str(day["deviation"]))
         if not lines:

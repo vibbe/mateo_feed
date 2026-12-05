@@ -32,7 +32,7 @@ Example, Mateo's demo school Sundvikensskola (`unitId` 23): week [RSS](https://v
 
 **Which week?** The feed is built on Friday evening and contains the **coming** week, Monday to Friday. From Friday evening and over the weekend it therefore shows next week's menu, and during the week it shows the current week.
 
-**RSS:** Each item's title is the weekday and date (e.g. `Måndag 7/12`), and the description lists one dish per line. RSS-based modules such as MagicMirror's MMM-Skolmaten should work with just the URL changed.
+**RSS:** Each item's title is the weekday and date (e.g. `Måndag 7/12`), and the description lists one dish per line, prefixed with Mateo's meal type when it has one (e.g. `Lunch: …`, `Dagens 2: …`). RSS-based modules such as MagicMirror's MMM-Skolmaten should work with just the URL changed.
 
 **JSON** (`week.json`) also has the meal type (e.g. `Dagens 1`, `Lunch`), allergens, labels and any deviation note for the day. Abbreviated:
 
