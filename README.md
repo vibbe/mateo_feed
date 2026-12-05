@@ -101,6 +101,7 @@ Menus are fetched **once a week** (Friday evening) and the 3-day files are rebui
 * **Weekend rollover is built in:** The week feed already switches to next week's menu on Friday evening.
 * **Just want today's lunch?** Use the 3-day feed and pick the day with `"relative": "today"` (JSON) or the item whose title starts with `Idag` (RSS).
 * **Empty weekdays:** A weekday without an RSS item, or with an empty `meals` list, usually means a public holiday, school break, or that the facility is closed.
+* **Kitchen's choice:** During school breaks when the after-school centre (fritids) is open, the menu often just says `Köket väljer` or `Kökets val` instead of a dish. The same wording also appears on ordinary school days, so it does not by itself mean there is a break. Treat it as a normal meal.
 * **Picking today from the week feed:** Match the date against local Swedish time, not UTC, or the wrong day will be shown just after midnight.
 
 ## License
