@@ -53,7 +53,7 @@ Example, Mateo's demo school Sundvikensskola (`unitId` 23): week [RSS](https://v
 }
 ```
 
-**3-day feed:** `3day.xml` and `3day.json` always cover yesterday, today and tomorrow (Swedish time), weekends included. They are rebuilt every night just after midnight. RSS item titles say which day it is, e.g. `Idag – Fredag 4/12`, `Imorgon – Måndag 7/12`. Weekend days have no RSS item. In JSON each day has `"relative": "yesterday" | "today" | "tomorrow"`, an empty `meals` list on weekends, and `"missing": true` if the day was outside the fetched data (only happens if a weekly run failed).
+**3-day feed:** `3day.xml` and `3day.json` always cover yesterday, today and tomorrow (Swedish time), weekends included. They are rebuilt every night just after midnight. RSS item titles say which day it is, e.g. `Idag – Måndag 7/12`, `Imorgon – Tisdag 8/12`. Weekend days have no RSS item. In JSON each day has `"relative": "yesterday" | "today" | "tomorrow"`, an empty `meals` list on weekends, and `"missing": true` if the day was outside the fetched data (only happens if a weekly run failed).
 
 **Missing menus:** Days without a published menu (holidays, closed) have no RSS item and an empty `meals` list in JSON. If a unit could not be fetched, its previous week's files are kept and it is marked `"stale": true` in `index.json`.
 
@@ -68,7 +68,7 @@ Every Friday at 17:00 UTC (18:00 Swedish winter time, 19:00 summer time), [`.git
 
 Every night at 23:05 UTC (00:05 / 01:05 Swedish time) the same workflow runs `build_feed.py --daily`, which only rebuilds the 3-day files from `days.json`. **It makes no API requests**, so Mateo's API is still only queried once a week. GitHub often starts scheduled runs late, so for a while after midnight the 3-day feed may still show the previous day. Check the `today` field in `3day.json` if it matters.
 
-If more than 20 % of the units fail, nothing is written and the previous week's feed stays online. The workflow can also be started manually from the Actions tab.
+If more than 20% of the units fail, nothing is written and the previous week's feed stays online. The workflow can also be started manually from the Actions tab.
 
 GitHub can delay or drop scheduled runs, sometimes by hours. There are therefore backup times (Friday 21:00 and Saturday 06:00 UTC for the weekly run, 01:35 UTC for the nightly one). A full run first checks whether the week has already been fetched, and if so makes no API requests (tick **force** on a manual run to fetch anyway).
 
@@ -91,7 +91,7 @@ The list was last updated on 2026-12-05. It covers **911 units** from 45 organiz
 
 ## Caching & Polling Guidelines
 
-The feeds change **once a week** (Friday evening), so frequent requests are unnecessary:
+Menus are fetched **once a week** (Friday evening) and the 3-day files are rebuilt nightly, so frequent requests are unnecessary:
 
 * **Poll the feed, not the API:** Polling the feed every few hours is plenty, for example every 3 hours.
 * **Calling the API yourself?** Cache the responses on your server or device for at least **1 hour**, and pause between requests if you query many units.

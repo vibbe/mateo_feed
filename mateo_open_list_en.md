@@ -1,6 +1,6 @@
 # Mateo open menu API — all units
 
-A list of all units (schools, preschools, retirement homes etc.) available in Mateo's open menu API, `https://meny-api.mateo.se/api/v1`. Mateo is the menu provider used by Swedish municipalities, so this list does not cover every school in Sweden, only the municipalities that use Mateo. Municipality, county and unit names are kept in Swedish.
+A list of all units (schools, preschools, retirement homes etc.) available in Mateo's open menu API, `https://meny-api.mateo.se/api/v1`. Mateo is the menu provider used by many Swedish municipalities, so this list does not cover every school in Sweden, only the municipalities that use Mateo. Municipality, county and unit names are kept in Swedish.
 
 The API is undocumented but public and needs no key. It was found in the JS bundle of https://meny.mateo.se. It may change without notice.
 
