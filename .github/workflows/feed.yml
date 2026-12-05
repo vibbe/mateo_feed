@@ -42,11 +42,11 @@ jobs:
     steps:
       # Latest branch head rather than the commit that triggered the run, so that a
       # queued or delayed run sees what earlier runs have already published.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
