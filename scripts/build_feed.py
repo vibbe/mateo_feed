@@ -12,6 +12,10 @@ Output (under feed/):
   <unitId>/3day.json    yesterday, today and tomorrow
   <unitId>/3day.xml     the same three days as RSS 2.0
 
+A full run does nothing but the --daily work if the target week has already been fetched
+since the latest Friday 17:00 UTC, so extra or late runs cost no API requests.
+--force fetches anyway.
+
 Run with --daily (once a day, just after midnight) to rebuild only the 3day files
 from days.json. That mode makes no API requests.
 
@@ -65,6 +69,27 @@ def target_week(now):
     if now.weekday() >= 4:
         monday += dt.timedelta(days=7)
     return monday, monday + dt.timedelta(days=4)
+
+
+def last_weekly_slot(now):
+    """The latest Friday 17:00 UTC (the weekly cron time) at or before now."""
+    utc = now.astimezone(dt.timezone.utc)
+    slot = utc.replace(hour=17, minute=0, second=0, microsecond=0)
+    slot -= dt.timedelta(days=(utc.weekday() - 4) % 7)
+    if slot > utc:
+        slot -= dt.timedelta(days=7)
+    return slot
+
+
+def already_fetched(now, monday):
+    """True if the target week has been fetched since the latest weekly slot."""
+    try:
+        with open(f"{OUT}/index.json", encoding="utf-8") as f:
+            index = json.load(f)
+        return (index["week"]["from"] == monday.isoformat()
+                and dt.datetime.fromisoformat(index["fetched"]) >= last_weekly_slot(now))
+    except (OSError, ValueError, KeyError, TypeError):
+        return False  # missing or unreadable: fetch
 
 
 def load_catalog():
@@ -178,6 +203,13 @@ def write_3day(stored, today, built):
     data = dict(unit, today=today.isoformat(), built=built.isoformat(),
                 fetched=stored["fetched"], days=days)
     base = f"{OUT}/{unit['id']}"
+    try:
+        with open(f"{base}/3day.json", encoding="utf-8") as f:
+            old = json.load(f)
+        if (old["today"], old["fetched"]) == (data["today"], data["fetched"]):
+            return  # already built for this day from this data: avoid a timestamp-only commit
+    except (OSError, ValueError, KeyError):
+        pass
     write(f"{base}/3day.json", json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     write(f"{base}/3day.xml", rss(unit, items, built, "yesterday, today, tomorrow",
                                   "Lunch menu for yesterday, today and tomorrow",
@@ -372,6 +404,11 @@ def main():
         write(LIST_FILE, build_list(catalog, date, monday, friday))
         update_readme(catalog, date)
         print("List and README updated", file=sys.stderr)
+        return
+    if "--force" not in sys.argv and already_fetched(now, monday):
+        build_3day_all(now.date(), dt.datetime.now(dt.timezone.utc).replace(microsecond=0))
+        print(f"Week {monday} is already fetched, no API requests made (--force to override)",
+              file=sys.stderr)
         return
     # One request per unit covers yesterday (for the 3-day feed) through the coming Sunday.
     range_from = min(now.date() - dt.timedelta(days=1), monday)

@@ -66,9 +66,11 @@ Every Friday at 17:00 UTC (18:00 Swedish winter time, 19:00 summer time), [`.git
 3. writes `feed/` (week, 3-day and `days.json` files), regenerates [mateo_open_list_en.md](mateo_open_list_en.md) and refreshes the unit counts below,
 4. commits the result, after which GitHub Pages publishes it.
 
-Every night at 23:05 UTC (00:05 / 01:05 Swedish time) the same workflow runs `build_feed.py --daily`, which only rebuilds the 3-day files from `days.json`. **It makes no API requests**, so Mateo's API is still only queried once a week. GitHub sometimes starts scheduled runs some minutes late, so right after midnight the 3-day feed may briefly still show the previous day.
+Every night at 23:05 UTC (00:05 / 01:05 Swedish time) the same workflow runs `build_feed.py --daily`, which only rebuilds the 3-day files from `days.json`. **It makes no API requests**, so Mateo's API is still only queried once a week. GitHub often starts scheduled runs late, so for a while after midnight the 3-day feed may still show the previous day. Check the `today` field in `3day.json` if it matters.
 
 If more than 20 % of the units fail, nothing is written and the previous week's feed stays online. The workflow can also be started manually from the Actions tab.
+
+GitHub can delay or drop scheduled runs, sometimes by hours. There are therefore backup times (Friday 21:00 and Saturday 06:00 UTC for the weekly run, 01:35 UTC for the nightly one). A full run first checks whether the week has already been fetched, and if so makes no API requests (tick **force** on a manual run to fetch anyway).
 
 ## Overview of Units
 

@@ -6,17 +6,27 @@ on:
     # The only run that calls Mateo's API: fetches the coming week's menus
     # (plus yesterday/weekend for the 3-day feed) and refreshes the unit list.
     - cron: "0 17 * * 5"
+    # Backups in case GitHub delays or drops the run above. They make no API requests
+    # if the week has already been fetched.
+    - cron: "0 21 * * 5"
+    - cron: "0 6 * * 6"
     # Daily, 23:05 UTC = 00:05 / 01:05 Swedish time.
     # Rebuilds only the 3-day feeds (yesterday, today, tomorrow) from the stored data.
     # Makes no API requests.
     - cron: "5 23 * * *"
+    # Backup for the daily run, changes nothing if that one has already run.
+    - cron: "35 1 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "full = fetch from the API (weekly run), daily = rebuild 3-day feeds only"
+        description: "full = fetch from the API unless already done this week, daily = rebuild 3-day feeds only"
         type: choice
         options: [full, daily]
         default: full
+      force:
+        description: "full mode: fetch even if this week has already been fetched"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,7 +40,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      # Latest branch head rather than the commit that triggered the run, so that a
+      # queued or delayed run sees what earlier runs have already published.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -38,11 +52,15 @@ jobs:
 
       - name: Build feed
         run: |
-          if [ "${{ github.event.schedule }}" = "5 23 * * *" ] || [ "${{ inputs.mode }}" = "daily" ]; then
+          case "${{ github.event.schedule }}" in
+            "5 23 * * *"|"35 1 * * *") MODE=daily ;;
+            *) MODE="${{ inputs.mode || 'full' }}" ;;
+          esac
+          if [ "$MODE" = "daily" ]; then
             python3 scripts/build_feed.py --daily
             echo "KIND=3-day feed" >> "$GITHUB_ENV"
           else
-            python3 scripts/build_feed.py
+            python3 scripts/build_feed.py ${{ inputs.force && '--force' || '' }}
             echo "KIND=menu feed and unit list" >> "$GITHUB_ENV"
           fi
 
@@ -55,5 +73,6 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update ${KIND} ($(TZ=Europe/Stockholm date +%Y-%m-%d))"
+            git pull --rebase
             git push
           fi
