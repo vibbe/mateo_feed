@@ -5,119 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Green nuggets med klyftpotatis och vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305711200,
-       "meals_id": 715519621,
-       "name": "Vete"
-      },
-      {
-       "id": 305711201,
-       "meals_id": 715519621,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305711202,
-       "meals_id": 715519621,
-       "name": "Havre"
-      },
-      {
-       "id": 305711203,
-       "meals_id": 715519621,
-       "name": "Råg"
-      },
-      {
-       "id": 305711204,
-       "meals_id": 715519621,
-       "name": "Korn"
-      },
-      {
-       "id": 305711205,
-       "meals_id": 715519621,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305711206,
-       "meals_id": 715519621,
-       "name": "Ägg"
-      },
-      {
-       "id": 305711207,
-       "meals_id": 715519621,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Green nuggets med klyftpotatis och vitlöksdressing",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305711208,
-       "meals_id": 715519622,
-       "name": "Vete"
-      },
-      {
-       "id": 305711209,
-       "meals_id": 715519622,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305711210,
-       "meals_id": 715519622,
-       "name": "Havre"
-      },
-      {
-       "id": 305711211,
-       "meals_id": 715519622,
-       "name": "Råg"
-      },
-      {
-       "id": 305711212,
-       "meals_id": 715519622,
-       "name": "Korn"
-      },
-      {
-       "id": 305711213,
-       "meals_id": 715519622,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305711214,
-       "meals_id": 715519622,
-       "name": "Ägg"
-      },
-      {
-       "id": 305711215,
-       "meals_id": 715519622,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -125,6 +22,84 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med ost- och grönsakssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305711216,
+       "meals_id": 715519623,
+       "name": "Selleri"
+      },
+      {
+       "id": 305711217,
+       "meals_id": 715519623,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305711218,
+       "meals_id": 715519623,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305711219,
+       "meals_id": 715519623,
+       "name": "Vete"
+      },
+      {
+       "id": 305711220,
+       "meals_id": 715519623,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305711221,
+       "meals_id": 715519623,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och skinksås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305711222,
+       "meals_id": 715519624,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305711223,
+       "meals_id": 715519624,
+       "name": "Vete"
+      },
+      {
+       "id": 305711224,
+       "meals_id": 715519624,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305711225,
+       "meals_id": 715519624,
+       "name": "Senap"
+      },
+      {
+       "id": 305711226,
+       "meals_id": 715519624,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatis och purjolökssoppa med bröd",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809310,
-       "meals_id": 715512349,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Pasta Alfredo med skinka och grönsaker",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809311,
-       "meals_id": 715512350,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Bärpaj med vaniljsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809312,
-       "meals_id": 715512351,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
@@ -94,7 +43,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -124,6 +73,57 @@
       {
        "id": 125809316,
        "meals_id": 715512363,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lasagne med grönsaker",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809317,
+       "meals_id": 715512369,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Falukorvslåda med potatismos och grönsaker",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809318,
+       "meals_id": 715512371,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Hallonkräm med mjölk",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809319,
+       "meals_id": 715512374,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

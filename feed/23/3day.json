@@ -5,85 +5,16 @@
  "organization": "Mateo",
  "organizationSlug": "mateo",
  "county": "Övrigt",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnsomelett, champinjonstuvning, kokt potatis, kokt broccoli",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305656939,
-       "meals_id": 715448703,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305656940,
-       "meals_id": 715448703,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305656941,
-       "meals_id": 715448703,
-       "name": "Ägg"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794422,
-       "meals_id": 715448703,
-       "name": "Äggrätter",
-       "color": "blue-gray",
-       "icon": "egg"
-      }
-     ]
-    },
-    {
-     "name": "Rödbetsbiffar, vegogräddsås, potatismos, kokta ärter",
-     "type": "Lunchalternativ",
-     "allergens": [
-      {
-       "id": 305656942,
-       "meals_id": 715448707,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305656943,
-       "meals_id": 715448707,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305656944,
-       "meals_id": 715448707,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794423,
-       "meals_id": 715448707,
-       "name": "Vegetariska rätter",
-       "color": "green",
-       "icon": "carrot"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -91,6 +22,90 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Bönhamburgare 90 gr, ostsås, stekt potatis, coleslaw",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305656948,
+       "meals_id": 715448721,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305656949,
+       "meals_id": 715448721,
+       "name": "Senap"
+      },
+      {
+       "id": 305656950,
+       "meals_id": 715448721,
+       "name": "Ägg"
+      },
+      {
+       "id": 305656951,
+       "meals_id": 715448721,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794425,
+       "meals_id": 715448721,
+       "name": "Grönsaksrätter",
+       "color": "green",
+       "icon": "carrot"
+      }
+     ]
+    },
+    {
+     "name": "Rårisbiffar, vegetarisk pepparsås, ugnstekt potatis, wokade ratatouillegrönsaker",
+     "type": "Lunchalternativ",
+     "allergens": [
+      {
+       "id": 305656959,
+       "meals_id": 715448726,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305656960,
+       "meals_id": 715448726,
+       "name": "Ägg"
+      },
+      {
+       "id": 305656961,
+       "meals_id": 715448726,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305656962,
+       "meals_id": 715448726,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305656963,
+       "meals_id": 715448726,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794426,
+       "meals_id": 715448726,
+       "name": "Vegetariska rätter",
+       "color": "green",
+       "icon": "carrot"
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

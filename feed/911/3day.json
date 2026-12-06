@@ -5,26 +5,50 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
   {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Yoghurt med havrefras samt smörgås.",
+     "name": "Yoghurt med musli samt smörgås.",
      "type": "Frukost ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Save the planet",
+     "name": "Lasagnette med tacofärs",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": []
+     "labels": [
+      {
+       "id": 125805696,
+       "meals_id": 715500823,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
     },
     {
      "name": "Kökets frallor samt frukt.",
@@ -33,22 +57,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

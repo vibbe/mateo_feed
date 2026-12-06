@@ -5,53 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korvstroganoff och ris och grönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803346,
-       "meals_id": 715490236,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Fiskgratäng med räkor och dill, kokt potatis och ärtor",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803347,
-       "meals_id": 715490238,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Erbjuds ej",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
@@ -114,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -163,6 +120,49 @@
        "icon": "dessert"
       }
      ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fiskpanett med kall örtsås, kokt potatis och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125803369,
+       "meals_id": 715490290,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Kycklingkassler med potatis och rotfrukstgratäng, grönsaker",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125803370,
+       "meals_id": 715490291,
+       "name": "Kyckling",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
     }
    ],
    "relative": "tomorrow",

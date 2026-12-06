@@ -5,53 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärslimpa, gräddsås, potatis",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 305686919,
-       "meals_id": 715488470,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305686920,
-       "meals_id": 715488470,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fläsklägg med rotmos, pepparrotsås",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 305686927,
-       "meals_id": 715488475,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305686928,
-       "meals_id": 715488475,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
@@ -92,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -154,6 +111,69 @@
       {
        "id": 305686971,
        "meals_id": 715488517,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingsoppa, mjukt bröd",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 305686994,
+       "meals_id": 715488540,
+       "name": "Selleri"
+      },
+      {
+       "id": 305686995,
+       "meals_id": 715488540,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305686996,
+       "meals_id": 715488540,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305686997,
+       "meals_id": 715488540,
+       "name": "Vete"
+      },
+      {
+       "id": 305686998,
+       "meals_id": 715488540,
+       "name": "Råg"
+      },
+      {
+       "id": 305686999,
+       "meals_id": 715488540,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Skinksås, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 305687005,
+       "meals_id": 715488541,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305687006,
+       "meals_id": 715488541,
        "name": "Mjölk"
       }
      ],

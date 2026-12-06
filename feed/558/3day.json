@@ -5,75 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Nötskavsgryta med potatismos",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305709938,
-       "meals_id": 715519160,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305709939,
-       "meals_id": 715519160,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Bärkaka",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 305709940,
-       "meals_id": 715519161,
-       "name": "Ägg"
-      },
-      {
-       "id": 305709941,
-       "meals_id": 715519161,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709942,
-       "meals_id": 715519161,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggryta med mango ris eller potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305709943,
-       "meals_id": 715519162,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305709944,
-       "meals_id": 715519162,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
@@ -140,7 +75,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -210,6 +145,90 @@
        "id": 305709961,
        "meals_id": 715519174,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med skinksås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305709962,
+       "meals_id": 715519177,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305709963,
+       "meals_id": 715519177,
+       "name": "Vete"
+      },
+      {
+       "id": 305709964,
+       "meals_id": 715519177,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305709965,
+       "meals_id": 715519177,
+       "name": "Senap"
+      },
+      {
+       "id": 305709966,
+       "meals_id": 715519177,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305709967,
+       "meals_id": 715519177,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blandad fruktkräm med mjölk",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttsoppa med rotfrukter och potatis, mjukt bröd",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305709968,
+       "meals_id": 715519180,
+       "name": "Vete"
+      },
+      {
+       "id": 305709969,
+       "meals_id": 715519180,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305709970,
+       "meals_id": 715519180,
+       "name": "Råg"
+      },
+      {
+       "id": 305709971,
+       "meals_id": 715519180,
+       "name": "Korn"
+      },
+      {
+       "id": 305709972,
+       "meals_id": 715519180,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

@@ -5,47 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "spagetti med sojafärssås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305704868,
-       "meals_id": 715514167,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305704869,
-       "meals_id": 715514167,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305704870,
-       "meals_id": 715514167,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -53,6 +22,52 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korvstroganoff med havreris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305704871,
+       "meals_id": 715514171,
+       "name": "Vete"
+      },
+      {
+       "id": 305704872,
+       "meals_id": 715514171,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305704873,
+       "meals_id": 715514171,
+       "name": "Havre"
+      },
+      {
+       "id": 305704874,
+       "meals_id": 715514171,
+       "name": "Råg"
+      },
+      {
+       "id": 305704875,
+       "meals_id": 715514171,
+       "name": "Korn"
+      },
+      {
+       "id": 305704876,
+       "meals_id": 715514171,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

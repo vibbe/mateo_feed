@@ -5,53 +5,16 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Middagskorv och potatismos",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800576,
-       "meals_id": 715473007,
-       "name": "Fläskkött",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Tortellini serveras med italiensk tomatsås",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800577,
-       "meals_id": 715473008,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -59,6 +22,50 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttfärssås och spaghetti",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800580,
+       "meals_id": 715473012,
+       "name": "Nötkött ",
+       "color": "red",
+       "icon": "meat"
+      },
+      {
+       "id": 125800581,
+       "meals_id": 715473012,
+       "name": "Klimartsmart",
+       "color": "light-green",
+       "icon": "climate"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk Bolognese med spaghetti",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800582,
+       "meals_id": 715473013,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

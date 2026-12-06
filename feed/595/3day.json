@@ -5,90 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pannbiff med gräddsås, potatis, rårivna morötter och lingonsylt",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305697418,
-       "meals_id": 715499817,
-       "name": "Selleri"
-      },
-      {
-       "id": 305697419,
-       "meals_id": 715499817,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305697420,
-       "meals_id": 715499817,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305697421,
-       "meals_id": 715499817,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Äppelsoppa med gräddklick",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 305697422,
-       "meals_id": 715499823,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Äppelgröt, varm macka",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305697423,
-       "meals_id": 715499827,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305697424,
-       "meals_id": 715499827,
-       "name": "Vete"
-      },
-      {
-       "id": 305697425,
-       "meals_id": 715499827,
-       "name": "Korn"
-      },
-      {
-       "id": 305697426,
-       "meals_id": 715499827,
-       "name": "Laktos"
-      },
-      {
-       "id": 305697427,
-       "meals_id": 715499827,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
@@ -156,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -221,6 +141,76 @@
        "id": 305697477,
        "meals_id": 715499886,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv i ugn med äpple och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305697493,
+       "meals_id": 715499906,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697494,
+       "meals_id": 715499906,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305697495,
+       "meals_id": 715499906,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ananassoppa med gräddklick",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 305697499,
+       "meals_id": 715499910,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697500,
+       "meals_id": 715499910,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar, baconfräs, lingonsylt, vitkålssallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305697501,
+       "meals_id": 715499913,
+       "name": "Senap"
+      },
+      {
+       "id": 305697502,
+       "meals_id": 715499913,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697503,
+       "meals_id": 715499913,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

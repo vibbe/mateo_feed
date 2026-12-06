@@ -5,89 +5,16 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Italiensk fläskköttgryta med pennepasta",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305667997,
-       "meals_id": 715461978,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305667998,
-       "meals_id": 715461978,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305667999,
-       "meals_id": 715461978,
-       "name": "Senap"
-      },
-      {
-       "id": 305668000,
-       "meals_id": 715461978,
-       "name": "Vete"
-      },
-      {
-       "id": 305668001,
-       "meals_id": 715461978,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305668002,
-       "meals_id": 715461978,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305668003,
-       "meals_id": 715461978,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Grönsaksbiff, potatis, vitlöksdressing",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305668004,
-       "meals_id": 715461983,
-       "name": "Senap"
-      },
-      {
-       "id": 305668005,
-       "meals_id": 715461983,
-       "name": "Ägg"
-      },
-      {
-       "id": 305668006,
-       "meals_id": 715461983,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +22,84 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skinksås, pennepasta",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305668012,
+       "meals_id": 715462002,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305668013,
+       "meals_id": 715462002,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305668014,
+       "meals_id": 715462002,
+       "name": "Senap"
+      },
+      {
+       "id": 305668015,
+       "meals_id": 715462002,
+       "name": "Vete"
+      },
+      {
+       "id": 305668016,
+       "meals_id": 715462002,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lins- och örtsås, pennepasta",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305668017,
+       "meals_id": 715462006,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305668018,
+       "meals_id": 715462006,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305668019,
+       "meals_id": 715462006,
+       "name": "Senap"
+      },
+      {
+       "id": 305668020,
+       "meals_id": 715462006,
+       "name": "Vete"
+      },
+      {
+       "id": 305668021,
+       "meals_id": 715462006,
+       "name": "Selleri"
+      },
+      {
+       "id": 305668022,
+       "meals_id": 715462006,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

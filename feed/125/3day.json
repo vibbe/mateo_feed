@@ -5,69 +5,16 @@
  "organization": "Flen Utbildning",
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Falukorv serveras med makaroner och tillbehör",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305661505,
-       "meals_id": 715454739,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305661506,
-       "meals_id": 715454739,
-       "name": "Senap"
-      },
-      {
-       "id": 305661507,
-       "meals_id": 715454739,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vegkorv serveras med makaroner och tillbehör",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305661518,
-       "meals_id": 715454746,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305661519,
-       "meals_id": 715454746,
-       "name": "Senap"
-      },
-      {
-       "id": 305661520,
-       "meals_id": 715454746,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +22,69 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingpanna med krämig sås på champinjoner och paprika serveras med ris",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305661547,
+       "meals_id": 715454764,
+       "name": "Vete"
+      },
+      {
+       "id": 305661548,
+       "meals_id": 715454764,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305661549,
+       "meals_id": 715454764,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305661550,
+       "meals_id": 715454764,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Krämig gryta på rostad svamp och örter serveras med ris",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305661557,
+       "meals_id": 715454769,
+       "name": "Vete"
+      },
+      {
+       "id": 305661558,
+       "meals_id": 715454769,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305661559,
+       "meals_id": 715454769,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305661560,
+       "meals_id": 715454769,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

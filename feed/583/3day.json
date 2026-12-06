@@ -5,79 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Crispy nuggets ärta med potatis & bea",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305711859,
-       "meals_id": 715519858,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305711860,
-       "meals_id": 715519858,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305711861,
-       "meals_id": 715519858,
-       "name": "Senap"
-      },
-      {
-       "id": 305711862,
-       "meals_id": 715519858,
-       "name": "Vete"
-      },
-      {
-       "id": 305711863,
-       "meals_id": 715519858,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ugnsbakad kycklingfilé med smör/örtslungad potatis & bea",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305711864,
-       "meals_id": 715519859,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305711865,
-       "meals_id": 715519859,
-       "name": "Ägg"
-      },
-      {
-       "id": 305711866,
-       "meals_id": 715519859,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -85,6 +22,37 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Raggmunkar med lingonsylt",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305711867,
+       "meals_id": 715519860,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305711868,
+       "meals_id": 715519860,
+       "name": "Ägg"
+      },
+      {
+       "id": 305711869,
+       "meals_id": 715519860,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

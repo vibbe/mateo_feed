@@ -5,55 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Hamburgare, bröd, potatismos, dressing, senap, ketchup, picklad rödlök, sallad",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305711793,
-       "meals_id": 715519813,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Chokladpudding",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 305711794,
-       "meals_id": 715519814,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Isterband, stuvad potatis, rödbetor, råkost",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305711795,
-       "meals_id": 715519815,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
@@ -96,7 +51,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -150,6 +105,45 @@
       {
        "id": 305711804,
        "meals_id": 715519821,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar, brunsås, kokt potatis, varma grönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305711805,
+       "meals_id": 715519822,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Frukt",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pytt i panna, stekt ägg, rödbetor, råkost",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305711806,
+       "meals_id": 715519824,
        "name": "Mjölk"
       }
      ],

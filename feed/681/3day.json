@@ -5,74 +5,16 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pannbiff med gräddsås, potatis och lingonsylt",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305687809,
-       "meals_id": 715488965,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305687810,
-       "meals_id": 715488965,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305687811,
-       "meals_id": 715488965,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blomkålsbiffar med gräddsås och kokt potatis",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305687812,
-       "meals_id": 715488966,
-       "name": "Vete"
-      },
-      {
-       "id": 305687813,
-       "meals_id": 715488966,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305687814,
-       "meals_id": 715488966,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305687815,
-       "meals_id": 715488966,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +22,59 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar, keso, lingonsylt",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305687847,
+       "meals_id": 715488983,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vitkål- och vegofärspaj",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305687859,
+       "meals_id": 715488990,
+       "name": "Vete"
+      },
+      {
+       "id": 305687860,
+       "meals_id": 715488990,
+       "name": "Havre"
+      },
+      {
+       "id": 305687861,
+       "meals_id": 715488990,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305687862,
+       "meals_id": 715488990,
+       "name": "Ägg"
+      },
+      {
+       "id": 305687863,
+       "meals_id": 715488990,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

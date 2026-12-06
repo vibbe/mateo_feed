@@ -5,69 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Falafel i pitabröd med röd kebabsås och vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305707890,
-       "meals_id": 715517211,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305707891,
-       "meals_id": 715517211,
-       "name": "Ägg"
-      },
-      {
-       "id": 305707892,
-       "meals_id": 715517211,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köttfärsröra med pitabröd, vitlöksdressing och röd kebabsås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305707893,
-       "meals_id": 715517214,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305707894,
-       "meals_id": 715517214,
-       "name": "Ägg"
-      },
-      {
-       "id": 305707895,
-       "meals_id": 715517214,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +22,49 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rotfruktsmedaljong med lingon",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305707896,
+       "meals_id": 715517219,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding med lingon",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305707897,
+       "meals_id": 715517221,
+       "name": "Vete"
+      },
+      {
+       "id": 305707898,
+       "meals_id": 715517221,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305707899,
+       "meals_id": 715517221,
+       "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

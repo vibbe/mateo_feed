@@ -5,68 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt falukorv med stuvade makaroner och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802749,
-       "meals_id": 715487274,
-       "name": "Korv",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Fruktsoppa",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802752,
-       "meals_id": 715487282,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Kallskuret kött med varm potatissallad och grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802754,
-       "meals_id": 715487288,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      },
-      {
-       "id": 125802755,
-       "meals_id": 715487288,
-       "name": "Nötkött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
@@ -129,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -176,6 +118,71 @@
        "name": "Potatis och rotfrukter",
        "color": "green",
        "icon": "carrot"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt falukorv med stuvade morötter och kokt potatis",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802801,
+       "meals_id": 715487429,
+       "name": "Korv",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Fruktkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802802,
+       "meals_id": 715487434,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Krämig tomatsoppa med pasta och smörgås med köttpålägg",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802803,
+       "meals_id": 715487448,
+       "name": "Soppor",
+       "color": "light-green",
+       "icon": "soup"
+      },
+      {
+       "id": 125802804,
+       "meals_id": 715487448,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      },
+      {
+       "id": 125802805,
+       "meals_id": 715487448,
+       "name": "Grönsaksrätt",
+       "color": "lime",
+       "icon": "climate"
       }
      ]
     }

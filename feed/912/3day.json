@@ -5,65 +5,16 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rostat bröd, smör & pålägg",
-     "type": "Frukost ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809408,
-       "meals_id": 715512708,
-       "name": "Frukost",
-       "color": "blue",
-       "icon": "coffee"
-      }
-     ]
-    },
-    {
-     "name": "Pastagratäng med kyckling",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Save the planet",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Bröd, smör, pålägg, frukt eller grönsak",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809409,
-       "meals_id": 715512714,
-       "name": "Mellanmål",
-       "color": "deep-orange",
-       "icon": "bread"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -71,6 +22,71 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Yoghurt, flingor, bröd , smör & pålägg",
+     "type": "Frukost ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809410,
+       "meals_id": 715512719,
+       "name": "Frukost",
+       "color": "blue",
+       "icon": "coffee"
+      }
+     ]
+    },
+    {
+     "name": "Spagetti & köttfärssås",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809411,
+       "meals_id": 715512722,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk pastasås & spagetti",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809412,
+       "meals_id": 715512723,
+       "name": "Tillbehör",
+       "color": "blue",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Bröd, smör, pålägg, yoghurt, flingor, äppelmos & kanel",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809413,
+       "meals_id": 715512725,
+       "name": "Mellanmål",
+       "color": "deep-orange",
+       "icon": "bread"
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

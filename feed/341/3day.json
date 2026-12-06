@@ -5,163 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärslimpa serveras med kokt potatis, gräddsås och inlagd gurka",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305667771,
-       "meals_id": 715461690,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305667772,
-       "meals_id": 715461690,
-       "name": "Vete"
-      },
-      {
-       "id": 305667773,
-       "meals_id": 715461690,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305667774,
-       "meals_id": 715461690,
-       "name": "Senap"
-      },
-      {
-       "id": 305667775,
-       "meals_id": 715461690,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125797235,
-       "meals_id": 715461690,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      },
-      {
-       "id": 125797236,
-       "meals_id": 715461690,
-       "name": "Nöt",
-       "color": "brown",
-       "icon": "meat"
-      },
-      {
-       "id": 125797237,
-       "meals_id": 715461690,
-       "name": "Prot.växlad",
-       "color": "deep-orange",
-       "icon": null
-      },
-      {
-       "id": 125797238,
-       "meals_id": 715461690,
-       "name": "Färs",
-       "color": "red",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Vegetarisk färslimpa",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305667776,
-       "meals_id": 715461700,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305667777,
-       "meals_id": 715461700,
-       "name": "Havre"
-      },
-      {
-       "id": 305667778,
-       "meals_id": 715461700,
-       "name": "Ägg"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125797240,
-       "meals_id": 715461700,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      },
-      {
-       "id": 125797241,
-       "meals_id": 715461700,
-       "name": "Färs",
-       "color": "red",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Mjölk med smörgås och pålägg",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305667783,
-       "meals_id": 715461704,
-       "name": "Vete"
-      },
-      {
-       "id": 305667784,
-       "meals_id": 715461704,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305667785,
-       "meals_id": 715461704,
-       "name": "Havre"
-      },
-      {
-       "id": 305667786,
-       "meals_id": 715461704,
-       "name": "Råg"
-      },
-      {
-       "id": 305667787,
-       "meals_id": 715461704,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125797242,
-       "meals_id": 715461704,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -169,6 +22,138 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttfärssås serveras med spaghetti",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305667803,
+       "meals_id": 715461727,
+       "name": "Selleri"
+      },
+      {
+       "id": 305667804,
+       "meals_id": 715461727,
+       "name": "Vete"
+      },
+      {
+       "id": 305667805,
+       "meals_id": 715461727,
+       "name": "Senap"
+      },
+      {
+       "id": 305667806,
+       "meals_id": 715461727,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": [
+      {
+       "id": 125797248,
+       "meals_id": 715461727,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      },
+      {
+       "id": 125797249,
+       "meals_id": 715461727,
+       "name": "Nöt",
+       "color": "brown",
+       "icon": "meat"
+      },
+      {
+       "id": 125797250,
+       "meals_id": 715461727,
+       "name": "Prot.växlad",
+       "color": "deep-orange",
+       "icon": null
+      },
+      {
+       "id": 125797251,
+       "meals_id": 715461727,
+       "name": "Färs",
+       "color": "red",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Färssås med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305667814,
+       "meals_id": 715461736,
+       "name": "Vete"
+      },
+      {
+       "id": 305667815,
+       "meals_id": 715461736,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305667816,
+       "meals_id": 715461736,
+       "name": "Senap"
+      },
+      {
+       "id": 305667817,
+       "meals_id": 715461736,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Yoghurt med granola och flingor",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305667818,
+       "meals_id": 715461739,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305667819,
+       "meals_id": 715461739,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305667820,
+       "meals_id": 715461739,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305667821,
+       "meals_id": 715461739,
+       "name": "Råg"
+      },
+      {
+       "id": 305667822,
+       "meals_id": 715461739,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125797254,
+       "meals_id": 715461739,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,43 +5,66 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
   {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Frukost ägg",
+     "name": "Frukost yoghurt",
      "type": "Frukost",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Middagskorv och potatismos",
+     "name": "Köttfärssås och spaghetti",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125800203,
-       "meals_id": 715471964,
-       "name": "Fläskkött",
-       "color": "orange",
-       "icon": "pork"
+       "id": 125800207,
+       "meals_id": 715471981,
+       "name": "Nötkött ",
+       "color": "red",
+       "icon": "meat"
+      },
+      {
+       "id": 125800208,
+       "meals_id": 715471981,
+       "name": "Klimartsmart",
+       "color": "light-green",
+       "icon": "climate"
       }
      ]
     },
     {
-     "name": "Tortellini serveras med italiensk tomatsås",
+     "name": "Vegetarisk Bolognese med spaghetti",
      "type": "Lunch 2",
      "allergens": [],
      "labels": [
       {
-       "id": 125800204,
-       "meals_id": 715471968,
+       "id": 125800210,
+       "meals_id": 715471985,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -54,8 +77,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125800205,
-       "meals_id": 715471970,
+       "id": 125800211,
+       "meals_id": 715471987,
        "name": "Tillbehör",
        "color": "light-green",
        "icon": null
@@ -69,22 +92,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

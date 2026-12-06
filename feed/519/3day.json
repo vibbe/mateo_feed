@@ -5,47 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk vårrulle med äggnudelwok och grönsaker",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305709799,
-       "meals_id": 715519054,
-       "name": "Ägg"
-      },
-      {
-       "id": 305709800,
-       "meals_id": 715519054,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709801,
-       "meals_id": 715519054,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -53,6 +22,43 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding med lingon",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305709802,
+       "meals_id": 715519057,
+       "name": "Vete"
+      },
+      {
+       "id": 305709803,
+       "meals_id": 715519057,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305709804,
+       "meals_id": 715519057,
+       "name": "Råg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar med lingon",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

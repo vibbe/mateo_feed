@@ -5,89 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lasagne på vegofärs",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305706253,
-       "meals_id": 715515555,
-       "name": "Vete"
-      },
-      {
-       "id": 305706254,
-       "meals_id": 715515555,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305706255,
-       "meals_id": 715515555,
-       "name": "Senap"
-      },
-      {
-       "id": 305706256,
-       "meals_id": 715515555,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305706257,
-       "meals_id": 715515555,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lasagne på vegofärs",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305706258,
-       "meals_id": 715515558,
-       "name": "Vete"
-      },
-      {
-       "id": 305706259,
-       "meals_id": 715515558,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305706260,
-       "meals_id": 715515558,
-       "name": "Senap"
-      },
-      {
-       "id": 305706261,
-       "meals_id": 715515558,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305706262,
-       "meals_id": 715515558,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +22,84 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med ost- och grönsakssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305706263,
+       "meals_id": 715515563,
+       "name": "Selleri"
+      },
+      {
+       "id": 305706264,
+       "meals_id": 715515563,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305706265,
+       "meals_id": 715515563,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305706266,
+       "meals_id": 715515563,
+       "name": "Vete"
+      },
+      {
+       "id": 305706267,
+       "meals_id": 715515563,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305706268,
+       "meals_id": 715515563,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastasås med rökt hönskött, Pasta",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305706269,
+       "meals_id": 715515564,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305706270,
+       "meals_id": 715515564,
+       "name": "Vete"
+      },
+      {
+       "id": 305706271,
+       "meals_id": 715515564,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305706272,
+       "meals_id": 715515564,
+       "name": "Senap"
+      },
+      {
+       "id": 305706273,
+       "meals_id": 715515564,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

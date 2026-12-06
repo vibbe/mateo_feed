@@ -5,84 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Veg.biffar, klyftpotatis",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305705589,
-       "meals_id": 715514909,
-       "name": "Vete"
-      },
-      {
-       "id": 305705590,
-       "meals_id": 715514909,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305705591,
-       "meals_id": 715514909,
-       "name": "Senap"
-      },
-      {
-       "id": 305705592,
-       "meals_id": 715514909,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305705593,
-       "meals_id": 715514909,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Biffar/Burgare, klyftpotatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305705594,
-       "meals_id": 715514914,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305705595,
-       "meals_id": 715514914,
-       "name": "Vete"
-      },
-      {
-       "id": 305705596,
-       "meals_id": 715514914,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305705597,
-       "meals_id": 715514914,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -90,6 +22,27 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Planeringsdag",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305705598,
+       "meals_id": 715514919,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

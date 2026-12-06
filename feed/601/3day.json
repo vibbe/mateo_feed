@@ -5,65 +5,76 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
   {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kikärtsbiff salsa vitlöksdressing klyftpotatis",
+     "name": "Pastasås med zucchini och kikärtor pasta",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305701540,
-       "meals_id": 715509041,
+       "id": 305701548,
+       "meals_id": 715509052,
        "name": "Mjölk"
-      },
-      {
-       "id": 305701541,
-       "meals_id": 715509041,
-       "name": "Ägg"
-      },
-      {
-       "id": 305701542,
-       "meals_id": 715509041,
-       "name": "Senap"
-      },
-      {
-       "id": 305701543,
-       "meals_id": 715509041,
-       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
     },
     {
-     "name": "Cevapcici salsa vitlöksdressing klyftpotatis",
+     "name": "Tortellini med tomat och örter i krämig ostsås med rökt höns",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305701544,
-       "meals_id": 715509043,
+       "id": 305701549,
+       "meals_id": 715509053,
        "name": "Mjölk"
       },
       {
-       "id": 305701545,
-       "meals_id": 715509043,
+       "id": 305701550,
+       "meals_id": 715509053,
+       "name": "Vete"
+      },
+      {
+       "id": 305701551,
+       "meals_id": 715509053,
        "name": "Ägg"
       },
       {
-       "id": 305701546,
-       "meals_id": 715509043,
+       "id": 305701552,
+       "meals_id": 715509053,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305701553,
+       "meals_id": 715509053,
        "name": "Senap"
       },
       {
-       "id": 305701547,
-       "meals_id": 715509043,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 305701554,
+       "meals_id": 715509053,
+       "name": "Sojabönor"
       }
      ],
      "labels": []
@@ -75,22 +86,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

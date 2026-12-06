@@ -5,69 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegoröra pitabröd med vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305710330,
-       "meals_id": 715519372,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305710331,
-       "meals_id": 715519372,
-       "name": "Ägg"
-      },
-      {
-       "id": 305710332,
-       "meals_id": 715519372,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklingfärsröra med pitabröd, vitlöksdressing och röd kebabsås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305710333,
-       "meals_id": 715519373,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305710334,
-       "meals_id": 715519373,
-       "name": "Ägg"
-      },
-      {
-       "id": 305710335,
-       "meals_id": 715519373,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +22,64 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegkorv med pasta",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305710336,
+       "meals_id": 715519374,
+       "name": "Selleri"
+      },
+      {
+       "id": 305710337,
+       "meals_id": 715519374,
+       "name": "Vete"
+      },
+      {
+       "id": 305710338,
+       "meals_id": 715519374,
+       "name": "Fisk"
+      },
+      {
+       "id": 305710339,
+       "meals_id": 715519374,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklinggrillkorv med pasta",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305710340,
+       "meals_id": 715519375,
+       "name": "Vete"
+      },
+      {
+       "id": 305710341,
+       "meals_id": 715519375,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305710342,
+       "meals_id": 715519375,
+       "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

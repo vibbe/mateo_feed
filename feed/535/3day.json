@@ -5,74 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Falafel med ris och vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305699293,
-       "meals_id": 715503313,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305699294,
-       "meals_id": 715503313,
-       "name": "Ägg"
-      },
-      {
-       "id": 305699295,
-       "meals_id": 715503313,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Koreansk bulgogi “firemeat” med ris",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305699296,
-       "meals_id": 715503319,
-       "name": "Vete"
-      },
-      {
-       "id": 305699297,
-       "meals_id": 715503319,
-       "name": "Havre"
-      },
-      {
-       "id": 305699298,
-       "meals_id": 715503319,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305699299,
-       "meals_id": 715503319,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +22,49 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rotfruktsmedaljong med lingon",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305699300,
+       "meals_id": 715503345,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding med lingon",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305699301,
+       "meals_id": 715503351,
+       "name": "Vete"
+      },
+      {
+       "id": 305699302,
+       "meals_id": 715503351,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305699303,
+       "meals_id": 715503351,
+       "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

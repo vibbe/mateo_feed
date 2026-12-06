@@ -5,79 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Färslimpa på baljväxter med kokt potatis och brunsås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305705671,
-       "meals_id": 715515009,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305705672,
-       "meals_id": 715515009,
-       "name": "Lupin"
-      },
-      {
-       "id": 305705673,
-       "meals_id": 715515009,
-       "name": "Ägg"
-      },
-      {
-       "id": 305705674,
-       "meals_id": 715515009,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Färslimpa med brunsås och kokt potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305705675,
-       "meals_id": 715515010,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305705676,
-       "meals_id": 715515010,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305705677,
-       "meals_id": 715515010,
-       "name": "Ägg"
-      },
-      {
-       "id": 305705678,
-       "meals_id": 715515010,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -85,6 +22,89 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sojakorvstroganoff med havreris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305705679,
+       "meals_id": 715515014,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305705680,
+       "meals_id": 715515014,
+       "name": "Vete"
+      },
+      {
+       "id": 305705681,
+       "meals_id": 715515014,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305705682,
+       "meals_id": 715515014,
+       "name": "Havre"
+      },
+      {
+       "id": 305705683,
+       "meals_id": 715515014,
+       "name": "Råg"
+      },
+      {
+       "id": 305705684,
+       "meals_id": 715515014,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korvstroganoff med havreris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305705685,
+       "meals_id": 715515016,
+       "name": "Vete"
+      },
+      {
+       "id": 305705686,
+       "meals_id": 715515016,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305705687,
+       "meals_id": 715515016,
+       "name": "Havre"
+      },
+      {
+       "id": 305705688,
+       "meals_id": 715515016,
+       "name": "Råg"
+      },
+      {
+       "id": 305705689,
+       "meals_id": 715515016,
+       "name": "Korn"
+      },
+      {
+       "id": 305705690,
+       "meals_id": 715515016,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

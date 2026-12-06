@@ -5,58 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pannbiff, gräddsås, potatis",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 305689124,
-       "meals_id": 715490814,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305689125,
-       "meals_id": 715490814,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fläsklägg Rotmos Senapsås",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 305689137,
-       "meals_id": 715490818,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305689138,
-       "meals_id": 715490818,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305689139,
-       "meals_id": 715490818,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
@@ -102,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -154,6 +106,84 @@
       {
        "id": 305689214,
        "meals_id": 715490887,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fisksoppa, mjukt bröd",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 305689227,
+       "meals_id": 715490904,
+       "name": "Selleri"
+      },
+      {
+       "id": 305689228,
+       "meals_id": 715490904,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305689229,
+       "meals_id": 715490904,
+       "name": "Senap"
+      },
+      {
+       "id": 305689230,
+       "meals_id": 715490904,
+       "name": "Blötdjur"
+      },
+      {
+       "id": 305689231,
+       "meals_id": 715490904,
+       "name": "Fisk"
+      },
+      {
+       "id": 305689232,
+       "meals_id": 715490904,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305689233,
+       "meals_id": 715490904,
+       "name": "Vete"
+      },
+      {
+       "id": 305689234,
+       "meals_id": 715490904,
+       "name": "Råg"
+      },
+      {
+       "id": 305689235,
+       "meals_id": 715490904,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Skinksås, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 305689245,
+       "meals_id": 715490911,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689246,
+       "meals_id": 715490911,
        "name": "Mjölk"
       }
      ],

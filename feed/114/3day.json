@@ -5,43 +5,16 @@
  "organization": "Uppsala",
  "organizationSlug": "uppsala",
  "county": "Uppsala län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kålpudding med gräddsås, kokt potatis och lingonsylt",
-     "type": "Lunch dagens husman",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ugnspannkaka med baconfräs och lingonsylt",
-     "type": "Dagens alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Medelhavsgratäng med soltorkade tomater",
-     "type": "Dagens gröna",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -49,6 +22,33 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pölsa med kokt potatis och rödbetor",
+     "type": "Lunch dagens husman",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med lax och skaldjur",
+     "type": "Dagens alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Grön ärtbiff med vitlökscréme och kokt potatis",
+     "type": "Dagens gröna",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,89 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Greenburger serveras med hamburgerbröd och tillbehör",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704319,
-       "meals_id": 715512827,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305704320,
-       "meals_id": 715512827,
-       "name": "Ägg"
-      },
-      {
-       "id": 305704321,
-       "meals_id": 715512827,
-       "name": "Senap"
-      },
-      {
-       "id": 305704322,
-       "meals_id": 715512827,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305704323,
-       "meals_id": 715512827,
-       "name": "Sesamfrön"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Sloppy Joe 50/50 serveras med hamburgebröd och tillbehör",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305704324,
-       "meals_id": 715512829,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305704325,
-       "meals_id": 715512829,
-       "name": "Ägg"
-      },
-      {
-       "id": 305704326,
-       "meals_id": 715512829,
-       "name": "Senap"
-      },
-      {
-       "id": 305704327,
-       "meals_id": 715512829,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305704328,
-       "meals_id": 715512829,
-       "name": "Sesamfrön"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +22,33 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rotfruktsmedaljong med lingon",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305704329,
+       "meals_id": 715512836,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar med lingon",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

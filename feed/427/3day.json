@@ -5,65 +5,61 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
   {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
+   "date": "2026-12-05",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Okonomiyaki och sojadressing",
+     "name": "Sojafärssås och spagetti",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305701389,
-       "meals_id": 715508763,
-       "name": "Ägg"
+       "id": 305701397,
+       "meals_id": 715508776,
+       "name": "Selleri"
       },
       {
-       "id": 305701390,
-       "meals_id": 715508763,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305701391,
-       "meals_id": 715508763,
+       "id": 305701398,
+       "meals_id": 715508776,
        "name": "Sojabönor"
       }
      ],
      "labels": []
     },
     {
-     "name": "Mac and cheese",
+     "name": "Spagetti och köttfärssås",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305701392,
-       "meals_id": 715508766,
+       "id": 305701399,
+       "meals_id": 715508780,
+       "name": "Selleri"
+      },
+      {
+       "id": 305701400,
+       "meals_id": 715508780,
        "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305701393,
-       "meals_id": 715508766,
-       "name": "Senap"
-      },
-      {
-       "id": 305701394,
-       "meals_id": 715508766,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305701395,
-       "meals_id": 715508766,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305701396,
-       "meals_id": 715508766,
-       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
@@ -75,22 +71,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

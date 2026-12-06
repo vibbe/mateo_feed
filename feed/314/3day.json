@@ -5,120 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-05",
- "built": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-06",
+ "built": "2026-12-06T03:52:14+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Currykyckling med kokosgrädde serveras med Blynäsris",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305657832,
-       "meals_id": 715450036,
-       "name": "Vete"
-      },
-      {
-       "id": 305657833,
-       "meals_id": 715450036,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305657834,
-       "meals_id": 715450036,
-       "name": "Havre"
-      },
-      {
-       "id": 305657835,
-       "meals_id": 715450036,
-       "name": "Råg"
-      },
-      {
-       "id": 305657836,
-       "meals_id": 715450036,
-       "name": "Korn"
-      },
-      {
-       "id": 305657837,
-       "meals_id": 715450036,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305657838,
-       "meals_id": 715450036,
-       "name": "Laktos"
-      },
-      {
-       "id": 305657839,
-       "meals_id": 715450036,
-       "name": "Selleri"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794608,
-       "meals_id": 715450036,
-       "name": "Fågel",
-       "color": "amber",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Kökets mellanmåls val",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305657848,
-       "meals_id": 715450045,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305657849,
-       "meals_id": 715450045,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305657850,
-       "meals_id": 715450045,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305657851,
-       "meals_id": 715450045,
-       "name": "Råg"
-      },
-      {
-       "id": 305657852,
-       "meals_id": 715450045,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794612,
-       "meals_id": 715450045,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-05",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -126,6 +22,97 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ost- och broccolisås serveras med pasta, toppas med pangrattato",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305657864,
+       "meals_id": 715450065,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657865,
+       "meals_id": 715450065,
+       "name": "Laktos"
+      },
+      {
+       "id": 305657866,
+       "meals_id": 715450065,
+       "name": "Vete"
+      },
+      {
+       "id": 305657867,
+       "meals_id": 715450065,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794617,
+       "meals_id": 715450065,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      },
+      {
+       "id": 125794618,
+       "meals_id": 715450065,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Yoghurt med granola och flingor",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305657872,
+       "meals_id": 715450079,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657873,
+       "meals_id": 715450079,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305657874,
+       "meals_id": 715450079,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305657875,
+       "meals_id": 715450079,
+       "name": "Råg"
+      },
+      {
+       "id": 305657876,
+       "meals_id": 715450079,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794621,
+       "meals_id": 715450079,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }
