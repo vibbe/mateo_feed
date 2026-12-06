@@ -15,7 +15,8 @@ on:
     # Makes no API requests.
     - cron: "5 23 * * *"
     # Backup for the daily run, changes nothing if that one has already run.
-    - cron: "35 1 * * *"
+    # Not on Saturdays (UTC): the Saturday 06:00 run above already rebuilds the 3-day feeds.
+    - cron: "35 1 * * 0-5"
   workflow_dispatch:
     inputs:
       mode:
@@ -53,7 +54,7 @@ jobs:
       - name: Build feed
         run: |
           case "${{ github.event.schedule }}" in
-            "5 23 * * *"|"35 1 * * *") MODE=daily ;;
+            "5 23 * * *"|"35 1 * * 0-5") MODE=daily ;;
             *) MODE="${{ inputs.mode || 'full' }}" ;;
           esac
           if [ "$MODE" = "daily" ]; then
