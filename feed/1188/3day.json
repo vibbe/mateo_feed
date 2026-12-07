@@ -5,24 +5,16 @@
  "organization": "Mörbylånga",
  "organizationSlug": "morbylanga",
  "county": "Kalmar län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -30,6 +22,45 @@
    "weekday": "Måndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med ost och skinksås, grönsaker",
+     "type": "Kyld Portion 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pannbiff m lök, sås, kokt potatis, grönsaker",
+     "type": "Kyld Portion 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stekt fisk med citron och dragonsås, potatismos och grönsaker",
+     "type": "Kyld Portion 3",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Citron & vitlökskryddad fläskkarré, potatis, gräddsås och kokta grönsaker",
+     "type": "Kyld Portion 4",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Apelsinkyckling, ris och kokta grönsaker",
+     "type": "Kyld Portion 5",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +87,62 @@
        "id": 305706783,
        "meals_id": 715515965,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Green nuggets med havreris och vitlöksdressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305706784,
+       "meals_id": 715515970,
+       "name": "Vete"
+      },
+      {
+       "id": 305706785,
+       "meals_id": 715515970,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305706786,
+       "meals_id": 715515970,
+       "name": "Havre"
+      },
+      {
+       "id": 305706787,
+       "meals_id": 715515970,
+       "name": "Råg"
+      },
+      {
+       "id": 305706788,
+       "meals_id": 715515970,
+       "name": "Korn"
+      },
+      {
+       "id": 305706789,
+       "meals_id": 715515970,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305706790,
+       "meals_id": 715515970,
+       "name": "Ägg"
+      },
+      {
+       "id": 305706791,
+       "meals_id": 715515970,
+       "name": "Senap"
       }
      ],
      "labels": []

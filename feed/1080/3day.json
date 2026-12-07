@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kokt fisk med ägg & persiljesås",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809472,
-       "meals_id": 715512914,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Äppelpaj med vaniljvisp",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809473,
-       "meals_id": 715512915,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Spenatpaj med fetaost och kall sås",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809474,
-       "meals_id": 715512916,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
@@ -108,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -169,6 +118,71 @@
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kålpudding med sås & potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809482,
+       "meals_id": 715512936,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Kockens val",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809483,
+       "meals_id": 715512937,
+       "name": "Tillbehör",
+       "color": "blue",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Vaniljpannacotta",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809484,
+       "meals_id": 715512940,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Smörgås med köttbullar & rödbetssallad",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809485,
+       "meals_id": 715512945,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
       }
      ]
     }

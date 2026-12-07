@@ -5,58 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fläskkarré, potatis, gräddsås",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 305689164,
-       "meals_id": 715490847,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305689165,
-       "meals_id": 715490847,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Grekisk biff potatis gräddsås",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 305689177,
-       "meals_id": 715490852,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305689178,
-       "meals_id": 715490852,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305689179,
-       "meals_id": 715490852,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
@@ -112,7 +64,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -184,6 +136,43 @@
       {
        "id": 305689246,
        "meals_id": 715490911,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biffar sås kokt potatis",
+     "type": "Lunch ML",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Dillkött, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 305689261,
+       "meals_id": 715490933,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689262,
+       "meals_id": 715490933,
+       "name": "Selleri"
+      },
+      {
+       "id": 305689263,
+       "meals_id": 715490933,
        "name": "Mjölk"
       }
      ],

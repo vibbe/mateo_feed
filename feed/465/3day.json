@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -100,6 +92,79 @@
        "id": 305705690,
        "meals_id": 715515016,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lasagne på vegofärs",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305705691,
+       "meals_id": 715515018,
+       "name": "Vete"
+      },
+      {
+       "id": 305705692,
+       "meals_id": 715515018,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305705693,
+       "meals_id": 715515018,
+       "name": "Senap"
+      },
+      {
+       "id": 305705694,
+       "meals_id": 715515018,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305705695,
+       "meals_id": 715515018,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lasagne på vegofärs",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305705696,
+       "meals_id": 715515020,
+       "name": "Vete"
+      },
+      {
+       "id": 305705697,
+       "meals_id": 715515020,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305705698,
+       "meals_id": 715515020,
+       "name": "Senap"
+      },
+      {
+       "id": 305705699,
+       "meals_id": 715515020,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305705700,
+       "meals_id": 715515020,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

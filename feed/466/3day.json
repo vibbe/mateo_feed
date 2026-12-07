@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +87,109 @@
        "id": 305705931,
        "meals_id": 715515203,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Quorngryta med havreris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305705932,
+       "meals_id": 715515207,
+       "name": "Vete"
+      },
+      {
+       "id": 305705933,
+       "meals_id": 715515207,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305705934,
+       "meals_id": 715515207,
+       "name": "Havre"
+      },
+      {
+       "id": 305705935,
+       "meals_id": 715515207,
+       "name": "Råg"
+      },
+      {
+       "id": 305705936,
+       "meals_id": 715515207,
+       "name": "Korn"
+      },
+      {
+       "id": 305705937,
+       "meals_id": 715515207,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305705938,
+       "meals_id": 715515207,
+       "name": "Ägg"
+      },
+      {
+       "id": 305705939,
+       "meals_id": 715515207,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklinggryta med havreris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305705940,
+       "meals_id": 715515209,
+       "name": "Vete"
+      },
+      {
+       "id": 305705941,
+       "meals_id": 715515209,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305705942,
+       "meals_id": 715515209,
+       "name": "Havre"
+      },
+      {
+       "id": 305705943,
+       "meals_id": 715515209,
+       "name": "Råg"
+      },
+      {
+       "id": 305705944,
+       "meals_id": 715515209,
+       "name": "Korn"
+      },
+      {
+       "id": 305705945,
+       "meals_id": 715515209,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305705946,
+       "meals_id": 715515209,
+       "name": "Ägg"
+      },
+      {
+       "id": 305705947,
+       "meals_id": 715515209,
+       "name": "Senap"
       }
      ],
      "labels": []

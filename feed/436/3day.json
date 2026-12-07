@@ -5,24 +5,16 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +62,74 @@
        "id": 305685620,
        "meals_id": 715486660,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lättpanerad fisk, green and garlic, potatis",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305685637,
+       "meals_id": 715486674,
+       "name": "Fisk"
+      },
+      {
+       "id": 305685638,
+       "meals_id": 715486674,
+       "name": "Vete"
+      },
+      {
+       "id": 305685639,
+       "meals_id": 715486674,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305685640,
+       "meals_id": 715486674,
+       "name": "Senap"
+      },
+      {
+       "id": 305685641,
+       "meals_id": 715486674,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lins- och morotsbiff, limedressing, bulgur",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305685649,
+       "meals_id": 715486679,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305685650,
+       "meals_id": 715486679,
+       "name": "Senap"
+      },
+      {
+       "id": 305685651,
+       "meals_id": 715486679,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305685652,
+       "meals_id": 715486679,
+       "name": "Vete"
       }
      ],
      "labels": []

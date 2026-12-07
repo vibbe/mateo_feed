@@ -5,24 +5,16 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -90,6 +82,69 @@
        "id": 305691358,
        "meals_id": 715492897,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Grillkorv med potatismos och gurkmajonnäs",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305691393,
+       "meals_id": 715492922,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305691394,
+       "meals_id": 715492922,
+       "name": "Vete"
+      },
+      {
+       "id": 305691395,
+       "meals_id": 715492922,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Veggiekorv med potatismos och gurkmajonnäs",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305691396,
+       "meals_id": 715492928,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305691397,
+       "meals_id": 715492928,
+       "name": "Ägg"
+      },
+      {
+       "id": 305691398,
+       "meals_id": 715492928,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305691399,
+       "meals_id": 715492928,
+       "name": "Vete"
+      },
+      {
+       "id": 305691400,
+       "meals_id": 715492928,
+       "name": "Senap"
       }
      ],
      "labels": []

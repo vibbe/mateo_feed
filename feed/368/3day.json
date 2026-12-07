@@ -5,24 +5,16 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -132,6 +124,69 @@
        "name": "Fläskkött",
        "color": "green",
        "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tortellini i ost och broccolisås",
+     "type": "Alt1",
+     "allergens": [
+      {
+       "id": 305657986,
+       "meals_id": 715450223,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657987,
+       "meals_id": 715450223,
+       "name": "Vete"
+      },
+      {
+       "id": 305657988,
+       "meals_id": 715450223,
+       "name": "Ägg"
+      },
+      {
+       "id": 305657989,
+       "meals_id": 715450223,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305657990,
+       "meals_id": 715450223,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794656,
+       "meals_id": 715450223,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125794659,
+       "meals_id": 715450232,
+       "name": "Köket väljer",
+       "color": "teal",
+       "icon": "coffee"
       }
      ]
     }

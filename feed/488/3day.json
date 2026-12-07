@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +67,69 @@
        "id": 305702242,
        "meals_id": 715510021,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk schnitzel med kokt potatis och brunsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305702243,
+       "meals_id": 715510025,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305702244,
+       "meals_id": 715510025,
+       "name": "Vete"
+      },
+      {
+       "id": 305702245,
+       "meals_id": 715510025,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305702246,
+       "meals_id": 715510025,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "kökets val",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305702247,
+       "meals_id": 715510027,
+       "name": "Vete"
+      },
+      {
+       "id": 305702248,
+       "meals_id": 715510027,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305702249,
+       "meals_id": 715510027,
+       "name": "Senap"
+      },
+      {
+       "id": 305702250,
+       "meals_id": 715510027,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

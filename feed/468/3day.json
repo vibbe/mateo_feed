@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -63,6 +55,42 @@
        "id": 305706074,
        "meals_id": 715515350,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med sojafärssås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305706075,
+       "meals_id": 715515356,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305706076,
+       "meals_id": 715515356,
+       "name": "Vete"
+      },
+      {
+       "id": 305706077,
+       "meals_id": 715515356,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305706078,
+       "meals_id": 715515356,
+       "name": "Senap"
       }
      ],
      "labels": []

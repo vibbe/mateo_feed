@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -58,6 +50,47 @@
        "id": 305704615,
        "meals_id": 715513264,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig pastagratäng med skinka",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305704616,
+       "meals_id": 715513271,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305704617,
+       "meals_id": 715513271,
+       "name": "Senap"
+      },
+      {
+       "id": 305704618,
+       "meals_id": 715513271,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305704619,
+       "meals_id": 715513271,
+       "name": "Selleri"
+      },
+      {
+       "id": 305704620,
+       "meals_id": 715513271,
+       "name": "Mjölk"
       }
      ],
      "labels": []

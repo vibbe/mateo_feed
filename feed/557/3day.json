@@ -5,95 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Oxbringa med pepparrotssås och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305698894,
-       "meals_id": 715502325,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305698895,
-       "meals_id": 715502325,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Citronpudding med bärkompott",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 305698896,
-       "meals_id": 715502328,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305698897,
-       "meals_id": 715502328,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305698898,
-       "meals_id": 715502328,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ugnsbakad kummel med pankotäcke, kall dillsås och kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305698904,
-       "meals_id": 715502335,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305698905,
-       "meals_id": 715502335,
-       "name": "Ägg"
-      },
-      {
-       "id": 305698906,
-       "meals_id": 715502335,
-       "name": "Senap"
-      },
-      {
-       "id": 305698907,
-       "meals_id": 715502335,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305698908,
-       "meals_id": 715502335,
-       "name": "Fisk"
-      },
-      {
-       "id": 305698909,
-       "meals_id": 715502335,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
@@ -156,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -214,6 +129,91 @@
       {
        "id": 305698937,
        "meals_id": 715502392,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnsbakad makaronipudding",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305698946,
+       "meals_id": 715502419,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305698947,
+       "meals_id": 715502419,
+       "name": "Senap"
+      },
+      {
+       "id": 305698948,
+       "meals_id": 715502419,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305698949,
+       "meals_id": 715502419,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305698950,
+       "meals_id": 715502419,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Persikahalva med vaniljkvarg",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 305698954,
+       "meals_id": 715502429,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Västerbotten- och viltpaj med pepparrotscrème",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305698957,
+       "meals_id": 715502433,
+       "name": "Vete"
+      },
+      {
+       "id": 305698958,
+       "meals_id": 715502433,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305698959,
+       "meals_id": 715502433,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305698960,
+       "meals_id": 715502433,
+       "name": "Ägg"
+      },
+      {
+       "id": 305698961,
+       "meals_id": 715502433,
        "name": "Svaveldioxid eller sulfit"
       }
      ],

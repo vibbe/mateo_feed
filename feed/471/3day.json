@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +87,49 @@
        "id": 305706474,
        "meals_id": 715515705,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisgratäng med kokt potatis,sill",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305706475,
+       "meals_id": 715515709,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305706476,
+       "meals_id": 715515709,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskgratäng med dill sås och kokt potatis,sill",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305706477,
+       "meals_id": 715515710,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305706478,
+       "meals_id": 715515710,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,80 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pepparrotskött, sås, potatis, broccoli",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305697438,
-       "meals_id": 715499845,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305697439,
-       "meals_id": 715499845,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Äppelpaj, vaniljsås",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 305697442,
-       "meals_id": 715499849,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305697443,
-       "meals_id": 715499849,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305697444,
-       "meals_id": 715499849,
-       "name": "Vete"
-      },
-      {
-       "id": 305697445,
-       "meals_id": 715499849,
-       "name": "Havre"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Prinskorv med omelett, stekt potatis och rårivna morötter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305697451,
-       "meals_id": 715499855,
-       "name": "Ägg"
-      },
-      {
-       "id": 305697452,
-       "meals_id": 715499855,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
@@ -146,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -211,6 +141,80 @@
        "id": 305697503,
        "meals_id": 715499913,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lättpanerad fisk med kall sås, potatis och kokta tricoloregrönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305697514,
+       "meals_id": 715499933,
+       "name": "Fisk"
+      },
+      {
+       "id": 305697515,
+       "meals_id": 715499933,
+       "name": "Vete"
+      },
+      {
+       "id": 305697516,
+       "meals_id": 715499933,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305697517,
+       "meals_id": 715499933,
+       "name": "Senap"
+      },
+      {
+       "id": 305697518,
+       "meals_id": 715499933,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Päronkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fläskpannkaka med sylt och grädde",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305697523,
+       "meals_id": 715499940,
+       "name": "Ägg"
+      },
+      {
+       "id": 305697524,
+       "meals_id": 715499940,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697525,
+       "meals_id": 715499940,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305697526,
+       "meals_id": 715499940,
+       "name": "Vete"
       }
      ],
      "labels": []

@@ -5,85 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fläskkorv, pepparrotssås, potatis, amerikansk grönsaksblandning",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305663009,
-       "meals_id": 715456529,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305663010,
-       "meals_id": 715456529,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kladdkaka, vispad grädde",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 305663011,
-       "meals_id": 715456532,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305663012,
-       "meals_id": 715456532,
-       "name": "Vete"
-      },
-      {
-       "id": 305663013,
-       "meals_id": 715456532,
-       "name": "Ägg"
-      },
-      {
-       "id": 305663014,
-       "meals_id": 715456532,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Gräddstuvad pytt i panna, rödbetor",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305663015,
-       "meals_id": 715456537,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305663016,
-       "meals_id": 715456537,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305663017,
-       "meals_id": 715456537,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
@@ -150,7 +75,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -268,6 +193,125 @@
        "id": 305663078,
        "meals_id": 715456605,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgratäng med citron och dill, potatis, ärter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305663093,
+       "meals_id": 715456627,
+       "name": "Fisk"
+      },
+      {
+       "id": 305663094,
+       "meals_id": 715456627,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305663095,
+       "meals_id": 715456627,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar, rödbetssallad, potatis",
+     "type": "Lunch alt.",
+     "allergens": [
+      {
+       "id": 305663096,
+       "meals_id": 715456632,
+       "name": "Senap"
+      },
+      {
+       "id": 305663097,
+       "meals_id": 715456632,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blåbärsvisp",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 305663101,
+       "meals_id": 715456639,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lasagne med spenat och keso, slottsgrönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305663106,
+       "meals_id": 715456645,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305663107,
+       "meals_id": 715456645,
+       "name": "Senap"
+      },
+      {
+       "id": 305663108,
+       "meals_id": 715456645,
+       "name": "Vete"
+      },
+      {
+       "id": 305663109,
+       "meals_id": 715456645,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Raggmunk 2",
+     "type": "Middag alt.",
+     "allergens": [
+      {
+       "id": 305663110,
+       "meals_id": 715456651,
+       "name": "Laktos"
+      },
+      {
+       "id": 305663111,
+       "meals_id": 715456651,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305663112,
+       "meals_id": 715456651,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305663113,
+       "meals_id": 715456651,
+       "name": "Vete"
+      },
+      {
+       "id": 305663114,
+       "meals_id": 715456651,
+       "name": "Ägg"
       }
      ],
      "labels": []

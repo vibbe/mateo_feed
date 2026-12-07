@@ -5,24 +5,16 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -94,6 +86,59 @@
       {
        "id": 305669330,
        "meals_id": 715463604,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgratäng med citron och dill, potatis",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305669339,
+       "meals_id": 715463619,
+       "name": "Fisk"
+      },
+      {
+       "id": 305669340,
+       "meals_id": 715463619,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305669341,
+       "meals_id": 715463619,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Rotfruktspytt, vitlöksdressing",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305669344,
+       "meals_id": 715463624,
+       "name": "Senap"
+      },
+      {
+       "id": 305669345,
+       "meals_id": 715463624,
+       "name": "Ägg"
+      },
+      {
+       "id": 305669346,
+       "meals_id": 715463624,
        "name": "Mjölk"
       }
      ],

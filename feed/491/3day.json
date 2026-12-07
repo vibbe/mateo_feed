@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +87,81 @@
        "id": 305702647,
        "meals_id": 715510562,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fastfood Tuesday:",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305702648,
+       "meals_id": 715510570,
+       "name": "Vete"
+      },
+      {
+       "id": 305702649,
+       "meals_id": 715510570,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305702650,
+       "meals_id": 715510570,
+       "name": "Senap"
+      },
+      {
+       "id": 305702651,
+       "meals_id": 715510570,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305702652,
+       "meals_id": 715510570,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Afrikansk färsröra, bulgur, libabröd, kokosbanan, vitlöksdressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305702653,
+       "meals_id": 715510572,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "köket väljer andra rätt",
+     "type": "Extra",
+     "allergens": [
+      {
+       "id": 305702654,
+       "meals_id": 715510578,
+       "name": "Vete"
+      },
+      {
+       "id": 305702655,
+       "meals_id": 715510578,
+       "name": "Senap"
+      },
+      {
+       "id": 305702656,
+       "meals_id": 715510578,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

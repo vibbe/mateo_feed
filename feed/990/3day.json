@@ -5,75 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Flygande Jakob med ris och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802768,
-       "meals_id": 715487323,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Fruktcocktail med vispgrädde",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802771,
-       "meals_id": 715487332,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Köttfärspaj med tacosmak, dressing och grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802775,
-       "meals_id": 715487340,
-       "name": "Äggrätter",
-       "color": "yellow",
-       "icon": "egg"
-      },
-      {
-       "id": 125802776,
-       "meals_id": 715487340,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      },
-      {
-       "id": 125802777,
-       "meals_id": 715487340,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
@@ -122,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -183,6 +118,64 @@
        "name": "Grönsaksrätt",
        "color": "lime",
        "icon": "climate"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fiskpanett med Rhode Island, kokt potatis och grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802815,
+       "meals_id": 715487480,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Fruktsoppa",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802818,
+       "meals_id": 715487488,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Gräddstuvad pytt i panna, inlagd rödbeta och grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802821,
+       "meals_id": 715487500,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      },
+      {
+       "id": 125802822,
+       "meals_id": 715487500,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     }

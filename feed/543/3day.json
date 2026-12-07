@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +87,79 @@
        "id": 305700448,
        "meals_id": 715506372,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305700449,
+       "meals_id": 715506383,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305700450,
+       "meals_id": 715506383,
+       "name": "Vete"
+      },
+      {
+       "id": 305700451,
+       "meals_id": 715506383,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305700452,
+       "meals_id": 715506383,
+       "name": "Råg"
+      },
+      {
+       "id": 305700453,
+       "meals_id": 715506383,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305700454,
+       "meals_id": 715506387,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305700455,
+       "meals_id": 715506387,
+       "name": "Vete"
+      },
+      {
+       "id": 305700456,
+       "meals_id": 715506387,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305700457,
+       "meals_id": 715506387,
+       "name": "Råg"
+      },
+      {
+       "id": 305700458,
+       "meals_id": 715506387,
+       "name": "Korn"
       }
      ],
      "labels": []

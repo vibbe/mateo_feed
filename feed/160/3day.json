@@ -5,24 +5,16 @@
  "organization": "Flen Utbildning",
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +72,84 @@
        "id": 305670185,
        "meals_id": 715464791,
        "name": "Laktos"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar serveras med kokt potatis, gräddsås och tillbehör",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305670193,
+       "meals_id": 715464806,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305670194,
+       "meals_id": 715464806,
+       "name": "Laktos"
+      },
+      {
+       "id": 305670195,
+       "meals_id": 715464806,
+       "name": "Vete"
+      },
+      {
+       "id": 305670196,
+       "meals_id": 715464806,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Rödbetsbiffar serveras med kokt potatis och kall sås",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305670203,
+       "meals_id": 715464815,
+       "name": "Ägg"
+      },
+      {
+       "id": 305670204,
+       "meals_id": 715464815,
+       "name": "Senap"
+      },
+      {
+       "id": 305670205,
+       "meals_id": 715464815,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305670206,
+       "meals_id": 715464815,
+       "name": "Laktos"
+      },
+      {
+       "id": 305670207,
+       "meals_id": 715464815,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305670208,
+       "meals_id": 715464815,
+       "name": "Vete"
+      },
+      {
+       "id": 305670209,
+       "meals_id": 715464815,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

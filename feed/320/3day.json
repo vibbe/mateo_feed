@@ -5,24 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-06",
- "built": "2026-12-06T03:52:14+00:00",
+ "today": "2026-12-07",
+ "built": "2026-12-07T04:10:37+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-06",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -30,6 +22,124 @@
    "weekday": "Måndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Basilika- och parmesansås serveras med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305661006,
+       "meals_id": 715454349,
+       "name": "Vete"
+      },
+      {
+       "id": 305661007,
+       "meals_id": 715454349,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305661008,
+       "meals_id": 715454349,
+       "name": "Ägg"
+      },
+      {
+       "id": 305661009,
+       "meals_id": 715454349,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795567,
+       "meals_id": 715454349,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      },
+      {
+       "id": 125795568,
+       "meals_id": 715454349,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Ratatouille serveras med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305661021,
+       "meals_id": 715454356,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795573,
+       "meals_id": 715454356,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      },
+      {
+       "id": 125795574,
+       "meals_id": 715454356,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Mjölk med smörgås och pålägg",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305661024,
+       "meals_id": 715454365,
+       "name": "Vete"
+      },
+      {
+       "id": 305661025,
+       "meals_id": 715454365,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305661026,
+       "meals_id": 715454365,
+       "name": "Havre"
+      },
+      {
+       "id": 305661027,
+       "meals_id": 715454365,
+       "name": "Råg"
+      },
+      {
+       "id": 305661028,
+       "meals_id": 715454365,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795575,
+       "meals_id": 715454365,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }
