@@ -5,80 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklingfilé, currysås, ris, romanescogrönsaker",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305697468,
-       "meals_id": 715499873,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305697469,
-       "meals_id": 715499873,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305697470,
-       "meals_id": 715499873,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Glass med chokladsås",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 305697473,
-       "meals_id": 715499880,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305697474,
-       "meals_id": 715499880,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Sill med ägghalva, gräslökssås och kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305697475,
-       "meals_id": 715499886,
-       "name": "Fisk"
-      },
-      {
-       "id": 305697476,
-       "meals_id": 715499886,
-       "name": "Ägg"
-      },
-      {
-       "id": 305697477,
-       "meals_id": 715499886,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -146,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -215,6 +145,61 @@
        "id": 305697526,
        "meals_id": 715499940,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Citronkyckling, Kokt ris, Grönsallad",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305697540,
+       "meals_id": 715499959,
+       "name": "Selleri"
+      },
+      {
+       "id": 305697541,
+       "meals_id": 715499959,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697542,
+       "meals_id": 715499959,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Rabarber- och jordgubbssoppa, grädde",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 305697549,
+       "meals_id": 715499962,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korv- och rotsaksgryta med potatis och broccoli",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305697551,
+       "meals_id": 715499969,
+       "name": "Senap"
       }
      ],
      "labels": []

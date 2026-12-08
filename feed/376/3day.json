@@ -5,18 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -98,7 +90,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -168,6 +160,56 @@
        "id": 305657431,
        "meals_id": 715449430,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Chili con carne, ris",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305657449,
+       "meals_id": 715449458,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Chili sin carne, ris",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305657451,
+       "meals_id": 715449461,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Green nuggets",
+     "type": "Anpassad kost skola",
+     "allergens": [
+      {
+       "id": 305657452,
+       "meals_id": 715449466,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305657453,
+       "meals_id": 715449466,
+       "name": "Vete"
       }
      ],
      "labels": []

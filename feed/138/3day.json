@@ -5,18 +5,10 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -58,7 +50,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -88,6 +80,50 @@
       {
        "id": 125796376,
        "meals_id": 715458173,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ost och broccolisoppa serveras med mjukt bröd och färskost",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125796382,
+       "meals_id": 715458186,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 125796383,
+       "meals_id": 715458186,
+       "name": "Soppa",
+       "color": "amber",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val av vegetarisk",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125796384,
+       "meals_id": 715458190,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"

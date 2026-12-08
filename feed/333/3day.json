@@ -5,18 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -105,7 +97,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -174,6 +166,75 @@
       {
        "id": 125796630,
        "meals_id": 715458939,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Dragonfiskgratäng serveras med kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305665549,
+       "meals_id": 715458966,
+       "name": "Fisk"
+      },
+      {
+       "id": 305665550,
+       "meals_id": 715458966,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665551,
+       "meals_id": 715458966,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796640,
+       "meals_id": 715458966,
+       "name": "Fisk",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Smoothie med knäckebröd",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305665560,
+       "meals_id": 715458973,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305665561,
+       "meals_id": 715458973,
+       "name": "Råg"
+      },
+      {
+       "id": 305665562,
+       "meals_id": 715458973,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796643,
+       "meals_id": 715458973,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

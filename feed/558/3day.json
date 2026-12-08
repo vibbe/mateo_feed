@@ -5,85 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärslimpa med brunsås och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305709953,
-       "meals_id": 715519172,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305709954,
-       "meals_id": 715519172,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709955,
-       "meals_id": 715519172,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ostkaka med vispad grädde",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 305709956,
-       "meals_id": 715519173,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709957,
-       "meals_id": 715519173,
-       "name": "Ägg"
-      },
-      {
-       "id": 305709958,
-       "meals_id": 715519173,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709959,
-       "meals_id": 715519173,
-       "name": "Mandel"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Gratinerad kassler med kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305709960,
-       "meals_id": 715519174,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305709961,
-       "meals_id": 715519174,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -165,7 +90,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -225,6 +150,65 @@
        "id": 305709979,
        "meals_id": 715519186,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Leverbiff med brunsås och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305709980,
+       "meals_id": 715519189,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305709981,
+       "meals_id": 715519189,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305709982,
+       "meals_id": 715519189,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Svart vinbärskräm med mjölk",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ugnspannkaka med sylt",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305709983,
+       "meals_id": 715519191,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305709984,
+       "meals_id": 715519191,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305709985,
+       "meals_id": 715519191,
+       "name": "Ägg"
       }
      ],
      "labels": []

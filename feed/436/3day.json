@@ -5,18 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -67,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -130,6 +122,59 @@
        "id": 305685652,
        "meals_id": 715486679,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Citronkyckling med kokt bulgur",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305685683,
+       "meals_id": 715486701,
+       "name": "Vete"
+      },
+      {
+       "id": 305685684,
+       "meals_id": 715486701,
+       "name": "Selleri"
+      },
+      {
+       "id": 305685685,
+       "meals_id": 715486701,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305685686,
+       "meals_id": 715486701,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Indisk linsgryta, bulgur",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305685699,
+       "meals_id": 715486705,
+       "name": "Vete"
+      },
+      {
+       "id": 305685700,
+       "meals_id": 715486705,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

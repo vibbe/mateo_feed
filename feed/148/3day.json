@@ -5,18 +5,10 @@
  "organization": "Flen Utbildning",
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -77,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -149,6 +141,74 @@
       {
        "id": 305668401,
        "meals_id": 715462446,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sej i krämig tomatsås serveras med kokt potatis",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305668418,
+       "meals_id": 715462461,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305668419,
+       "meals_id": 715462461,
+       "name": "Laktos"
+      },
+      {
+       "id": 305668420,
+       "meals_id": 715462461,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blomkålsgratäng serveras med kokt potatis",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305668427,
+       "meals_id": 715462466,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305668428,
+       "meals_id": 715462466,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305668429,
+       "meals_id": 715462466,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305668430,
+       "meals_id": 715462466,
+       "name": "Laktos"
+      },
+      {
+       "id": 305668431,
+       "meals_id": 715462466,
+       "name": "Vete"
+      },
+      {
+       "id": 305668432,
+       "meals_id": 715462466,
        "name": "Spannmål som innehåller gluten"
       }
      ],

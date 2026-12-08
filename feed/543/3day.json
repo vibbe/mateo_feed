@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -92,7 +84,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -160,6 +152,94 @@
        "id": 305700458,
        "meals_id": 715506387,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pankopanerad pannoumi med kokt potatis och kall sås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305700459,
+       "meals_id": 715506397,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305700460,
+       "meals_id": 715506397,
+       "name": "Ägg"
+      },
+      {
+       "id": 305700461,
+       "meals_id": 715506397,
+       "name": "Senap"
+      },
+      {
+       "id": 305700462,
+       "meals_id": 715506397,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305700463,
+       "meals_id": 715506397,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305700464,
+       "meals_id": 715506397,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnspanerad fisk med kokt potatis och kall sås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305700465,
+       "meals_id": 715506401,
+       "name": "Fisk"
+      },
+      {
+       "id": 305700466,
+       "meals_id": 715506401,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305700467,
+       "meals_id": 715506401,
+       "name": "Vete"
+      },
+      {
+       "id": 305700468,
+       "meals_id": 715506401,
+       "name": "Ägg"
+      },
+      {
+       "id": 305700469,
+       "meals_id": 715506401,
+       "name": "Senap"
+      },
+      {
+       "id": 305700470,
+       "meals_id": 715506401,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305700471,
+       "meals_id": 715506401,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

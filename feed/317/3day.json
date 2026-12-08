@@ -5,18 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -132,7 +124,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -234,6 +226,132 @@
       {
        "id": 125795047,
        "meals_id": 715452422,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Broccolisoppa serveras med nybakat bröd",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305659346,
+       "meals_id": 715452447,
+       "name": "Vete"
+      },
+      {
+       "id": 305659347,
+       "meals_id": 715452447,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305659348,
+       "meals_id": 715452447,
+       "name": "Havre"
+      },
+      {
+       "id": 305659349,
+       "meals_id": 715452447,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305659350,
+       "meals_id": 715452447,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305659351,
+       "meals_id": 715452447,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795057,
+       "meals_id": 715452447,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 125795058,
+       "meals_id": 715452447,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Fisksoppa serveras med vitlöksaioli",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305659362,
+       "meals_id": 715452461,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305659363,
+       "meals_id": 715452461,
+       "name": "Selleri"
+      },
+      {
+       "id": 305659364,
+       "meals_id": 715452461,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305659365,
+       "meals_id": 715452461,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795060,
+       "meals_id": 715452461,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Havregrynsgröt serveras med äppelmos och mjölk",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305659370,
+       "meals_id": 715452467,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305659371,
+       "meals_id": 715452467,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305659372,
+       "meals_id": 715452467,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795062,
+       "meals_id": 715452467,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

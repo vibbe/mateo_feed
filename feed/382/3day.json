@@ -5,79 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ostgratinerad kyckling, potatis, broccoli",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 305665712,
-       "meals_id": 715459128,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Panerad fisk, kall ägg- och kaviarsås, potatis, grön grönsaksblandning",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 305665717,
-       "meals_id": 715459134,
-       "name": "Fisk"
-      },
-      {
-       "id": 305665718,
-       "meals_id": 715459134,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305665719,
-       "meals_id": 715459134,
-       "name": "Vete"
-      },
-      {
-       "id": 305665720,
-       "meals_id": 715459134,
-       "name": "Ägg"
-      },
-      {
-       "id": 305665721,
-       "meals_id": 715459134,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305665722,
-       "meals_id": 715459134,
-       "name": "Senap"
-      },
-      {
-       "id": 305665723,
-       "meals_id": 715459134,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Saftsoppa",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -164,7 +95,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -231,6 +162,65 @@
        "name": "Mjölk"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Chili con carne, ris, majs",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 305665822,
+       "meals_id": 715459222,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklingpaj med broccoli, mangorajadressing, tomat",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 305665823,
+       "meals_id": 715459229,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305665824,
+       "meals_id": 715459229,
+       "name": "Vete"
+      },
+      {
+       "id": 305665825,
+       "meals_id": 715459229,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665826,
+       "meals_id": 715459229,
+       "name": "Ägg"
+      },
+      {
+       "id": 305665827,
+       "meals_id": 715459229,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Aprikossoppa",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [],
      "labels": []
     }
    ],

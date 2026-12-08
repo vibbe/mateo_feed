@@ -5,61 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fläskkarré med gräddsås, kokt potatis, äppelmos och bukett grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802787,
-       "meals_id": 715487376,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Pannacotta med pepparkakssmul",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802788,
-       "meals_id": 715487384,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Rotfruktsplättar med lingonsylt och grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802792,
-       "meals_id": 715487394,
-       "name": "Potatis och rotfrukter",
-       "color": "green",
-       "icon": "carrot"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -122,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -178,6 +127,56 @@
        "icon": "meat"
       }
      ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med köttfärssås, grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802826,
+       "meals_id": 715487524,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      },
+      {
+       "id": 125802827,
+       "meals_id": 715487524,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Fruktkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802831,
+       "meals_id": 715487538,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Kockens val",
+     "type": "Middag",
+     "allergens": [],
+     "labels": []
     }
    ],
    "relative": "tomorrow",

@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +62,54 @@
        "id": 305707787,
        "meals_id": 715517098,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Broccoligratäng",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305707788,
+       "meals_id": 715517104,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305707789,
+       "meals_id": 715517104,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Apelsin- och chilibakad fisk med kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305707790,
+       "meals_id": 715517107,
+       "name": "Fisk"
+      },
+      {
+       "id": 305707791,
+       "meals_id": 715517107,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305707792,
+       "meals_id": 715517107,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

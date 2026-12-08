@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -79,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -138,6 +130,101 @@
       {
        "id": 305662686,
        "meals_id": 715456282,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegansk tacosoppa med hembakat bröd och pizzaspread",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305662745,
+       "meals_id": 715456310,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305662746,
+       "meals_id": 715456310,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305662747,
+       "meals_id": 715456310,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305662748,
+       "meals_id": 715456310,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegansk tacosoppa med hembakat bröd och pizzaspread",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305662752,
+       "meals_id": 715456314,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305662753,
+       "meals_id": 715456314,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305662754,
+       "meals_id": 715456314,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305662755,
+       "meals_id": 715456314,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Sallad",
+     "allergens": [
+      {
+       "id": 305662771,
+       "meals_id": 715456320,
+       "name": "Vete"
+      },
+      {
+       "id": 305662772,
+       "meals_id": 715456320,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305662773,
+       "meals_id": 715456320,
+       "name": "Senap"
+      },
+      {
+       "id": 305662774,
+       "meals_id": 715456320,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305662775,
+       "meals_id": 715456320,
        "name": "Mjölk"
       }
      ],

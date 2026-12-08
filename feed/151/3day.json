@@ -5,90 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jägargryta med kokt potatis och rårivna morötter",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305657240,
-       "meals_id": 715449098,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305657241,
-       "meals_id": 715449098,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305657242,
-       "meals_id": 715449098,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305657243,
-       "meals_id": 715449098,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Hallonsorbet med mandelbiskvi",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 305657244,
-       "meals_id": 715449102,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305657245,
-       "meals_id": 715449102,
-       "name": "Mandel"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Raggmunk med stekt bacon och slottsgrönsaker",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305657249,
-       "meals_id": 715449105,
-       "name": "Ägg"
-      },
-      {
-       "id": 305657250,
-       "meals_id": 715449105,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305657251,
-       "meals_id": 715449105,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305657252,
-       "meals_id": 715449105,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -155,7 +75,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -229,6 +149,75 @@
        "id": 305657278,
        "meals_id": 715449159,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skärgårdstorsk med remouladsås, ugnstekt potatis och mashed pease",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305657283,
+       "meals_id": 715449183,
+       "name": "Senap"
+      },
+      {
+       "id": 305657284,
+       "meals_id": 715449183,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657285,
+       "meals_id": 715449183,
+       "name": "Fisk"
+      },
+      {
+       "id": 305657286,
+       "meals_id": 715449183,
+       "name": "Vete"
+      },
+      {
+       "id": 305657287,
+       "meals_id": 715449183,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305657288,
+       "meals_id": 715449183,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Drottningsoppa",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stekt fläsk, löksås, potatis, morötter",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305657289,
+       "meals_id": 715449188,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657290,
+       "meals_id": 715449188,
+       "name": "Selleri"
       }
      ],
      "labels": []

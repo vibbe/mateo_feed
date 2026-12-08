@@ -5,70 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-07",
- "built": "2026-12-07T04:10:37+00:00",
+ "today": "2026-12-08",
+ "built": "2026-12-08T08:07:45+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": "2 advent",
-   "meals": [
-    {
-     "name": "Kalvsylta, rödbetssallad, kokt potatis, råkost",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305711799,
-       "meals_id": 715519819,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305711800,
-       "meals_id": 715519819,
-       "name": "Vete"
-      },
-      {
-       "id": 305711801,
-       "meals_id": 715519819,
-       "name": "Ägg"
-      },
-      {
-       "id": 305711802,
-       "meals_id": 715519819,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kaka",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 305711803,
-       "meals_id": 715519820,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "*Viltskavsgryta, kokt potatis, gelé, varma grönsaker",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305711804,
-       "meals_id": 715519821,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-07",
    "weekday": "Måndag",
@@ -105,7 +45,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -146,6 +86,60 @@
      "name": "Fläsklägg och rotmos, varma grönsaker",
      "type": "Middag",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tortellini med ricotta, spenat och tomatsås, varma grönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305711810,
+       "meals_id": 715519828,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305711811,
+       "meals_id": 715519828,
+       "name": "Vete"
+      },
+      {
+       "id": 305711812,
+       "meals_id": 715519828,
+       "name": "Ägg"
+      },
+      {
+       "id": 305711813,
+       "meals_id": 715519828,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jordgubbskräm",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kebabskavsgryta, ris/kokt potatis, varma grönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305711814,
+       "meals_id": 715519830,
+       "name": "Mjölk"
+      }
+     ],
      "labels": []
     }
    ],
