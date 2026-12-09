@@ -5,88 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fisksoppa, mjukt bröd",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 305689227,
-       "meals_id": 715490904,
-       "name": "Selleri"
-      },
-      {
-       "id": 305689228,
-       "meals_id": 715490904,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305689229,
-       "meals_id": 715490904,
-       "name": "Senap"
-      },
-      {
-       "id": 305689230,
-       "meals_id": 715490904,
-       "name": "Blötdjur"
-      },
-      {
-       "id": 305689231,
-       "meals_id": 715490904,
-       "name": "Fisk"
-      },
-      {
-       "id": 305689232,
-       "meals_id": 715490904,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305689233,
-       "meals_id": 715490904,
-       "name": "Vete"
-      },
-      {
-       "id": 305689234,
-       "meals_id": 715490904,
-       "name": "Råg"
-      },
-      {
-       "id": 305689235,
-       "meals_id": 715490904,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Skinksås, potatis",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 305689245,
-       "meals_id": 715490911,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305689246,
-       "meals_id": 715490911,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -121,7 +43,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -169,6 +91,54 @@
        "id": 305689298,
        "meals_id": 715490965,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgratäng med soltorkade tomater, potatis",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 305689325,
+       "meals_id": 715490989,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689326,
+       "meals_id": 715490989,
+       "name": "Fisk"
+      },
+      {
+       "id": 305689327,
+       "meals_id": 715490989,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korvsås, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 305689335,
+       "meals_id": 715490994,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305689336,
+       "meals_id": 715490994,
+       "name": "Mjölk"
       }
      ],
      "labels": []

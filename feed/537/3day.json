@@ -5,37 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Grönsaksbiff med brunsås kokt potatis",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kycklingpannbiff med brunsås kokt potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305699680,
-       "meals_id": 715504550,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -106,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -138,6 +111,74 @@
       {
        "id": 305699693,
        "meals_id": 715504582,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig tomatsoppa med mjukt bröd och pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305699694,
+       "meals_id": 715504593,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305699695,
+       "meals_id": 715504593,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305699696,
+       "meals_id": 715504593,
+       "name": "Senap"
+      },
+      {
+       "id": 305699697,
+       "meals_id": 715504593,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305699698,
+       "meals_id": 715504596,
+       "name": "Vete"
+      },
+      {
+       "id": 305699699,
+       "meals_id": 715504596,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305699700,
+       "meals_id": 715504596,
+       "name": "Råg"
+      },
+      {
+       "id": 305699701,
+       "meals_id": 715504596,
+       "name": "Korn"
+      },
+      {
+       "id": 305699702,
+       "meals_id": 715504596,
        "name": "Mjölk"
       }
      ],

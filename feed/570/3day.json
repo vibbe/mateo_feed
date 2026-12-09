@@ -5,73 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklingsoppa, mjukt bröd",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305684620,
-       "meals_id": 715485516,
-       "name": "Selleri"
-      },
-      {
-       "id": 305684621,
-       "meals_id": 715485516,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305684622,
-       "meals_id": 715485516,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305684623,
-       "meals_id": 715485516,
-       "name": "Vete"
-      },
-      {
-       "id": 305684624,
-       "meals_id": 715485516,
-       "name": "Råg"
-      },
-      {
-       "id": 305684625,
-       "meals_id": 715485516,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Skinksås, potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305684626,
-       "meals_id": 715485518,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305684627,
-       "meals_id": 715485518,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -112,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -160,6 +97,54 @@
        "id": 305684647,
        "meals_id": 715485562,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgratäng med soltorkade tomater, potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305684654,
+       "meals_id": 715485586,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305684655,
+       "meals_id": 715485586,
+       "name": "Fisk"
+      },
+      {
+       "id": 305684656,
+       "meals_id": 715485586,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korvsås, potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305684657,
+       "meals_id": 715485587,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305684658,
+       "meals_id": 715485587,
+       "name": "Mjölk"
       }
      ],
      "labels": []

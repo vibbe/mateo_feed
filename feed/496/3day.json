@@ -5,31 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sojakorv med mos och tillbehör",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Julkorv med potatismos och tillbehör",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -70,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -88,6 +67,54 @@
      "name": "Julbord med tillbehör och julmust",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Smått och gott",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305703736,
+       "meals_id": 715511916,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305703737,
+       "meals_id": 715511916,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Smått och gott",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305703738,
+       "meals_id": 715511919,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305703739,
+       "meals_id": 715511919,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305703740,
+       "meals_id": 715511919,
+       "name": "Ägg"
+      }
+     ],
      "labels": []
     }
    ],

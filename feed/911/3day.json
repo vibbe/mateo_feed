@@ -5,45 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Yoghurt med musli samt smörgås.",
-     "type": "Frukost ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Lasagnette med tacofärs",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125805696,
-       "meals_id": 715500823,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Kökets frallor samt frukt.",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -68,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -98,6 +63,41 @@
     },
     {
      "name": "Smoothie",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Grahamsgröt med sylt",
+     "type": "Frukost ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stekt kycklinglårfile med klyftpotatis och bearnaisesås",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125805698,
+       "meals_id": 715500897,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Kökets frallor samt frukt.",
      "type": "Mellanmål",
      "allergens": [],
      "labels": []

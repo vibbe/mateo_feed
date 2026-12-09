@@ -5,83 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med italiensk sojafärssås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305708026,
-       "meals_id": 715517378,
-       "name": "Vete"
-      },
-      {
-       "id": 305708027,
-       "meals_id": 715517378,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305708028,
-       "meals_id": 715517378,
-       "name": "Senap"
-      },
-      {
-       "id": 305708029,
-       "meals_id": 715517378,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305708030,
-       "meals_id": 715517378,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pasta med ost- och skinksås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305708031,
-       "meals_id": 715517379,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305708032,
-       "meals_id": 715517379,
-       "name": "Vete"
-      },
-      {
-       "id": 305708033,
-       "meals_id": 715517379,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305708034,
-       "meals_id": 715517379,
-       "name": "Senap"
-      },
-      {
-       "id": 305708035,
-       "meals_id": 715517379,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -182,7 +109,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -225,6 +152,54 @@
        "id": 305708056,
        "meals_id": 715517391,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Currygryta med äggnudlar",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305708057,
+       "meals_id": 715517395,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305708058,
+       "meals_id": 715517395,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305708059,
+       "meals_id": 715517395,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kyckling wok",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305708060,
+       "meals_id": 715517397,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305708061,
+       "meals_id": 715517397,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,53 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rotfruktsmedaljong med lingon",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305699570,
-       "meals_id": 715504194,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding med lingon",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305699571,
-       "meals_id": 715504200,
-       "name": "Vete"
-      },
-      {
-       "id": 305699572,
-       "meals_id": 715504200,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305699573,
-       "meals_id": 715504200,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -102,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -168,6 +125,79 @@
      "name": "skolan servera nobel lunch",
      "type": "Dagens 3",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med italiensk sojafärssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305699588,
+       "meals_id": 715504259,
+       "name": "Vete"
+      },
+      {
+       "id": 305699589,
+       "meals_id": 715504259,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305699590,
+       "meals_id": 715504259,
+       "name": "Senap"
+      },
+      {
+       "id": 305699591,
+       "meals_id": 715504259,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305699592,
+       "meals_id": 715504259,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och skinksås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305699593,
+       "meals_id": 715504263,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305699594,
+       "meals_id": 715504263,
+       "name": "Vete"
+      },
+      {
+       "id": 305699595,
+       "meals_id": 715504263,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305699596,
+       "meals_id": 715504263,
+       "name": "Senap"
+      },
+      {
+       "id": 305699597,
+       "meals_id": 715504263,
+       "name": "Sojabönor"
+      }
+     ],
      "labels": []
     }
    ],

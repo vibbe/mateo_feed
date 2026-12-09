@@ -5,63 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med italiensk sojafärssås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305701856,
-       "meals_id": 715509540,
-       "name": "Vete"
-      },
-      {
-       "id": 305701857,
-       "meals_id": 715509540,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305701858,
-       "meals_id": 715509540,
-       "name": "Senap"
-      },
-      {
-       "id": 305701859,
-       "meals_id": 715509540,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305701860,
-       "meals_id": 715509540,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Carbonara med bacon och pasta",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305701861,
-       "meals_id": 715509541,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -102,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -149,6 +96,74 @@
       {
        "id": 305701871,
        "meals_id": 715509559,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig rotsakssoppa",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305701872,
+       "meals_id": 715509566,
+       "name": "Selleri"
+      },
+      {
+       "id": 305701873,
+       "meals_id": 715509566,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305701874,
+       "meals_id": 715509566,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatis och purjolökssoppa, mjuk bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305701875,
+       "meals_id": 715509567,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305701876,
+       "meals_id": 715509567,
+       "name": "Vete"
+      },
+      {
+       "id": 305701877,
+       "meals_id": 715509567,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305701878,
+       "meals_id": 715509567,
+       "name": "Senap"
+      },
+      {
+       "id": 305701879,
+       "meals_id": 715509567,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305701880,
+       "meals_id": 715509567,
        "name": "Svaveldioxid eller sulfit"
       }
      ],

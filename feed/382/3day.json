@@ -5,99 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Skinksås, fusilli, rårivna morötter",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 305665749,
-       "meals_id": 715459162,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305665750,
-       "meals_id": 715459162,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305665751,
-       "meals_id": 715459162,
-       "name": "Senap"
-      },
-      {
-       "id": 305665752,
-       "meals_id": 715459162,
-       "name": "Vete"
-      },
-      {
-       "id": 305665753,
-       "meals_id": 715459162,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Grönsakssoppa, bröd, ost",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 305665757,
-       "meals_id": 715459170,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305665758,
-       "meals_id": 715459170,
-       "name": "Selleri"
-      },
-      {
-       "id": 305665759,
-       "meals_id": 715459170,
-       "name": "Korn"
-      },
-      {
-       "id": 305665760,
-       "meals_id": 715459170,
-       "name": "Råg"
-      },
-      {
-       "id": 305665761,
-       "meals_id": 715459170,
-       "name": "Vete"
-      },
-      {
-       "id": 305665762,
-       "meals_id": 715459170,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305665763,
-       "meals_id": 715459170,
-       "name": "Havre"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Äppelkräm med kanel",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -165,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -221,6 +132,101 @@
      "name": "Aprikossoppa",
      "type": "Måltid 3 efterrätt",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ärtsoppa, mjukt bröd, ost",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 305665837,
+       "meals_id": 715459248,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665838,
+       "meals_id": 715459248,
+       "name": "Korn"
+      },
+      {
+       "id": 305665839,
+       "meals_id": 715459248,
+       "name": "Råg"
+      },
+      {
+       "id": 305665840,
+       "meals_id": 715459248,
+       "name": "Vete"
+      },
+      {
+       "id": 305665841,
+       "meals_id": 715459248,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305665842,
+       "meals_id": 715459248,
+       "name": "Havre"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pannbiff, brunsås, potatis, slottsgrönsaker",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 305665847,
+       "meals_id": 715459255,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665848,
+       "meals_id": 715459255,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305665849,
+       "meals_id": 715459255,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pannkaka (efterrätt)",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [
+      {
+       "id": 305665850,
+       "meals_id": 715459263,
+       "name": "Ägg"
+      },
+      {
+       "id": 305665851,
+       "meals_id": 715459263,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665852,
+       "meals_id": 715459263,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305665853,
+       "meals_id": 715459263,
+       "name": "Vete"
+      }
+     ],
      "labels": []
     }
    ],

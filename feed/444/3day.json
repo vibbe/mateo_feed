@@ -5,63 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar, keso, lingonsylt",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305696922,
-       "meals_id": 715498998,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vitkål- och vegofärspaj",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305696923,
-       "meals_id": 715499001,
-       "name": "Vete"
-      },
-      {
-       "id": 305696924,
-       "meals_id": 715499001,
-       "name": "Havre"
-      },
-      {
-       "id": 305696925,
-       "meals_id": 715499001,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305696926,
-       "meals_id": 715499001,
-       "name": "Ägg"
-      },
-      {
-       "id": 305696927,
-       "meals_id": 715499001,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -127,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -177,6 +124,115 @@
        "name": "Svaveldioxid eller sulfit"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Örtmarinerad kotlett med potatisgratäng, bearnaisesås och efterrätt",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305696966,
+       "meals_id": 715499074,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305696967,
+       "meals_id": 715499074,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305696968,
+       "meals_id": 715499074,
+       "name": "Ägg"
+      },
+      {
+       "id": 305696969,
+       "meals_id": 715499074,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305696970,
+       "meals_id": 715499074,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305696971,
+       "meals_id": 715499074,
+       "name": "Hasselnöt"
+      },
+      {
+       "id": 305696972,
+       "meals_id": 715499074,
+       "name": "Mandel"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Majsbiffar med potatisgratäng, bearnaisesås och efterrätt",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305696973,
+       "meals_id": 715499078,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305696974,
+       "meals_id": 715499078,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305696975,
+       "meals_id": 715499078,
+       "name": "Ägg"
+      },
+      {
+       "id": 305696976,
+       "meals_id": 715499078,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305696977,
+       "meals_id": 715499078,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305696978,
+       "meals_id": 715499078,
+       "name": "Hasselnöt"
+      },
+      {
+       "id": 305696979,
+       "meals_id": 715499078,
+       "name": "Mandel"
+      },
+      {
+       "id": 305696980,
+       "meals_id": 715499078,
+       "name": "Havre"
+      },
+      {
+       "id": 305696981,
+       "meals_id": 715499078,
+       "name": "Ärta"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pannbiff",
+     "type": "Lunch 3",
+     "allergens": [],
      "labels": []
     }
    ],

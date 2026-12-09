@@ -5,68 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegkorv med pasta",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305710336,
-       "meals_id": 715519374,
-       "name": "Selleri"
-      },
-      {
-       "id": 305710337,
-       "meals_id": 715519374,
-       "name": "Vete"
-      },
-      {
-       "id": 305710338,
-       "meals_id": 715519374,
-       "name": "Fisk"
-      },
-      {
-       "id": 305710339,
-       "meals_id": 715519374,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggrillkorv med pasta",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305710340,
-       "meals_id": 715519375,
-       "name": "Vete"
-      },
-      {
-       "id": 305710341,
-       "meals_id": 715519375,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305710342,
-       "meals_id": 715519375,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -90,7 +32,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -133,6 +75,79 @@
        "id": 305710349,
        "meals_id": 715519378,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Nobel lunch",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305710350,
+       "meals_id": 715519379,
+       "name": "Vete"
+      },
+      {
+       "id": 305710351,
+       "meals_id": 715519379,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305710352,
+       "meals_id": 715519379,
+       "name": "Senap"
+      },
+      {
+       "id": 305710353,
+       "meals_id": 715519379,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305710354,
+       "meals_id": 715519379,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Nobel lunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305710355,
+       "meals_id": 715519380,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305710356,
+       "meals_id": 715519380,
+       "name": "Vete"
+      },
+      {
+       "id": 305710357,
+       "meals_id": 715519380,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305710358,
+       "meals_id": 715519380,
+       "name": "Senap"
+      },
+      {
+       "id": 305710359,
+       "meals_id": 715519380,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

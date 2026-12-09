@@ -5,53 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rotfruktsmedaljong med lingon",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305707896,
-       "meals_id": 715517219,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding med lingon",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305707897,
-       "meals_id": 715517221,
-       "name": "Vete"
-      },
-      {
-       "id": 305707898,
-       "meals_id": 715517221,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305707899,
-       "meals_id": 715517221,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -82,7 +39,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -125,6 +82,79 @@
        "id": 305707906,
        "meals_id": 715517231,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med italiensk sojafärssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305707907,
+       "meals_id": 715517235,
+       "name": "Vete"
+      },
+      {
+       "id": 305707908,
+       "meals_id": 715517235,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305707909,
+       "meals_id": 715517235,
+       "name": "Senap"
+      },
+      {
+       "id": 305707910,
+       "meals_id": 715517235,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305707911,
+       "meals_id": 715517235,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och skinksås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305707912,
+       "meals_id": 715517237,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305707913,
+       "meals_id": 715517237,
+       "name": "Vete"
+      },
+      {
+       "id": 305707914,
+       "meals_id": 715517237,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305707915,
+       "meals_id": 715517237,
+       "name": "Senap"
+      },
+      {
+       "id": 305707916,
+       "meals_id": 715517237,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

@@ -5,53 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Blodpudding med lingon",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305685628,
-       "meals_id": 715486665,
-       "name": "Vete"
-      },
-      {
-       "id": 305685629,
-       "meals_id": 715486665,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305685630,
-       "meals_id": 715486665,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar med lingon",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +43,94 @@
      "name": "Pytt i panna vitlökssås",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305685676,
+       "meals_id": 715486703,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305685677,
+       "meals_id": 715486703,
+       "name": "Selleri"
+      },
+      {
+       "id": 305685678,
+       "meals_id": 715486703,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305685679,
+       "meals_id": 715486703,
+       "name": "Vete"
+      },
+      {
+       "id": 305685680,
+       "meals_id": 715486703,
+       "name": "Senap"
+      },
+      {
+       "id": 305685681,
+       "meals_id": 715486703,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305685682,
+       "meals_id": 715486703,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jullunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305685693,
+       "meals_id": 715486704,
+       "name": "Fisk"
+      },
+      {
+       "id": 305685694,
+       "meals_id": 715486704,
+       "name": "Senap"
+      },
+      {
+       "id": 305685695,
+       "meals_id": 715486704,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305685696,
+       "meals_id": 715486704,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305685697,
+       "meals_id": 715486704,
+       "name": "Ägg"
+      },
+      {
+       "id": 305685698,
+       "meals_id": 715486704,
+       "name": "Vete"
+      }
+     ],
      "labels": []
     }
    ],

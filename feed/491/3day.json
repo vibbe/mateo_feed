@@ -5,88 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Papriganosås, spaghetti",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305702637,
-       "meals_id": 715510560,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305702638,
-       "meals_id": 715510560,
-       "name": "Vete"
-      },
-      {
-       "id": 305702639,
-       "meals_id": 715510560,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305702640,
-       "meals_id": 715510560,
-       "name": "Senap"
-      },
-      {
-       "id": 305702641,
-       "meals_id": 715510560,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Laxsås, spaghetti",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305702642,
-       "meals_id": 715510562,
-       "name": "Vete"
-      },
-      {
-       "id": 305702643,
-       "meals_id": 715510562,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305702644,
-       "meals_id": 715510562,
-       "name": "Senap"
-      },
-      {
-       "id": 305702645,
-       "meals_id": 715510562,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305702646,
-       "meals_id": 715510562,
-       "name": "Fisk"
-      },
-      {
-       "id": 305702647,
-       "meals_id": 715510562,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -159,7 +81,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -191,6 +113,32 @@
        "id": 305702659,
        "meals_id": 715510585,
        "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Temadag NOBEL",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305702660,
+       "meals_id": 715510589,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305702661,
+       "meals_id": 715510589,
+       "name": "Mjölk"
       }
      ],
      "labels": []

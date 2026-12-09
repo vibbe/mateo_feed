@@ -5,94 +5,10 @@
  "organization": "Mateo",
  "organizationSlug": "mateo",
  "county": "Övrigt",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Bönhamburgare 90 gr, ostsås, stekt potatis, coleslaw",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305656948,
-       "meals_id": 715448721,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305656949,
-       "meals_id": 715448721,
-       "name": "Senap"
-      },
-      {
-       "id": 305656950,
-       "meals_id": 715448721,
-       "name": "Ägg"
-      },
-      {
-       "id": 305656951,
-       "meals_id": 715448721,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794425,
-       "meals_id": 715448721,
-       "name": "Grönsaksrätter",
-       "color": "green",
-       "icon": "carrot"
-      }
-     ]
-    },
-    {
-     "name": "Rårisbiffar, vegetarisk pepparsås, ugnstekt potatis, wokade ratatouillegrönsaker",
-     "type": "Lunchalternativ",
-     "allergens": [
-      {
-       "id": 305656959,
-       "meals_id": 715448726,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305656960,
-       "meals_id": 715448726,
-       "name": "Ägg"
-      },
-      {
-       "id": 305656961,
-       "meals_id": 715448726,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305656962,
-       "meals_id": 715448726,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305656963,
-       "meals_id": 715448726,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794426,
-       "meals_id": 715448726,
-       "name": "Vegetariska rätter",
-       "color": "green",
-       "icon": "carrot"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -159,7 +75,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -254,6 +170,85 @@
        "name": "Vegetariska rätter",
        "color": "green",
        "icon": "carrot"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kikärtsbiffar, vegogräddsås, kokt bulgur, ugnsgrillade grönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305657029,
+       "meals_id": 715448790,
+       "name": "Ägg"
+      },
+      {
+       "id": 305657030,
+       "meals_id": 715448790,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305657031,
+       "meals_id": 715448790,
+       "name": "Vete"
+      },
+      {
+       "id": 305657032,
+       "meals_id": 715448790,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657033,
+       "meals_id": 715448790,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305657034,
+       "meals_id": 715448790,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794435,
+       "meals_id": 715448790,
+       "name": "Vegetariska rätter",
+       "color": "green",
+       "icon": "carrot"
+      }
+     ]
+    },
+    {
+     "name": "Kycklingfajitas, ajvarsås, kokt ris, wokade ratatouillegrönsaker",
+     "type": "Lunchalternativ",
+     "allergens": [
+      {
+       "id": 305657036,
+       "meals_id": 715448796,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305657037,
+       "meals_id": 715448796,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794436,
+       "meals_id": 715448796,
+       "name": "Fågelrätter",
+       "color": "yellow",
+       "icon": "chicken"
       }
      ]
     }

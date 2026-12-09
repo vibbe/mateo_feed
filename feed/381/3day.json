@@ -5,88 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Skinksås, pennepasta",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305664347,
-       "meals_id": 715457901,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305664348,
-       "meals_id": 715457901,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305664349,
-       "meals_id": 715457901,
-       "name": "Senap"
-      },
-      {
-       "id": 305664350,
-       "meals_id": 715457901,
-       "name": "Vete"
-      },
-      {
-       "id": 305664351,
-       "meals_id": 715457901,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lins- och örtsås, pennepasta",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305664364,
-       "meals_id": 715457906,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305664365,
-       "meals_id": 715457906,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305664366,
-       "meals_id": 715457906,
-       "name": "Senap"
-      },
-      {
-       "id": 305664367,
-       "meals_id": 715457906,
-       "name": "Vete"
-      },
-      {
-       "id": 305664368,
-       "meals_id": 715457906,
-       "name": "Selleri"
-      },
-      {
-       "id": 305664369,
-       "meals_id": 715457906,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -137,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -167,6 +89,43 @@
        "name": "Sojabönor "
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tunnpannkaka, sylt",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305664460,
+       "meals_id": 715457973,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305664461,
+       "meals_id": 715457973,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305664462,
+       "meals_id": 715457973,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ärtsoppa",
+     "type": "Lunch 2",
+     "allergens": [],
      "labels": []
     }
    ],

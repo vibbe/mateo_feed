@@ -5,59 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sojafärssås och spagetti",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305700921,
-       "meals_id": 715507603,
-       "name": "Selleri"
-      },
-      {
-       "id": 305700922,
-       "meals_id": 715507603,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Spagetti och köttfärssås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305700923,
-       "meals_id": 715507605,
-       "name": "Selleri"
-      },
-      {
-       "id": 305700924,
-       "meals_id": 715507605,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Specialkost",
-     "type": "Egen meny",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -119,7 +70,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -157,6 +108,85 @@
        "id": 305700935,
        "meals_id": 715507622,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Specialkost",
+     "type": "Egen meny",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ost och broccolipaj",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305700936,
+       "meals_id": 715507630,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305700937,
+       "meals_id": 715507630,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305700938,
+       "meals_id": 715507630,
+       "name": "Ägg"
+      },
+      {
+       "id": 305700939,
+       "meals_id": 715507630,
+       "name": "Vete"
+      },
+      {
+       "id": 305700940,
+       "meals_id": 715507630,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med soja paprigano",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305700941,
+       "meals_id": 715507633,
+       "name": "Vete"
+      },
+      {
+       "id": 305700942,
+       "meals_id": 715507633,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305700943,
+       "meals_id": 715507633,
+       "name": "Senap"
+      },
+      {
+       "id": 305700944,
+       "meals_id": 715507633,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305700945,
+       "meals_id": 715507633,
+       "name": "Mjölk"
       }
      ],
      "labels": []

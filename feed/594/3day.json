@@ -5,80 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korv i ugn med äpple och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305690577,
-       "meals_id": 715492315,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305690578,
-       "meals_id": 715492315,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305690579,
-       "meals_id": 715492315,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ananassoppa med gräddklick",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 305690583,
-       "meals_id": 715492319,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305690584,
-       "meals_id": 715492319,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar, baconfräs, lingonsylt, vitkålssallad",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305690591,
-       "meals_id": 715492327,
-       "name": "Senap"
-      },
-      {
-       "id": 305690592,
-       "meals_id": 715492327,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305690593,
-       "meals_id": 715492327,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -150,7 +80,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -200,6 +130,131 @@
        "id": 305690653,
        "meals_id": 715492402,
        "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Örtmarinerad kotlett med potatisgratäng, bearnaisesås och rostade rotsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305690678,
+       "meals_id": 715492422,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305690679,
+       "meals_id": 715492422,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305690680,
+       "meals_id": 715492422,
+       "name": "Ägg"
+      },
+      {
+       "id": 305690681,
+       "meals_id": 715492422,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305690682,
+       "meals_id": 715492422,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305690683,
+       "meals_id": 715492422,
+       "name": "Selleri"
+      },
+      {
+       "id": 305690684,
+       "meals_id": 715492422,
+       "name": "Hasselnöt"
+      },
+      {
+       "id": 305690685,
+       "meals_id": 715492422,
+       "name": "Mandel"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Chokladmousse med hallon- och jordgubbscoulis",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 305690693,
+       "meals_id": 715492430,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305690694,
+       "meals_id": 715492430,
+       "name": "Ägg"
+      },
+      {
+       "id": 305690695,
+       "meals_id": 715492430,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305690696,
+       "meals_id": 715492430,
+       "name": "Hasselnöt"
+      },
+      {
+       "id": 305690697,
+       "meals_id": 715492430,
+       "name": "Mandel"
+      },
+      {
+       "id": 305690698,
+       "meals_id": 715492430,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Frödinge ostkaka med sylt och grädde",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305690699,
+       "meals_id": 715492433,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305690700,
+       "meals_id": 715492433,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305690701,
+       "meals_id": 715492433,
+       "name": "Ägg"
+      },
+      {
+       "id": 305690702,
+       "meals_id": 715492433,
+       "name": "Hasselnöt"
+      },
+      {
+       "id": 305690703,
+       "meals_id": 715492433,
+       "name": "Nötter"
       }
      ],
      "labels": []

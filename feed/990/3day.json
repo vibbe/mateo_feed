@@ -5,75 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt falukorv med stuvade morötter och kokt potatis",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802801,
-       "meals_id": 715487429,
-       "name": "Korv",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Fruktkräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802802,
-       "meals_id": 715487434,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Krämig tomatsoppa med pasta och smörgås med köttpålägg",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802803,
-       "meals_id": 715487448,
-       "name": "Soppor",
-       "color": "light-green",
-       "icon": "soup"
-      },
-      {
-       "id": 125802804,
-       "meals_id": 715487448,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      },
-      {
-       "id": 125802805,
-       "meals_id": 715487448,
-       "name": "Grönsaksrätt",
-       "color": "lime",
-       "icon": "climate"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -129,7 +64,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -177,6 +112,64 @@
      "type": "Middag",
      "allergens": [],
      "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Färsbiff med vitlöksdressing, ugnspotatis och grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802840,
+       "meals_id": 715487579,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
+      },
+      {
+       "id": 125802841,
+       "meals_id": 715487579,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Chokladpudding med vispgrädde",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802847,
+       "meals_id": 715487592,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Fiskgratäng med räkor och dill, kokt potatis och ärtor",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125802849,
+       "meals_id": 715487601,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
     }
    ],
    "relative": "tomorrow",

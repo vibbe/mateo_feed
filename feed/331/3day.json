@@ -5,61 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Basilika- och parmesansås serveras med pasta",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305664283,
-       "meals_id": 715457866,
-       "name": "Vete"
-      },
-      {
-       "id": 305664284,
-       "meals_id": 715457866,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305664285,
-       "meals_id": 715457866,
-       "name": "Ägg"
-      },
-      {
-       "id": 305664286,
-       "meals_id": 715457866,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796264,
-       "meals_id": 715457866,
-       "name": "Pastasås/rätt",
-       "color": "deep-purple",
-       "icon": null
-      },
-      {
-       "id": 125796265,
-       "meals_id": 715457866,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -96,7 +45,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -153,6 +102,45 @@
        "name": "Vegetarisk",
        "color": "green",
        "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "NOBEL: Stekt kycklinglårfile med potatisgratäng och bearnaisesås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305664355,
+       "meals_id": 715457905,
+       "name": "Selleri"
+      },
+      {
+       "id": 305664356,
+       "meals_id": 715457905,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305664357,
+       "meals_id": 715457905,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796273,
+       "meals_id": 715457905,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
       }
      ]
     }

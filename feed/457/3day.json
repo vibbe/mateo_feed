@@ -5,46 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tortellini med tomatsås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704808,
-       "meals_id": 715514040,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305704809,
-       "meals_id": 715514040,
-       "name": "Vete"
-      },
-      {
-       "id": 305704810,
-       "meals_id": 715514040,
-       "name": "Ägg"
-      },
-      {
-       "id": 305704811,
-       "meals_id": 715514040,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -73,7 +37,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -108,6 +72,32 @@
       {
        "id": 305704819,
        "meals_id": 715514054,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blomkålssoppa med hem bakat bröd pasta och pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305704820,
+       "meals_id": 715514061,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305704821,
+       "meals_id": 715514061,
        "name": "Mjölk"
       }
      ],

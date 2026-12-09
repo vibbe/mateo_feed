@@ -5,51 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pastasås med rökt höns och pasta",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305707570,
-       "meals_id": 715516825,
-       "name": "Vete"
-      },
-      {
-       "id": 305707571,
-       "meals_id": 715516825,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305707572,
-       "meals_id": 715516825,
-       "name": "Senap"
-      },
-      {
-       "id": 305707573,
-       "meals_id": 715516825,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305707574,
-       "meals_id": 715516825,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -98,7 +57,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -114,6 +73,47 @@
        "id": 305707582,
        "meals_id": 715516837,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305707583,
+       "meals_id": 715516844,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305707584,
+       "meals_id": 715516844,
+       "name": "Vete"
+      },
+      {
+       "id": 305707585,
+       "meals_id": 715516844,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305707586,
+       "meals_id": 715516844,
+       "name": "Råg"
+      },
+      {
+       "id": 305707587,
+       "meals_id": 715516844,
+       "name": "Korn"
       }
      ],
      "labels": []

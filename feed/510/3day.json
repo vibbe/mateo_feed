@@ -5,31 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegoboll med brunsås och kokt potatis",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Pannbiff med brunsås och kokt potatis",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -48,7 +27,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -82,6 +61,79 @@
      "name": "Nobellunch mellanstadiet",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med ost och svampsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305708736,
+       "meals_id": 715517981,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305708737,
+       "meals_id": 715517981,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305708738,
+       "meals_id": 715517981,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305708739,
+       "meals_id": 715517981,
+       "name": "Senap"
+      },
+      {
+       "id": 305708740,
+       "meals_id": 715517981,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och skinksås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305708741,
+       "meals_id": 715517982,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305708742,
+       "meals_id": 715517982,
+       "name": "Vete"
+      },
+      {
+       "id": 305708743,
+       "meals_id": 715517982,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305708744,
+       "meals_id": 715517982,
+       "name": "Senap"
+      },
+      {
+       "id": 305708745,
+       "meals_id": 715517982,
+       "name": "Sojabönor"
+      }
+     ],
      "labels": []
     }
    ],

@@ -5,94 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med skinksås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305709962,
-       "meals_id": 715519177,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709963,
-       "meals_id": 715519177,
-       "name": "Vete"
-      },
-      {
-       "id": 305709964,
-       "meals_id": 715519177,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709965,
-       "meals_id": 715519177,
-       "name": "Senap"
-      },
-      {
-       "id": 305709966,
-       "meals_id": 715519177,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305709967,
-       "meals_id": 715519177,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blandad fruktkräm med mjölk",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttsoppa med rotfrukter och potatis, mjukt bröd",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305709968,
-       "meals_id": 715519180,
-       "name": "Vete"
-      },
-      {
-       "id": 305709969,
-       "meals_id": 715519180,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709970,
-       "meals_id": 715519180,
-       "name": "Råg"
-      },
-      {
-       "id": 305709971,
-       "meals_id": 715519180,
-       "name": "Korn"
-      },
-      {
-       "id": 305709972,
-       "meals_id": 715519180,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -155,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -209,6 +125,91 @@
        "id": 305709985,
        "meals_id": 715519191,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatis- och purjolökssoppa med mjukt bröd",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305709986,
+       "meals_id": 715519194,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305709987,
+       "meals_id": 715519194,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305709988,
+       "meals_id": 715519194,
+       "name": "Vete"
+      },
+      {
+       "id": 305709989,
+       "meals_id": 715519194,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305709990,
+       "meals_id": 715519194,
+       "name": "Råg"
+      },
+      {
+       "id": 305709991,
+       "meals_id": 715519194,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kokospäron med vispad grädde",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 305709992,
+       "meals_id": 715519197,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305709993,
+       "meals_id": 715519197,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttkorv med potatismos och senapssås",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305709994,
+       "meals_id": 715519198,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305709995,
+       "meals_id": 715519198,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305709996,
+       "meals_id": 715519198,
+       "name": "Senap"
       }
      ],
      "labels": []

@@ -5,31 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar, keso, lingonsylt",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305698443,
-       "meals_id": 715501391,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -68,7 +47,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -99,6 +78,57 @@
        "id": 305698460,
        "meals_id": 715501415,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Örtmarinerad kotlett med potatisgratäng, bearnaisesås och efterrätt",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305698461,
+       "meals_id": 715501423,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305698462,
+       "meals_id": 715501423,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305698463,
+       "meals_id": 715501423,
+       "name": "Ägg"
+      },
+      {
+       "id": 305698464,
+       "meals_id": 715501423,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305698465,
+       "meals_id": 715501423,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305698466,
+       "meals_id": 715501423,
+       "name": "Hasselnöt"
+      },
+      {
+       "id": 305698467,
+       "meals_id": 715501423,
+       "name": "Mandel"
       }
      ],
      "labels": []

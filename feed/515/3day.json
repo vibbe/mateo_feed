@@ -5,51 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med ost- och skinksås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709189,
-       "meals_id": 715518439,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709190,
-       "meals_id": 715518439,
-       "name": "Vete"
-      },
-      {
-       "id": 305709191,
-       "meals_id": 715518439,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709192,
-       "meals_id": 715518439,
-       "name": "Senap"
-      },
-      {
-       "id": 305709193,
-       "meals_id": 715518439,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -78,7 +37,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -99,6 +58,37 @@
        "id": 305709198,
        "meals_id": 715518450,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding med lingon",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305709199,
+       "meals_id": 715518456,
+       "name": "Vete"
+      },
+      {
+       "id": 305709200,
+       "meals_id": 715518456,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305709201,
+       "meals_id": 715518456,
+       "name": "Råg"
       }
      ],
      "labels": []

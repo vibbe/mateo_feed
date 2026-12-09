@@ -5,101 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ost- och broccolisås serveras med pasta, toppas med pangrattato",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305665474,
-       "meals_id": 715458897,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305665475,
-       "meals_id": 715458897,
-       "name": "Laktos"
-      },
-      {
-       "id": 305665476,
-       "meals_id": 715458897,
-       "name": "Vete"
-      },
-      {
-       "id": 305665477,
-       "meals_id": 715458897,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796611,
-       "meals_id": 715458897,
-       "name": "Pastasås/rätt",
-       "color": "deep-purple",
-       "icon": null
-      },
-      {
-       "id": 125796612,
-       "meals_id": 715458897,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Yoghurt med granola och flingor",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305665479,
-       "meals_id": 715458904,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305665480,
-       "meals_id": 715458904,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305665481,
-       "meals_id": 715458904,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305665482,
-       "meals_id": 715458904,
-       "name": "Råg"
-      },
-      {
-       "id": 305665483,
-       "meals_id": 715458904,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796615,
-       "meals_id": 715458904,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -173,7 +82,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -235,6 +144,85 @@
       {
        "id": 125796643,
        "meals_id": 715458973,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": "NOBELDAGEN",
+   "meals": [
+    {
+     "name": "Stekt kyckling serveras med gräddsky, gelé och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305665596,
+       "meals_id": 715458998,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665597,
+       "meals_id": 715458998,
+       "name": "Laktos"
+      },
+      {
+       "id": 305665598,
+       "meals_id": 715458998,
+       "name": "Senap"
+      },
+      {
+       "id": 305665599,
+       "meals_id": 715458998,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305665600,
+       "meals_id": 715458998,
+       "name": "Selleri"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796654,
+       "meals_id": 715458998,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Varm choklad med smörgås (mellanmål)",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305665609,
+       "meals_id": 715459011,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665610,
+       "meals_id": 715459011,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305665611,
+       "meals_id": 715459011,
+       "name": "Råg"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796657,
+       "meals_id": 715459011,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

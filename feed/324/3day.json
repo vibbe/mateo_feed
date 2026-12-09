@@ -5,86 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pytt i panna serveras med tärnade rödbetor",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305662105,
-       "meals_id": 715455858,
-       "name": "Selleri"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795894,
-       "meals_id": 715455858,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      },
-      {
-       "id": 125795895,
-       "meals_id": 715455858,
-       "name": "Potatis",
-       "color": "yellow",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Yoghurt med granola och flingor",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305662109,
-       "meals_id": 715455868,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305662110,
-       "meals_id": 715455868,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305662111,
-       "meals_id": 715455868,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305662112,
-       "meals_id": 715455868,
-       "name": "Råg"
-      },
-      {
-       "id": 305662113,
-       "meals_id": 715455868,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795898,
-       "meals_id": 715455868,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -173,7 +97,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -235,6 +159,92 @@
       {
        "id": 125795914,
        "meals_id": 715455938,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "NOBEL Stekt kycklinglårfilé med klyftpotatis och bearnaisesås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305662199,
+       "meals_id": 715455958,
+       "name": "Vete"
+      },
+      {
+       "id": 305662200,
+       "meals_id": 715455958,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305662201,
+       "meals_id": 715455958,
+       "name": "Havre"
+      },
+      {
+       "id": 305662202,
+       "meals_id": 715455958,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305662203,
+       "meals_id": 715455958,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305662204,
+       "meals_id": 715455958,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795918,
+       "meals_id": 715455958,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 125795919,
+       "meals_id": 715455958,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Risgrynsgröt med kanel och mjölk",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305662205,
+       "meals_id": 715455965,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305662206,
+       "meals_id": 715455965,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795920,
+       "meals_id": 715455965,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

@@ -5,75 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-08",
- "built": "2026-12-08T08:07:45+00:00",
+ "today": "2026-12-09",
+ "built": "2026-12-09T07:37:38+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Currygryta med tofu, ris",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305689823,
-       "meals_id": 715491334,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305689824,
-       "meals_id": 715491334,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggryta med mangochutney, ris",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305689838,
-       "meals_id": 715491340,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [
-      {
-       "id": 305689852,
-       "meals_id": 715491347,
-       "name": "Ägg"
-      },
-      {
-       "id": 305689853,
-       "meals_id": 715491347,
-       "name": "Senap"
-      },
-      {
-       "id": 305689854,
-       "meals_id": 715491347,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305689855,
-       "meals_id": 715491347,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-08",
    "weekday": "Tisdag",
@@ -136,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -226,6 +161,106 @@
        "id": 305689964,
        "meals_id": 715491420,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rotfruktsmedaljong med remoulad och kokt potatis",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305689997,
+       "meals_id": 715491448,
+       "name": "Selleri"
+      },
+      {
+       "id": 305689998,
+       "meals_id": 715491448,
+       "name": "Senap"
+      },
+      {
+       "id": 305689999,
+       "meals_id": 715491448,
+       "name": "Ägg"
+      },
+      {
+       "id": 305690000,
+       "meals_id": 715491448,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskpanetter med kokt potatis och remouladsås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305690018,
+       "meals_id": 715491455,
+       "name": "Vete"
+      },
+      {
+       "id": 305690019,
+       "meals_id": 715491455,
+       "name": "Fisk"
+      },
+      {
+       "id": 305690020,
+       "meals_id": 715491455,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305690021,
+       "meals_id": 715491455,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305690022,
+       "meals_id": 715491455,
+       "name": "Senap"
+      },
+      {
+       "id": 305690023,
+       "meals_id": 715491455,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Sallad",
+     "allergens": [
+      {
+       "id": 305690024,
+       "meals_id": 715491462,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305690025,
+       "meals_id": 715491462,
+       "name": "Senap"
+      },
+      {
+       "id": 305690026,
+       "meals_id": 715491462,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305690027,
+       "meals_id": 715491462,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
