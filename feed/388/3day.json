@@ -5,80 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med citron och dill, potatis, ärter",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305669991,
-       "meals_id": 715464598,
-       "name": "Fisk"
-      },
-      {
-       "id": 305669992,
-       "meals_id": 715464598,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305669993,
-       "meals_id": 715464598,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blåbärsvisp",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 305669994,
-       "meals_id": 715464602,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lasagne med spenat och keso, slottsgrönsaker",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305670004,
-       "meals_id": 715464614,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305670005,
-       "meals_id": 715464614,
-       "name": "Senap"
-      },
-      {
-       "id": 305670006,
-       "meals_id": 715464614,
-       "name": "Vete"
-      },
-      {
-       "id": 305670007,
-       "meals_id": 715464614,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -135,7 +65,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -225,6 +155,65 @@
        "id": 305670063,
        "meals_id": 715464666,
        "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinglårfilé, currysås, ris, tricoloregrönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305670072,
+       "meals_id": 715464684,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Drottningkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kroppkakor, skirat smör, morötter",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305670074,
+       "meals_id": 715464690,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305670075,
+       "meals_id": 715464690,
+       "name": "Selleri"
+      },
+      {
+       "id": 305670076,
+       "meals_id": 715464690,
+       "name": "Ägg"
+      },
+      {
+       "id": 305670077,
+       "meals_id": 715464690,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305670078,
+       "meals_id": 715464690,
+       "name": "Vete"
       }
      ],
      "labels": []

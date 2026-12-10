@@ -5,67 +5,10 @@
  "organization": "Mölndal - vård och omsorg\n",
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med rotfrukter",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125805772,
-       "meals_id": 715501303,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Potatismos",
-     "type": "Tillbehör lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125805774,
-       "meals_id": 715501311,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "kålmaja (gryta med köttfärs och vitkål) med rårörda lingon",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatis kokt",
-     "type": "Tillbehör lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125805775,
-       "meals_id": 715501314,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -135,7 +78,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -157,6 +100,71 @@
       {
        "id": 125805784,
        "meals_id": 715501371,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig kycklingsås med italienska smaker",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125805786,
+       "meals_id": 715501393,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Fusilli",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125805788,
+       "meals_id": 715501395,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Fisk Björkeby",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125805789,
+       "meals_id": 715501396,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Potatismos",
+     "type": "Tillbehör lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125805790,
+       "meals_id": 715501400,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null

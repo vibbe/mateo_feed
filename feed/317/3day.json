@@ -5,119 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med vitvinssås serveras med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659286,
-       "meals_id": 715452401,
-       "name": "Fisk"
-      },
-      {
-       "id": 305659287,
-       "meals_id": 715452401,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659288,
-       "meals_id": 715452401,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795042,
-       "meals_id": 715452401,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Blomkålsgratäng med dragon serveras med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659292,
-       "meals_id": 715452408,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659293,
-       "meals_id": 715452408,
-       "name": "Vete"
-      },
-      {
-       "id": 305659294,
-       "meals_id": 715452408,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795045,
-       "meals_id": 715452408,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Fil/yoghurt med flingor",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305659318,
-       "meals_id": 715452422,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659319,
-       "meals_id": 715452422,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659320,
-       "meals_id": 715452422,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305659321,
-       "meals_id": 715452422,
-       "name": "Råg"
-      },
-      {
-       "id": 305659322,
-       "meals_id": 715452422,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795047,
-       "meals_id": 715452422,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -241,7 +132,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -348,6 +239,102 @@
       {
        "id": 125795072,
        "meals_id": 715452502,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "pytt i panna med rödbetor",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305659412,
+       "meals_id": 715452517,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795075,
+       "meals_id": 715452517,
+       "name": "Potatis",
+       "color": "yellow",
+       "icon": null
+      },
+      {
+       "id": 125795076,
+       "meals_id": 715452517,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Veg pyttipanna med rödbetor",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305659416,
+       "meals_id": 715452522,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795079,
+       "meals_id": 715452522,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Kökets mellanmåls val",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305659421,
+       "meals_id": 715452527,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305659422,
+       "meals_id": 715452527,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305659423,
+       "meals_id": 715452527,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305659424,
+       "meals_id": 715452527,
+       "name": "Råg"
+      },
+      {
+       "id": 305659425,
+       "meals_id": 715452527,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795082,
+       "meals_id": 715452527,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

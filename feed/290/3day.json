@@ -5,73 +5,10 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Frukost havregrynsgröt",
-     "type": "Frukost",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding och potatisbullar med tillbehör",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800213,
-       "meals_id": 715471999,
-       "name": "Fläskkött",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Morotsbiffar med bulgur och vitlökssås",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800214,
-       "meals_id": 715472000,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Salladsbuffé",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800216,
-       "meals_id": 715472003,
-       "name": "Tillbehör",
-       "color": "light-green",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Mellanmål",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -139,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -181,6 +118,76 @@
       {
        "id": 125800223,
        "meals_id": 715472028,
+       "name": "Tillbehör",
+       "color": "light-green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": "Lucia",
+   "meals": [
+    {
+     "name": "Frukost ägg",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt, mjukt bröd, julskinka, clementin",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800226,
+       "meals_id": 715472035,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 125800227,
+       "meals_id": 715472035,
+       "name": "Chark",
+       "color": "deep-orange",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Kökets val av vegetarisk",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800228,
+       "meals_id": 715472037,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Salladsbuffé",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125800229,
+       "meals_id": 715472042,
        "name": "Tillbehör",
        "color": "light-green",
        "icon": null

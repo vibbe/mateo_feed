@@ -5,75 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisgratäng med vegofärs",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305695145,
-       "meals_id": 715496967,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305695146,
-       "meals_id": 715496967,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatisgratäng med köttfärs",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305695147,
-       "meals_id": 715496973,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [
-      {
-       "id": 305695150,
-       "meals_id": 715496977,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305695151,
-       "meals_id": 715496977,
-       "name": "Senap"
-      },
-      {
-       "id": 305695152,
-       "meals_id": 715496977,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305695153,
-       "meals_id": 715496977,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -166,7 +101,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -261,6 +196,86 @@
        "id": 305695198,
        "meals_id": 715497038,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och ostskiva",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305695211,
+       "meals_id": 715497060,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305695212,
+       "meals_id": 715497060,
+       "name": "Vete"
+      },
+      {
+       "id": 305695213,
+       "meals_id": 715497060,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och julskinka",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305695217,
+       "meals_id": 715497068,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305695218,
+       "meals_id": 715497068,
+       "name": "Vete"
+      },
+      {
+       "id": 305695219,
+       "meals_id": 715497068,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Sallad",
+     "allergens": [
+      {
+       "id": 305695220,
+       "meals_id": 715497075,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305695221,
+       "meals_id": 715497075,
+       "name": "Vete"
+      },
+      {
+       "id": 305695222,
+       "meals_id": 715497075,
+       "name": "Senap"
+      },
+      {
+       "id": 305695223,
+       "meals_id": 715497075,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

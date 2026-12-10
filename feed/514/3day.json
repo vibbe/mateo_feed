@@ -5,78 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Couscouspytt med rostade grönsaker, bönor och vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305709143,
-       "meals_id": 715518351,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709144,
-       "meals_id": 715518351,
-       "name": "Ägg"
-      },
-      {
-       "id": 305709145,
-       "meals_id": 715518351,
-       "name": "Senap"
-      },
-      {
-       "id": 305709146,
-       "meals_id": 715518351,
-       "name": "Vete"
-      },
-      {
-       "id": 305709147,
-       "meals_id": 715518351,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Tortellinigratäng med ricotta, spenat och tomatsås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709148,
-       "meals_id": 715518353,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709149,
-       "meals_id": 715518353,
-       "name": "Vete"
-      },
-      {
-       "id": 305709150,
-       "meals_id": 715518353,
-       "name": "Ägg"
-      },
-      {
-       "id": 305709151,
-       "meals_id": 715518353,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -117,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -172,6 +104,33 @@
        "name": "Mjölk"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Currygryta med kikärtor och ris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305709163,
+       "meals_id": 715518367,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kebabskavsgryta med ris",
+     "type": "Dagens 2",
+     "allergens": [],
      "labels": []
     }
    ],

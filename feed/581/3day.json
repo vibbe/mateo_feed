@@ -5,31 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt, mjukt bröd, kokt skinka, råkost",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305711755,
-       "meals_id": 715519779,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -63,7 +42,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -79,6 +58,32 @@
        "id": 305711760,
        "meals_id": 715519781,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv a lá forsell, havreris, råkost/varma grönsaker",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305711761,
+       "meals_id": 715519782,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305711762,
+       "meals_id": 715519782,
+       "name": "Senap"
       }
      ],
      "labels": []

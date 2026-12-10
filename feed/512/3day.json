@@ -5,63 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegopytt med grönkål och vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305708901,
-       "meals_id": 715518122,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305708902,
-       "meals_id": 715518122,
-       "name": "Ägg"
-      },
-      {
-       "id": 305708903,
-       "meals_id": 715518122,
-       "name": "Senap"
-      },
-      {
-       "id": 305708904,
-       "meals_id": 715518122,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Tacokryddad potatisgratäng med vegofärs",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305708905,
-       "meals_id": 715518123,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305708906,
-       "meals_id": 715518123,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -107,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -175,6 +122,54 @@
        "id": 305708921,
        "meals_id": 715518135,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305708922,
+       "meals_id": 715518138,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305708923,
+       "meals_id": 715518138,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305708924,
+       "meals_id": 715518138,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305708925,
+       "meals_id": 715518141,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305708926,
+       "meals_id": 715518141,
+       "name": "Mjölk"
       }
      ],
      "labels": []

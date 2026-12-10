@@ -5,48 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisgratäng med vegofärs",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305668238,
-       "meals_id": 715462314,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305668239,
-       "meals_id": 715462314,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatisgratäng med köttfärs",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305668240,
-       "meals_id": 715462316,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -107,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -175,6 +137,59 @@
        "id": 305668303,
        "meals_id": 715462357,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och ostskiva",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305668322,
+       "meals_id": 715462379,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305668323,
+       "meals_id": 715462379,
+       "name": "Vete"
+      },
+      {
+       "id": 305668324,
+       "meals_id": 715462379,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och julskinka",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305668328,
+       "meals_id": 715462385,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305668329,
+       "meals_id": 715462385,
+       "name": "Vete"
+      },
+      {
+       "id": 305668330,
+       "meals_id": 715462385,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

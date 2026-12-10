@@ -5,78 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lättpanerad fisk, green and garlic, potatis",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305695240,
-       "meals_id": 715497113,
-       "name": "Fisk"
-      },
-      {
-       "id": 305695241,
-       "meals_id": 715497113,
-       "name": "Vete"
-      },
-      {
-       "id": 305695242,
-       "meals_id": 715497113,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305695243,
-       "meals_id": 715497113,
-       "name": "Senap"
-      },
-      {
-       "id": 305695244,
-       "meals_id": 715497113,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lins- och morotsbiff, limedressing, bulgur",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305695247,
-       "meals_id": 715497119,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305695248,
-       "meals_id": 715497119,
-       "name": "Senap"
-      },
-      {
-       "id": 305695249,
-       "meals_id": 715497119,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305695250,
-       "meals_id": 715497119,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -127,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -225,6 +157,79 @@
        "id": 305695303,
        "meals_id": 715497162,
        "name": "Ärta"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med julskinka och vörtbröd",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305695329,
+       "meals_id": 715497184,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305695330,
+       "meals_id": 715497184,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305695331,
+       "meals_id": 715497184,
+       "name": "Vete"
+      },
+      {
+       "id": 305695332,
+       "meals_id": 715497184,
+       "name": "Råg"
+      },
+      {
+       "id": 305695333,
+       "meals_id": 715497184,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegotacopaj med vitlöksdressing",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 305695336,
+       "meals_id": 715497187,
+       "name": "Vete"
+      },
+      {
+       "id": 305695337,
+       "meals_id": 715497187,
+       "name": "Havre"
+      },
+      {
+       "id": 305695338,
+       "meals_id": 715497187,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305695339,
+       "meals_id": 715497187,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305695340,
+       "meals_id": 715497187,
+       "name": "Senap"
       }
      ],
      "labels": []

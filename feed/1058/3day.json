@@ -5,45 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt fläsk med raggmunk",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Morotsbiffar, kall sås och cous cous",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Persikokaka med lättvispad grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809094,
-       "meals_id": 715511300,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -76,7 +41,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -104,6 +69,41 @@
       {
        "id": 125809096,
        "meals_id": 715511317,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Baconlindad köttfärslimpa, gräddsås, potatis och lingon",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pasta med dragonkycklingsås",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Chokladpudding med vispgrädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809097,
+       "meals_id": 715511326,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

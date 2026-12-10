@@ -5,41 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fisk i olikavarianter med kokt potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709194,
-       "meals_id": 715518445,
-       "name": "Fisk"
-      },
-      {
-       "id": 305709195,
-       "meals_id": 715518445,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709196,
-       "meals_id": 715518445,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -63,7 +32,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -89,6 +58,32 @@
        "id": 305709201,
        "meals_id": 715518456,
        "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tacokryddad potatisgratäng med vegofärs",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305709202,
+       "meals_id": 715518460,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305709203,
+       "meals_id": 715518460,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

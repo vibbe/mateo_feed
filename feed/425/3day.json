@@ -5,74 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Asiatisk soppa",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305701163,
-       "meals_id": 715508189,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Redd grönsakssoppa",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305701164,
-       "meals_id": 715508192,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305701165,
-       "meals_id": 715508192,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305701166,
-       "meals_id": 715508192,
-       "name": "Vete"
-      },
-      {
-       "id": 305701167,
-       "meals_id": 715508192,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305701168,
-       "meals_id": 715508192,
-       "name": "Råg"
-      },
-      {
-       "id": 305701169,
-       "meals_id": 715508192,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Specialkost",
-     "type": "Egen meny",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -119,7 +55,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -187,6 +123,70 @@
        "id": 305701183,
        "meals_id": 715508219,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Specialkost",
+     "type": "Egen meny",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Green nuggets, vitlökssås, salsa och bulgur",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305701184,
+       "meals_id": 715508227,
+       "name": "Vete"
+      },
+      {
+       "id": 305701185,
+       "meals_id": 715508227,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Chicken kebab, vitlökssås, salsa och bulgur",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305701186,
+       "meals_id": 715508230,
+       "name": "Vete"
+      },
+      {
+       "id": 305701187,
+       "meals_id": 715508230,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305701188,
+       "meals_id": 715508230,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305701189,
+       "meals_id": 715508230,
+       "name": "Ägg"
+      },
+      {
+       "id": 305701190,
+       "meals_id": 715508230,
+       "name": "Senap"
       }
      ],
      "labels": []

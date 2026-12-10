@@ -5,79 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med dragontäcke serveras med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305666339,
-       "meals_id": 715459779,
-       "name": "Fisk"
-      },
-      {
-       "id": 305666340,
-       "meals_id": 715459779,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305666341,
-       "meals_id": 715459779,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796837,
-       "meals_id": 715459779,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Smoothie med knäckebröd",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305666356,
-       "meals_id": 715459782,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305666357,
-       "meals_id": 715459782,
-       "name": "Råg"
-      },
-      {
-       "id": 305666358,
-       "meals_id": 715459782,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796839,
-       "meals_id": 715459782,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -171,7 +102,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -248,6 +179,105 @@
       {
        "id": 125796863,
        "meals_id": 715459847,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk medelhavsgryta serveras med Vaxholmsris",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305666428,
+       "meals_id": 715459875,
+       "name": "Vete"
+      },
+      {
+       "id": 305666429,
+       "meals_id": 715459875,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305666430,
+       "meals_id": 715459875,
+       "name": "Havre"
+      },
+      {
+       "id": 305666431,
+       "meals_id": 715459875,
+       "name": "Råg"
+      },
+      {
+       "id": 305666432,
+       "meals_id": 715459875,
+       "name": "Korn"
+      },
+      {
+       "id": 305666433,
+       "meals_id": 715459875,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305666434,
+       "meals_id": 715459875,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796869,
+       "meals_id": 715459875,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets mellanmåls val",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305666439,
+       "meals_id": 715459887,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305666440,
+       "meals_id": 715459887,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305666441,
+       "meals_id": 715459887,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305666442,
+       "meals_id": 715459887,
+       "name": "Råg"
+      },
+      {
+       "id": 305666443,
+       "meals_id": 715459887,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796871,
+       "meals_id": 715459887,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

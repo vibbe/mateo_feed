@@ -5,73 +5,10 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tortellini i ost och broccolisås",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 305662334,
-       "meals_id": 715456065,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305662335,
-       "meals_id": 715456065,
-       "name": "Vete"
-      },
-      {
-       "id": 305662336,
-       "meals_id": 715456065,
-       "name": "Ägg"
-      },
-      {
-       "id": 305662337,
-       "meals_id": 715456065,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305662338,
-       "meals_id": 715456065,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795932,
-       "meals_id": 715456065,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Kökets val",
-     "type": "Alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125795933,
-       "meals_id": 715456071,
-       "name": "Köket väljer",
-       "color": "teal",
-       "icon": "coffee"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -168,7 +105,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -223,6 +160,65 @@
        "name": "Kyckling ",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk tacobuffé med ris, tortillabröd",
+     "type": "Alt1",
+     "allergens": [
+      {
+       "id": 305662467,
+       "meals_id": 715456158,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305662468,
+       "meals_id": 715456158,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795950,
+       "meals_id": 715456158,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Tacobuffé med ris och tortillabröd",
+     "type": "Alt2",
+     "allergens": [
+      {
+       "id": 305662487,
+       "meals_id": 715456170,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305662488,
+       "meals_id": 715456170,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125795953,
+       "meals_id": 715456170,
+       "name": "Närproducerat ",
+       "color": "light-green",
+       "icon": "climate"
       }
      ]
     }

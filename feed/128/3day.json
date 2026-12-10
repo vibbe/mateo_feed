@@ -5,88 +5,10 @@
  "organization": "Flen Utbildning",
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttbullar serveras med kokt potatis, gräddsås och tillbehör",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305662701,
-       "meals_id": 715456293,
-       "name": "deleted:Mjölkprotein"
-      },
-      {
-       "id": 305662702,
-       "meals_id": 715456293,
-       "name": "Laktos"
-      },
-      {
-       "id": 305662703,
-       "meals_id": 715456293,
-       "name": "Vete"
-      },
-      {
-       "id": 305662704,
-       "meals_id": 715456293,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Rödbetsbiffar serveras med kokt potatis och kall sås",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305662710,
-       "meals_id": 715456299,
-       "name": "Ägg"
-      },
-      {
-       "id": 305662711,
-       "meals_id": 715456299,
-       "name": "Senap"
-      },
-      {
-       "id": 305662712,
-       "meals_id": 715456299,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305662713,
-       "meals_id": 715456299,
-       "name": "Laktos"
-      },
-      {
-       "id": 305662714,
-       "meals_id": 715456299,
-       "name": "Vete"
-      },
-      {
-       "id": 305662715,
-       "meals_id": 715456299,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305662716,
-       "meals_id": 715456299,
-       "name": "deleted:Mjölkprotein"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -152,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -180,6 +102,42 @@
        "id": 305662793,
        "meals_id": 715456341,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Luciagröt med klassiska tillbehör",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 305662815,
+       "meals_id": 715456358,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 305662816,
+       "meals_id": 715456358,
+       "name": "Laktos"
+      },
+      {
+       "id": 305662817,
+       "meals_id": 715456358,
+       "name": "Ägg"
+      },
+      {
+       "id": 305662818,
+       "meals_id": 715456358,
+       "name": "Vete"
       }
      ],
      "labels": []

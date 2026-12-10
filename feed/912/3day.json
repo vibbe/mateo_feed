@@ -5,67 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gröt, äppelmos, kanel, bröd, smör & pålägg",
-     "type": "Frukost ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809414,
-       "meals_id": 715512730,
-       "name": "Frukost",
-       "color": "blue",
-       "icon": "coffee"
-      }
-     ]
-    },
-    {
-     "name": "Kockens val (lovdag)",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets vegetariska",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809415,
-       "meals_id": 715512732,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Ägg, bröd, smör & pålägg",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809416,
-       "meals_id": 715512734,
-       "name": "Mellanmål",
-       "color": "deep-orange",
-       "icon": "bread"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -128,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -186,6 +129,71 @@
       {
        "id": 125809424,
        "meals_id": 715512756,
+       "name": "Mellanmål",
+       "color": "deep-orange",
+       "icon": "bread"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rostat bröd, smör & pålägg",
+     "type": "Frukost ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809425,
+       "meals_id": 715512764,
+       "name": "Frukost",
+       "color": "blue",
+       "icon": "coffee"
+      }
+     ]
+    },
+    {
+     "name": "Högsbosoppa med mjukt bröd & frukt",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809426,
+       "meals_id": 715512765,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Grönsakssoppa med mjukt bröd & frukt",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809427,
+       "meals_id": 715512766,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Bröd, smör, pålägg, frukt eller grönsak",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809428,
+       "meals_id": 715512767,
        "name": "Mellanmål",
        "color": "deep-orange",
        "icon": "bread"

@@ -5,86 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar serveras med keso och lingonsylt",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305665518,
-       "meals_id": 715458930,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796625,
-       "meals_id": 715458930,
-       "name": "Potatis",
-       "color": "yellow",
-       "icon": null
-      },
-      {
-       "id": 125796626,
-       "meals_id": 715458930,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Mjölk med smörgås och pålägg",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305665525,
-       "meals_id": 715458939,
-       "name": "Vete"
-      },
-      {
-       "id": 305665526,
-       "meals_id": 715458939,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305665527,
-       "meals_id": 715458939,
-       "name": "Havre"
-      },
-      {
-       "id": 305665528,
-       "meals_id": 715458939,
-       "name": "Råg"
-      },
-      {
-       "id": 305665529,
-       "meals_id": 715458939,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796630,
-       "meals_id": 715458939,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -151,7 +75,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -223,6 +147,75 @@
       {
        "id": 125796657,
        "meals_id": 715459011,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": "3 I ADVENT",
+   "meals": [
+    {
+     "name": "Gyros på fläskkött tacostyle",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305665632,
+       "meals_id": 715459038,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796666,
+       "meals_id": 715459038,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Kökets mellanmåls val",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 305665643,
+       "meals_id": 715459046,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305665644,
+       "meals_id": 715459046,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305665645,
+       "meals_id": 715459046,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305665646,
+       "meals_id": 715459046,
+       "name": "Råg"
+      },
+      {
+       "id": 305665647,
+       "meals_id": 715459046,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125796667,
+       "meals_id": 715459046,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

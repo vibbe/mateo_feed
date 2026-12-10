@@ -5,36 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tacokryddad potatisgratäng med vegofärs",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305710343,
-       "meals_id": 715519376,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305710344,
-       "meals_id": 715519376,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -80,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -148,6 +122,59 @@
        "id": 305710359,
        "meals_id": 715519380,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Afrikansk soppa, pålägg, bröd.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305710360,
+       "meals_id": 715519381,
+       "name": "Vete"
+      },
+      {
+       "id": 305710361,
+       "meals_id": 715519381,
+       "name": "Fisk"
+      },
+      {
+       "id": 305710362,
+       "meals_id": 715519381,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305710363,
+       "meals_id": 715519382,
+       "name": "Vete"
+      },
+      {
+       "id": 305710364,
+       "meals_id": 715519382,
+       "name": "Fisk"
+      },
+      {
+       "id": 305710365,
+       "meals_id": 715519382,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

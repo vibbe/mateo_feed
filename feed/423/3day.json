@@ -5,63 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegopytt med grönkål och vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305699574,
-       "meals_id": 715504216,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305699575,
-       "meals_id": 715504216,
-       "name": "Ägg"
-      },
-      {
-       "id": 305699576,
-       "meals_id": 715504216,
-       "name": "Senap"
-      },
-      {
-       "id": 305699577,
-       "meals_id": 715504216,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Tacokryddad potatisgratäng med vegofärs",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305699578,
-       "meals_id": 715504219,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305699579,
-       "meals_id": 715504219,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -128,7 +75,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -196,6 +143,59 @@
        "id": 305699597,
        "meals_id": 715504263,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305699598,
+       "meals_id": 715504277,
+       "name": "Vete"
+      },
+      {
+       "id": 305699599,
+       "meals_id": 715504277,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305699600,
+       "meals_id": 715504277,
+       "name": "Råg"
+      },
+      {
+       "id": 305699601,
+       "meals_id": 715504277,
+       "name": "Korn"
+      },
+      {
+       "id": 305699602,
+       "meals_id": 715504277,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305699603,
+       "meals_id": 715504278,
+       "name": "Mjölk"
       }
      ],
      "labels": []

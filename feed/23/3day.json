@@ -5,79 +5,10 @@
  "organization": "Mateo",
  "organizationSlug": "mateo",
  "county": "Övrigt",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pulled pork, ajvarsås, bakad potatis, coleslaw",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305656973,
-       "meals_id": 715448742,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305656974,
-       "meals_id": 715448742,
-       "name": "Senap"
-      },
-      {
-       "id": 305656975,
-       "meals_id": 715448742,
-       "name": "Ägg"
-      },
-      {
-       "id": 305656976,
-       "meals_id": 715448742,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794428,
-       "meals_id": 715448742,
-       "name": "Fläskrätter",
-       "color": "red",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Risottobiffar, tomatsås, ugnstekt potatis, ugnsgrillade grönsaker",
-     "type": "Lunchalternativ",
-     "allergens": [
-      {
-       "id": 305656983,
-       "meals_id": 715448750,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305656984,
-       "meals_id": 715448750,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794429,
-       "meals_id": 715448750,
-       "name": "Vegetariska rätter",
-       "color": "green",
-       "icon": "carrot"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -174,7 +105,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -249,6 +180,75 @@
        "name": "Fågelrätter",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fisk Björkeby, vitvinssås, kokt potatis, kokta haricots verts",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305657053,
+       "meals_id": 715448817,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305657054,
+       "meals_id": 715448817,
+       "name": "Fisk"
+      },
+      {
+       "id": 305657055,
+       "meals_id": 715448817,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657056,
+       "meals_id": 715448817,
+       "name": "Vete"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794437,
+       "meals_id": 715448817,
+       "name": "Fiskrätter",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Paltbröd, skirat smör, kokt potatis, vitkålslingon",
+     "type": "Lunchalternativ",
+     "allergens": [
+      {
+       "id": 305657063,
+       "meals_id": 715448823,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305657064,
+       "meals_id": 715448823,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 125794438,
+       "meals_id": 715448823,
+       "name": "Inälvsmat/blodmat",
+       "color": "red",
+       "icon": "lamb"
       }
      ]
     }

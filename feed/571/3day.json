@@ -5,53 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärsjärpe, gräddsås, potatis",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 305687022,
-       "meals_id": 715488553,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305687023,
-       "meals_id": 715488553,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Skink- och broccoligratäng, potatis",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 305687024,
-       "meals_id": 715488554,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305687025,
-       "meals_id": 715488554,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -102,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -144,6 +101,59 @@
       {
        "id": 305687091,
        "meals_id": 715488595,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Spaghetti, köttfärssås",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 305687114,
+       "meals_id": 715488616,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305687115,
+       "meals_id": 715488616,
+       "name": "Senap"
+      },
+      {
+       "id": 305687116,
+       "meals_id": 715488616,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Dillkött, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 305687118,
+       "meals_id": 715488621,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305687119,
+       "meals_id": 715488621,
+       "name": "Selleri"
+      },
+      {
+       "id": 305687120,
+       "meals_id": 715488621,
        "name": "Mjölk"
       }
      ],

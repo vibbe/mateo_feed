@@ -5,84 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-09",
- "built": "2026-12-09T07:37:38+00:00",
+ "today": "2026-12-10",
+ "built": "2026-12-10T11:14:02+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pytt i panna med rotfrukter och linser ajvardressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305701716,
-       "meals_id": 715509324,
-       "name": "Selleri"
-      },
-      {
-       "id": 305701717,
-       "meals_id": 715509324,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305701718,
-       "meals_id": 715509324,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatis och purjolökssoppa mjukt bröd ost",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305701719,
-       "meals_id": 715509325,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305701720,
-       "meals_id": 715509325,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305701721,
-       "meals_id": 715509325,
-       "name": "Vete"
-      },
-      {
-       "id": 305701722,
-       "meals_id": 715509325,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305701723,
-       "meals_id": 715509325,
-       "name": "Råg"
-      },
-      {
-       "id": 305701724,
-       "meals_id": 715509325,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffe",
-     "type": "Sallad",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-09",
    "weekday": "Onsdag",
@@ -149,7 +75,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -176,6 +102,60 @@
       {
        "id": 305701734,
        "meals_id": 715509352,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Salladsbuffe",
+     "type": "Sallad",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Cajungryta kokt potatis",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 305701735,
+       "meals_id": 715509362,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 305701736,
+       "meals_id": 715509362,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305701737,
+       "meals_id": 715509362,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kalops kokt potatis rödbetor",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 305701738,
+       "meals_id": 715509366,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305701739,
+       "meals_id": 715509366,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
