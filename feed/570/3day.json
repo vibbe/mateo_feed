@@ -5,63 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pastagratäng med kyckling",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305684642,
-       "meals_id": 715485556,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305684643,
-       "meals_id": 715485556,
-       "name": "Selleri"
-      },
-      {
-       "id": 305684644,
-       "meals_id": 715485556,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Raggmunk med fläsk",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305684645,
-       "meals_id": 715485562,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305684646,
-       "meals_id": 715485562,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305684647,
-       "meals_id": 715485562,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -107,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -155,6 +102,85 @@
        "id": 305684669,
        "meals_id": 715485614,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biff lindström, gräddsås, potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305684675,
+       "meals_id": 715485627,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305684676,
+       "meals_id": 715485627,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305684677,
+       "meals_id": 715485627,
+       "name": "Ägg"
+      },
+      {
+       "id": 305684678,
+       "meals_id": 715485627,
+       "name": "Senap"
+      },
+      {
+       "id": 305684679,
+       "meals_id": 715485627,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fruktcocktail",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fisk Annorlunda, potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305684680,
+       "meals_id": 715485643,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305684681,
+       "meals_id": 715485643,
+       "name": "Fisk"
+      },
+      {
+       "id": 305684682,
+       "meals_id": 715485643,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305684683,
+       "meals_id": 715485643,
+       "name": "Senap"
+      },
+      {
+       "id": 305684684,
+       "meals_id": 715485643,
+       "name": "Ägg"
       }
      ],
      "labels": []

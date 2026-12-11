@@ -5,79 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Macaroni cheese",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305701564,
-       "meals_id": 715509077,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305701565,
-       "meals_id": 715509077,
-       "name": "Senap"
-      },
-      {
-       "id": 305701566,
-       "meals_id": 715509077,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305701567,
-       "meals_id": 715509077,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305701568,
-       "meals_id": 715509077,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Medelhavsfisk med soltorkade tomater kokt potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305701569,
-       "meals_id": 715509080,
-       "name": "Fisk"
-      },
-      {
-       "id": 305701570,
-       "meals_id": 715509080,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305701571,
-       "meals_id": 715509080,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffe",
-     "type": "Sallad",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -114,7 +45,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -168,6 +99,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

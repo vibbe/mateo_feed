@@ -5,63 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Citronkyckling med kokt bulgur",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305693210,
-       "meals_id": 715494531,
-       "name": "Vete"
-      },
-      {
-       "id": 305693211,
-       "meals_id": 715494531,
-       "name": "Selleri"
-      },
-      {
-       "id": 305693212,
-       "meals_id": 715494531,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305693213,
-       "meals_id": 715494531,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Indisk linsgryta, bulgur",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305693218,
-       "meals_id": 715494538,
-       "name": "Vete"
-      },
-      {
-       "id": 305693219,
-       "meals_id": 715494538,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -162,7 +109,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -235,6 +182,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,64 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korv stroganoff med ris eller kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305697817,
-       "meals_id": 715500340,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305697818,
-       "meals_id": 715500340,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305697819,
-       "meals_id": 715500340,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Katrinplommonkräm",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatisgratäng med kyckling",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305697820,
-       "meals_id": 715500352,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305697821,
-       "meals_id": 715500352,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -160,7 +106,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -245,6 +191,71 @@
        "id": 305697856,
        "meals_id": 715500398,
        "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ostpanerad kycklingschnitzel med champinjonsås och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305697878,
+       "meals_id": 715500414,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305697879,
+       "meals_id": 715500414,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697880,
+       "meals_id": 715500414,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305697881,
+       "meals_id": 715500414,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Bärmousse med yoghurt",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 305697882,
+       "meals_id": 715500417,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Skink- och rotfruktsgratäng",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305697883,
+       "meals_id": 715500421,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697884,
+       "meals_id": 715500421,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

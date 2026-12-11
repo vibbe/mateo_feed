@@ -5,109 +5,10 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk Lasagne",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 305662378,
-       "meals_id": 715456094,
-       "name": "Vete"
-      },
-      {
-       "id": 305662379,
-       "meals_id": 715456094,
-       "name": "Senap"
-      },
-      {
-       "id": 305662380,
-       "meals_id": 715456094,
-       "name": "Nötter"
-      },
-      {
-       "id": 305662381,
-       "meals_id": 715456094,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305662382,
-       "meals_id": 715456094,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305662383,
-       "meals_id": 715456094,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795940,
-       "meals_id": 715456094,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Lasagne (ette)",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 305662396,
-       "meals_id": 715456106,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305662397,
-       "meals_id": 715456106,
-       "name": "Senap"
-      },
-      {
-       "id": 305662398,
-       "meals_id": 715456106,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305662399,
-       "meals_id": 715456106,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305662400,
-       "meals_id": 715456106,
-       "name": "Laktos"
-      },
-      {
-       "id": 305662401,
-       "meals_id": 715456106,
-       "name": "Nötter"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795942,
-       "meals_id": 715456106,
-       "name": "Kyckling ",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -164,7 +65,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -223,6 +124,14 @@
      ]
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

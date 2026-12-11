@@ -5,75 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttgryta med lingon & svamp samt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809618,
-       "meals_id": 715513532,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Gratinerad lunchkorv med potatismos",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809619,
-       "meals_id": 715513534,
-       "name": "Korv",
-       "color": "pink",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Brödpudding med grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809620,
-       "meals_id": 715513535,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Pytt i panna med ägg & rödbetor",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809621,
-       "meals_id": 715513537,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -136,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -197,6 +132,64 @@
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fisk med brynt pepparrotssmör samt potatismos",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809630,
+       "meals_id": 715513571,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      },
+      {
+       "id": 125809631,
+       "meals_id": 715513571,
+       "name": "Tillbehör",
+       "color": "blue",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Bärmousse",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809632,
+       "meals_id": 715513575,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Tacopaj med vitlökssås & grönsaker",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 125809633,
+       "meals_id": 715513578,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
     }

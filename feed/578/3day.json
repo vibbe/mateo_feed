@@ -5,61 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnspanerad fisk med kokt potatis och kall sås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305711707,
-       "meals_id": 715519758,
-       "name": "Fisk"
-      },
-      {
-       "id": 305711708,
-       "meals_id": 715519758,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305711709,
-       "meals_id": 715519758,
-       "name": "Vete"
-      },
-      {
-       "id": 305711710,
-       "meals_id": 715519758,
-       "name": "Ägg"
-      },
-      {
-       "id": 305711711,
-       "meals_id": 715519758,
-       "name": "Senap"
-      },
-      {
-       "id": 305711712,
-       "meals_id": 715519758,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305711713,
-       "meals_id": 715519758,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -98,7 +47,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -113,6 +62,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

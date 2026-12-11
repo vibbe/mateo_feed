@@ -5,69 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Leverbiff med brunsås och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305709980,
-       "meals_id": 715519189,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305709981,
-       "meals_id": 715519189,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709982,
-       "meals_id": 715519189,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Svart vinbärskräm med mjölk",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ugnspannkaka med sylt",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305709983,
-       "meals_id": 715519191,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709984,
-       "meals_id": 715519191,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709985,
-       "meals_id": 715519191,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -150,7 +91,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -199,6 +140,101 @@
       {
        "id": 305710001,
        "meals_id": 715519203,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skink och broccolipaj med dressing",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305710002,
+       "meals_id": 715519206,
+       "name": "Vete"
+      },
+      {
+       "id": 305710003,
+       "meals_id": 715519206,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305710004,
+       "meals_id": 715519206,
+       "name": "Ägg"
+      },
+      {
+       "id": 305710005,
+       "meals_id": 715519206,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305710006,
+       "meals_id": 715519206,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vaniljris på yoghurt med saftsås",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 305710007,
+       "meals_id": 715519209,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Laxpanett med kokt potatis och remouladsås",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305710008,
+       "meals_id": 715519210,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305710009,
+       "meals_id": 715519210,
+       "name": "Vete"
+      },
+      {
+       "id": 305710010,
+       "meals_id": 715519210,
+       "name": "Fisk"
+      },
+      {
+       "id": 305710011,
+       "meals_id": 715519210,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305710012,
+       "meals_id": 715519210,
+       "name": "Senap"
+      },
+      {
+       "id": 305710013,
+       "meals_id": 715519210,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305710014,
+       "meals_id": 715519210,
        "name": "Ägg"
       }
      ],

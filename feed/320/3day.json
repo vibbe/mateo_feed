@@ -5,119 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med vitvinssås serveras med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305661068,
-       "meals_id": 715454397,
-       "name": "Fisk"
-      },
-      {
-       "id": 305661069,
-       "meals_id": 715454397,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305661070,
-       "meals_id": 715454397,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795584,
-       "meals_id": 715454397,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Blomkålsgratäng med dragon serveras med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305661078,
-       "meals_id": 715454404,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305661079,
-       "meals_id": 715454404,
-       "name": "Vete"
-      },
-      {
-       "id": 305661080,
-       "meals_id": 715454404,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795588,
-       "meals_id": 715454404,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Fil/yoghurt med flingor",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305661081,
-       "meals_id": 715454409,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305661082,
-       "meals_id": 715454409,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305661083,
-       "meals_id": 715454409,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305661084,
-       "meals_id": 715454409,
-       "name": "Råg"
-      },
-      {
-       "id": 305661085,
-       "meals_id": 715454409,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795590,
-       "meals_id": 715454409,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -241,7 +132,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -355,6 +246,14 @@
      ]
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

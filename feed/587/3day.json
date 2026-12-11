@@ -5,64 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tortellini med ricotta, spenat och tomatsås, varma grönsaker",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305711810,
-       "meals_id": 715519828,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305711811,
-       "meals_id": 715519828,
-       "name": "Vete"
-      },
-      {
-       "id": 305711812,
-       "meals_id": 715519828,
-       "name": "Ägg"
-      },
-      {
-       "id": 305711813,
-       "meals_id": 715519828,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Jordgubbskräm",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kebabskavsgryta, ris/kokt potatis, varma grönsaker",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305711814,
-       "meals_id": 715519830,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -105,7 +51,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -149,6 +95,51 @@
       {
        "id": 305711821,
        "meals_id": 715519836,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Matjesill, ägghalva, gräddfilsås, kokt potatis, råkost",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305711822,
+       "meals_id": 715519837,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fruktcocktail, grädde",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 305711823,
+       "meals_id": 715519838,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "*Kalops, kokt potatis, rödbetor, varma grönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305711824,
+       "meals_id": 715519839,
        "name": "Mjölk"
       }
      ],

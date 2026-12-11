@@ -5,71 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Broccolisoppa serveras med nybakat bröd",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305664330,
-       "meals_id": 715457894,
-       "name": "Vete"
-      },
-      {
-       "id": 305664331,
-       "meals_id": 715457894,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305664332,
-       "meals_id": 715457894,
-       "name": "Havre"
-      },
-      {
-       "id": 305664333,
-       "meals_id": 715457894,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305664334,
-       "meals_id": 715457894,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305664335,
-       "meals_id": 715457894,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796268,
-       "meals_id": 715457894,
-       "name": "Soppa",
-       "color": "red",
-       "icon": "soup"
-      },
-      {
-       "id": 125796269,
-       "meals_id": 715457894,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -106,7 +45,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -142,6 +81,14 @@
      ]
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

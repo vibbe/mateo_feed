@@ -5,128 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korvstroganoff serveras med Vaxholmsris",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305667864,
-       "meals_id": 715461782,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305667865,
-       "meals_id": 715461782,
-       "name": "Vete"
-      },
-      {
-       "id": 305667866,
-       "meals_id": 715461782,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305667867,
-       "meals_id": 715461782,
-       "name": "Havre"
-      },
-      {
-       "id": 305667868,
-       "meals_id": 715461782,
-       "name": "Råg"
-      },
-      {
-       "id": 305667869,
-       "meals_id": 715461782,
-       "name": "Korn"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125797265,
-       "meals_id": 715461782,
-       "name": "Korv",
-       "color": "blue",
-       "icon": null
-      },
-      {
-       "id": 125797266,
-       "meals_id": 715461782,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Veg stroganoff",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305667876,
-       "meals_id": 715461790,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305667877,
-       "meals_id": 715461790,
-       "name": "Vete"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125797267,
-       "meals_id": 715461790,
-       "name": "Korv",
-       "color": "blue",
-       "icon": null
-      },
-      {
-       "id": 125797268,
-       "meals_id": 715461790,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Havregrynsgröt (Mellanmål)",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305667878,
-       "meals_id": 715461794,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305667879,
-       "meals_id": 715461794,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125797270,
-       "meals_id": 715461794,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -248,7 +130,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -322,6 +204,14 @@
      ]
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

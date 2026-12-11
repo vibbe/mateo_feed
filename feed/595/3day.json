@@ -5,65 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Citronkyckling, Kokt ris, Grönsallad",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305697540,
-       "meals_id": 715499959,
-       "name": "Selleri"
-      },
-      {
-       "id": 305697541,
-       "meals_id": 715499959,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305697542,
-       "meals_id": 715499959,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Rabarber- och jordgubbssoppa, grädde",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 305697549,
-       "meals_id": 715499962,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Korv- och rotsaksgryta med potatis och broccoli",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305697551,
-       "meals_id": 715499969,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -186,7 +131,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -240,6 +185,126 @@
        "id": 305697627,
        "meals_id": 715500029,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Portergryta med kokt potatis samt morotsklyftor",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 305697648,
+       "meals_id": 715500050,
+       "name": "Selleri"
+      },
+      {
+       "id": 305697649,
+       "meals_id": 715500050,
+       "name": "Korn"
+      },
+      {
+       "id": 305697650,
+       "meals_id": 715500050,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697651,
+       "meals_id": 715500050,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305697652,
+       "meals_id": 715500050,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mjuk kaka, gräddklick",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 305697653,
+       "meals_id": 715500054,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697654,
+       "meals_id": 715500054,
+       "name": "Ägg"
+      },
+      {
+       "id": 305697655,
+       "meals_id": 715500054,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305697656,
+       "meals_id": 715500054,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ostpaj med skagenröra och tomat",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 305697657,
+       "meals_id": 715500057,
+       "name": "Fisk"
+      },
+      {
+       "id": 305697658,
+       "meals_id": 715500057,
+       "name": "Kräftdjur"
+      },
+      {
+       "id": 305697659,
+       "meals_id": 715500057,
+       "name": "Ägg"
+      },
+      {
+       "id": 305697660,
+       "meals_id": 715500057,
+       "name": "Blötdjur"
+      },
+      {
+       "id": 305697661,
+       "meals_id": 715500057,
+       "name": "Senap"
+      },
+      {
+       "id": 305697662,
+       "meals_id": 715500057,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305697663,
+       "meals_id": 715500057,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 305697664,
+       "meals_id": 715500057,
+       "name": "Vete"
+      },
+      {
+       "id": 305697665,
+       "meals_id": 715500057,
+       "name": "Havre"
       }
      ],
      "labels": []

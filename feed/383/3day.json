@@ -5,69 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-10",
- "built": "2026-12-10T11:14:02+00:00",
+ "today": "2026-12-11",
+ "built": "2026-12-11T11:59:08+00:00",
  "fetched": "2026-12-04T23:53:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Chili con carne, ris, majs",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 305666828,
-       "meals_id": 715460358,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklingpaj med broccoli, mangorajadressing, tomat",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 305666831,
-       "meals_id": 715460367,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305666832,
-       "meals_id": 715460367,
-       "name": "Vete"
-      },
-      {
-       "id": 305666833,
-       "meals_id": 715460367,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305666834,
-       "meals_id": 715460367,
-       "name": "Ägg"
-      },
-      {
-       "id": 305666835,
-       "meals_id": 715460367,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Aprikossoppa",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-10",
    "weekday": "Torsdag",
@@ -160,7 +101,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -216,6 +157,96 @@
      "name": "Drottningkräm",
      "type": "Måltid 3 efterrätt",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lutfisk, vitsås, potatis, ärter",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 305666913,
+       "meals_id": 715460470,
+       "name": "Fisk"
+      },
+      {
+       "id": 305666914,
+       "meals_id": 715460470,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Grekisk biff, brunsås, potatis, tricoloregrönsaker",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 305666915,
+       "meals_id": 715460478,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305666916,
+       "meals_id": 715460478,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305666917,
+       "meals_id": 715460478,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305666918,
+       "meals_id": 715460478,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Hallonmousse",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [
+      {
+       "id": 305666919,
+       "meals_id": 715460485,
+       "name": "Mjölk"
+      },
+      {
+       "id": 305666920,
+       "meals_id": 715460485,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 305666921,
+       "meals_id": 715460485,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 305666922,
+       "meals_id": 715460485,
+       "name": "Mandel"
+      },
+      {
+       "id": 305666923,
+       "meals_id": 715460485,
+       "name": "Ägg"
+      },
+      {
+       "id": 305666924,
+       "meals_id": 715460485,
+       "name": "Hasselnöt"
+      }
+     ],
      "labels": []
     }
    ],
