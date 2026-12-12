@@ -6,24 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Lasagne",
+     "name": "Köttfärssås med pasta",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125806318,
-       "meals_id": 715503649,
+       "id": 131000250,
+       "meals_id": 740010618,
        "name": "Färs",
        "color": "deep-orange",
        "icon": "pot"
@@ -31,13 +31,13 @@
      ]
     },
     {
-     "name": "Spenatlasagne",
+     "name": "Belugalinssås",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125806319,
-       "meals_id": 715503651,
+       "id": 131000251,
+       "meals_id": 740010622,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,21 +47,110 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttbullar, sås och potatis",
+     "name": "Tomatsoppa med pasta och bröd",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125806323,
-       "meals_id": 715503667,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
+       "id": 131000258,
+       "meals_id": 740010650,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Kökets soppa",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131000259,
+       "meals_id": 740010651,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Veg julbord",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131000261,
+       "meals_id": 740010670,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Mac n´cheese",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Chiligryta med gryn",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131000264,
+       "meals_id": 740010698,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv och bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131000268,
+       "meals_id": 740010716,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
       }
      ]
     },
@@ -71,116 +160,11 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806324,
-       "meals_id": 715503668,
+       "id": 131000269,
+       "meals_id": 740010726,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med örttäcke med potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806329,
-       "meals_id": 715503682,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Mac n´´cheese",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806333,
-       "meals_id": 715503691,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med chilisky och potatisgratäng",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806337,
-       "meals_id": 715503708,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Kesobiffar",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806339,
-       "meals_id": 715503715,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gulaschsoppa med bröd",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806345,
-       "meals_id": 715503735,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Majssoppa",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806347,
-       "meals_id": 715503739,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
       }
      ]
     }

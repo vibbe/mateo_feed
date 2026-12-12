@@ -6,40 +6,243 @@
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Liten julbuffe",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493450,
+       "meals_id": 739969522,
+       "name": "Vete"
+      },
+      {
+       "id": 324493451,
+       "meals_id": 739969522,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493452,
+       "meals_id": 739969522,
+       "name": "Havre"
+      },
+      {
+       "id": 324493453,
+       "meals_id": 739969522,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493454,
+       "meals_id": 739969522,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493455,
+       "meals_id": 739969522,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991663,
+       "meals_id": 739969522,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991664,
+       "meals_id": 739969522,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493459,
+       "meals_id": 739969527,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493460,
+       "meals_id": 739969527,
+       "name": "Fisk"
+      },
+      {
+       "id": 324493461,
+       "meals_id": 739969527,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Litet julbord",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493468,
+       "meals_id": 739969542,
+       "name": "Vete"
+      },
+      {
+       "id": 324493469,
+       "meals_id": 739969542,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493470,
+       "meals_id": 739969542,
+       "name": "Havre"
+      },
+      {
+       "id": 324493471,
+       "meals_id": 739969542,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493472,
+       "meals_id": 739969542,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493473,
+       "meals_id": 739969542,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991673,
+       "meals_id": 739969542,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991674,
+       "meals_id": 739969542,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493480,
+       "meals_id": 739969549,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493481,
+       "meals_id": 739969549,
+       "name": "Fisk"
+      },
+      {
+       "id": 324493482,
+       "meals_id": 739969549,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "God Jul och Gott nytt år! Syns i Januari",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493494,
+       "meals_id": 739969568,
+       "name": "Vete"
+      },
+      {
+       "id": 324493495,
+       "meals_id": 739969568,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493496,
+       "meals_id": 739969568,
+       "name": "Havre"
+      },
+      {
+       "id": 324493497,
+       "meals_id": 739969568,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493498,
+       "meals_id": 739969568,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493499,
+       "meals_id": 739969568,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991675,
+       "meals_id": 739969568,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991676,
+       "meals_id": 739969568,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

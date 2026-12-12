@@ -5,43 +5,10 @@
  "organization": "Flen Utbildning",
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ajvargratinerad korv serveras med kokt potatis",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305667015,
-       "meals_id": 715460643,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ajvargratinerad vegokorv serveras med kokt potatis",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305667030,
-       "meals_id": 715460647,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -52,35 +19,43 @@
      "type": "Lunch 1",
      "allergens": [
       {
-       "id": 305667031,
-       "meals_id": 715460669,
+       "id": 324493571,
+       "meals_id": 739969649,
        "name": "deleted:Mjölkprotein"
       },
       {
-       "id": 305667032,
-       "meals_id": 715460669,
+       "id": 324493572,
+       "meals_id": 739969649,
        "name": "Laktos"
       },
       {
-       "id": 305667033,
-       "meals_id": 715460669,
+       "id": 324493573,
+       "meals_id": 739969649,
        "name": "Ägg"
       },
       {
-       "id": 305667034,
-       "meals_id": 715460669,
+       "id": 324493574,
+       "meals_id": 739969649,
        "name": "Vete"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

@@ -5,96 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "NOBEL Stekt kycklinglårfilé med klyftpotatis och bearnaisesås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305662199,
-       "meals_id": 715455958,
-       "name": "Vete"
-      },
-      {
-       "id": 305662200,
-       "meals_id": 715455958,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305662201,
-       "meals_id": 715455958,
-       "name": "Havre"
-      },
-      {
-       "id": 305662202,
-       "meals_id": 715455958,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305662203,
-       "meals_id": 715455958,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305662204,
-       "meals_id": 715455958,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795918,
-       "meals_id": 715455958,
-       "name": "Soppa",
-       "color": "red",
-       "icon": "soup"
-      },
-      {
-       "id": 125795919,
-       "meals_id": 715455958,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Risgrynsgröt med kanel och mjölk",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305662205,
-       "meals_id": 715455965,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305662206,
-       "meals_id": 715455965,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795920,
-       "meals_id": 715455965,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -105,30 +19,30 @@
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305662241,
-       "meals_id": 715455986,
+       "id": 324488321,
+       "meals_id": 739964124,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305662242,
-       "meals_id": 715455986,
+       "id": 324488322,
+       "meals_id": 739964124,
        "name": "Selleri"
       },
       {
-       "id": 305662243,
-       "meals_id": 715455986,
+       "id": 324488323,
+       "meals_id": 739964124,
        "name": "Mjölk"
       },
       {
-       "id": 305662244,
-       "meals_id": 715455986,
+       "id": 324488324,
+       "meals_id": 739964124,
        "name": "Laktos"
       }
      ],
      "labels": [
       {
-       "id": 125795923,
-       "meals_id": 715455986,
+       "id": 130990250,
+       "meals_id": 739964124,
        "name": "Pastasås/rätt",
        "color": "deep-purple",
        "icon": null
@@ -140,35 +54,35 @@
      "type": "Mellanmål",
      "allergens": [
       {
-       "id": 305662247,
-       "meals_id": 715455995,
+       "id": 324488325,
+       "meals_id": 739964135,
        "name": "Mjölk"
       },
       {
-       "id": 305662248,
-       "meals_id": 715455995,
+       "id": 324488326,
+       "meals_id": 739964135,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305662249,
-       "meals_id": 715455995,
+       "id": 324488327,
+       "meals_id": 739964135,
        "name": "Sojabönor "
       },
       {
-       "id": 305662250,
-       "meals_id": 715455995,
+       "id": 324488328,
+       "meals_id": 739964135,
        "name": "Råg"
       },
       {
-       "id": 305662251,
-       "meals_id": 715455995,
+       "id": 324488329,
+       "meals_id": 739964135,
        "name": "Havre"
       }
      ],
      "labels": [
       {
-       "id": 125795924,
-       "meals_id": 715455995,
+       "id": 130990253,
+       "meals_id": 739964135,
        "name": "Mellanmål",
        "color": "green",
        "icon": null
@@ -176,12 +90,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

@@ -6,79 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pastagratäng med kycklingfärs",
+     "name": "Pasta med kycklingfärssås",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125809138,
-       "meals_id": 715511590,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kockens val (lovdag)",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskpudding med sås och kokt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809139,
-       "meals_id": 715511601,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling, sås och potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809140,
-       "meals_id": 715511609,
+       "id": 131002825,
+       "meals_id": 740018221,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -88,23 +33,70 @@
    ]
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Morotssoppa",
+     "name": "Fiskgratäng med potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125809141,
-       "meals_id": 715511617,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
+       "id": 131002826,
+       "meals_id": 740018225,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
       }
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingkorv och makaroner",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002827,
+       "meals_id": 740018234,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Save the planet (Soppa)",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
     }
    ]
   }

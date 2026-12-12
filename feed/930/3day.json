@@ -5,75 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Svampsoppa medbrödkrutonger",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806088,
-       "meals_id": 715502657,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Baconlindad köttfärslimpa med gräddsås samt rostad potatis",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806090,
-       "meals_id": 715502662,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Chokladkräm med crisp",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806091,
-       "meals_id": 715502663,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Krämig potatis & laxlåda",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806092,
-       "meals_id": 715502664,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -85,8 +20,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806093,
-       "meals_id": 715502681,
+       "id": 130992794,
+       "meals_id": 739975197,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -99,8 +34,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806094,
-       "meals_id": 715502682,
+       "id": 130992797,
+       "meals_id": 739975202,
        "name": "Färs",
        "color": "deep-orange",
        "icon": "pot"
@@ -113,8 +48,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806095,
-       "meals_id": 715502687,
+       "id": 130992798,
+       "meals_id": 739975208,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -127,8 +62,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806097,
-       "meals_id": 715502691,
+       "id": 130992799,
+       "meals_id": 739975211,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -136,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -150,15 +85,15 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806100,
-       "meals_id": 715502702,
+       "id": 130992800,
+       "meals_id": 739975220,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
       },
       {
-       "id": 125806101,
-       "meals_id": 715502702,
+       "id": 130992801,
+       "meals_id": 739975220,
        "name": "Tillbehör",
        "color": "blue",
        "icon": "pot"
@@ -171,8 +106,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806103,
-       "meals_id": 715502707,
+       "id": 130992802,
+       "meals_id": 739975223,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -185,11 +120,62 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806104,
-       "meals_id": 715502713,
+       "id": 130992803,
+       "meals_id": 739975228,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Plommonspäckade järpar med gräddsås samt potatisgratäng",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992805,
+       "meals_id": 739975238,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Saffranspannacotta med rostad mandel",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992807,
+       "meals_id": 739975243,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Pannkaka med grädde & sylt",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992808,
+       "meals_id": 739975246,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
       }
      ]
     }

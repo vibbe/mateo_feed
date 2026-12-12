@@ -5,29 +5,77 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
+   "date": "2026-12-11",
+   "weekday": "Fredag",
    "deviation": null,
-   "meals": [],
+   "meals": [
+    {
+     "name": "Majsbiffar med havreris och dressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324504933,
+       "meals_id": 739988509,
+       "name": "Vete"
+      },
+      {
+       "id": 324504934,
+       "meals_id": 739988509,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324504935,
+       "meals_id": 739988509,
+       "name": "Havre"
+      },
+      {
+       "id": 324504936,
+       "meals_id": 739988509,
+       "name": "Råg"
+      },
+      {
+       "id": 324504937,
+       "meals_id": 739988509,
+       "name": "Korn"
+      },
+      {
+       "id": 324504938,
+       "meals_id": 739988509,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324504939,
+       "meals_id": 739988509,
+       "name": "Ägg"
+      },
+      {
+       "id": 324504940,
+       "meals_id": 739988509,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "yesterday",
    "missing": false
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
    "deviation": null,
    "meals": [],
    "relative": "today",
    "missing": false
   },
   {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

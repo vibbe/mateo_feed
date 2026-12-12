@@ -5,57 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer vegetarisk",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704349,
-       "meals_id": 715512861,
-       "name": "Vete"
-      },
-      {
-       "id": 305704350,
-       "meals_id": 715512861,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305704351,
-       "meals_id": 715512861,
-       "name": "Senap"
-      },
-      {
-       "id": 305704352,
-       "meals_id": 715512861,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305704353,
-       "meals_id": 715512861,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -66,38 +19,38 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305704354,
-       "meals_id": 715512868,
+       "id": 324502093,
+       "meals_id": 739984837,
        "name": "Mjölk"
       },
       {
-       "id": 305704355,
-       "meals_id": 715512868,
+       "id": 324502094,
+       "meals_id": 739984837,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305704356,
-       "meals_id": 715512868,
+       "id": 324502095,
+       "meals_id": 739984837,
        "name": "Senap"
       },
       {
-       "id": 305704357,
-       "meals_id": 715512868,
+       "id": 324502096,
+       "meals_id": 739984837,
        "name": "Sojabönor"
       },
       {
-       "id": 305704358,
-       "meals_id": 715512868,
+       "id": 324502097,
+       "meals_id": 739984837,
        "name": "Vete"
       },
       {
-       "id": 305704359,
-       "meals_id": 715512868,
+       "id": 324502098,
+       "meals_id": 739984837,
        "name": "Råg"
       },
       {
-       "id": 305704360,
-       "meals_id": 715512868,
+       "id": 324502099,
+       "meals_id": 739984837,
        "name": "Korn"
       }
      ],
@@ -108,40 +61,48 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305704361,
-       "meals_id": 715512869,
+       "id": 324502100,
+       "meals_id": 739984838,
        "name": "Vete"
       },
       {
-       "id": 305704362,
-       "meals_id": 715512869,
+       "id": 324502101,
+       "meals_id": 739984838,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305704363,
-       "meals_id": 715512869,
+       "id": 324502102,
+       "meals_id": 739984838,
        "name": "Råg"
       },
       {
-       "id": 305704364,
-       "meals_id": 715512869,
+       "id": 324502103,
+       "meals_id": 739984838,
        "name": "Korn"
       },
       {
-       "id": 305704365,
-       "meals_id": 715512869,
+       "id": 324502104,
+       "meals_id": 739984838,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

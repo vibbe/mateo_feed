@@ -5,61 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Örtmarinerad kotlett med potatisgratäng, bearnaisesås och efterrätt",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305698764,
-       "meals_id": 715501976,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305698765,
-       "meals_id": 715501976,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305698766,
-       "meals_id": 715501976,
-       "name": "Ägg"
-      },
-      {
-       "id": 305698767,
-       "meals_id": 715501976,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305698768,
-       "meals_id": 715501976,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305698769,
-       "meals_id": 715501976,
-       "name": "Hasselnöt"
-      },
-      {
-       "id": 305698770,
-       "meals_id": 715501976,
-       "name": "Mandel"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -70,40 +19,48 @@
      "type": "Lunch 1",
      "allergens": [
       {
-       "id": 305698771,
-       "meals_id": 715501993,
+       "id": 324497434,
+       "meals_id": 739975538,
        "name": "Mjölk"
       },
       {
-       "id": 305698772,
-       "meals_id": 715501993,
+       "id": 324497435,
+       "meals_id": 739975538,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305698773,
-       "meals_id": 715501993,
+       "id": 324497436,
+       "meals_id": 739975538,
        "name": "Vete"
       },
       {
-       "id": 305698774,
-       "meals_id": 715501993,
+       "id": 324497437,
+       "meals_id": 739975538,
        "name": "Råg"
       },
       {
-       "id": 305698775,
-       "meals_id": 715501993,
+       "id": 324497438,
+       "meals_id": 739975538,
        "name": "Korn"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

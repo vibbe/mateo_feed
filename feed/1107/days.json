@@ -6,112 +6,11 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "range": {
-  "from": "2026-12-04",
-  "to": "2026-12-13"
+  "from": "2026-12-11",
+  "to": "2026-12-20"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Save the planet",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärssås med spagetti",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125807306,
-       "meals_id": 715506320,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kockens val (lovdag)",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnsstekt panerad fisk med kall sås och kokt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125807315,
-       "meals_id": 715506343,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vi firar Nobel med stekt kyckling, klyftpotatis och bearnaisesås. Vi bjuder på dessert!",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125807317,
-       "meals_id": 715506353,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -123,8 +22,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125807322,
-       "meals_id": 715506366,
+       "id": 131001172,
+       "meals_id": 740013314,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -141,6 +40,114 @@
   },
   {
    "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kyckling i currysås med kökets val av gryn",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131001174,
+       "meals_id": 740013323,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fisk med kall sås och kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131001177,
+       "meals_id": 740013332,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Save the planet",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lasagne",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131001179,
+       "meals_id": 740013353,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      },
+      {
+       "id": 131001180,
+       "meals_id": 740013353,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

@@ -5,110 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rotfruktsmedaljong med remoulad och kokt potatis",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305689997,
-       "meals_id": 715491448,
-       "name": "Selleri"
-      },
-      {
-       "id": 305689998,
-       "meals_id": 715491448,
-       "name": "Senap"
-      },
-      {
-       "id": 305689999,
-       "meals_id": 715491448,
-       "name": "Ägg"
-      },
-      {
-       "id": 305690000,
-       "meals_id": 715491448,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fiskpanetter med kokt potatis och remouladsås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305690018,
-       "meals_id": 715491455,
-       "name": "Vete"
-      },
-      {
-       "id": 305690019,
-       "meals_id": 715491455,
-       "name": "Fisk"
-      },
-      {
-       "id": 305690020,
-       "meals_id": 715491455,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305690021,
-       "meals_id": 715491455,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305690022,
-       "meals_id": 715491455,
-       "name": "Senap"
-      },
-      {
-       "id": 305690023,
-       "meals_id": 715491455,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [
-      {
-       "id": 305690024,
-       "meals_id": 715491462,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305690025,
-       "meals_id": 715491462,
-       "name": "Senap"
-      },
-      {
-       "id": 305690026,
-       "meals_id": 715491462,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305690027,
-       "meals_id": 715491462,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -119,18 +19,18 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305690051,
-       "meals_id": 715491481,
+       "id": 324488263,
+       "meals_id": 739964067,
        "name": "Mjölk"
       },
       {
-       "id": 305690052,
-       "meals_id": 715491481,
+       "id": 324488264,
+       "meals_id": 739964067,
        "name": "Vete"
       },
       {
-       "id": 305690053,
-       "meals_id": 715491481,
+       "id": 324488265,
+       "meals_id": 739964067,
        "name": "Spannmål som innehåller gluten"
       }
      ],
@@ -141,18 +41,18 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305690055,
-       "meals_id": 715491485,
+       "id": 324488280,
+       "meals_id": 739964072,
        "name": "Mjölk"
       },
       {
-       "id": 305690056,
-       "meals_id": 715491485,
+       "id": 324488281,
+       "meals_id": 739964072,
        "name": "Vete"
       },
       {
-       "id": 305690057,
-       "meals_id": 715491485,
+       "id": 324488282,
+       "meals_id": 739964072,
        "name": "Spannmål som innehåller gluten"
       }
      ],
@@ -163,35 +63,43 @@
      "type": "Sallad",
      "allergens": [
       {
-       "id": 305690058,
-       "meals_id": 715491490,
+       "id": 324488284,
+       "meals_id": 739964080,
        "name": "Mjölk"
       },
       {
-       "id": 305690059,
-       "meals_id": 715491490,
+       "id": 324488285,
+       "meals_id": 739964080,
        "name": "Vete"
       },
       {
-       "id": 305690060,
-       "meals_id": 715491490,
+       "id": 324488286,
+       "meals_id": 739964080,
        "name": "Senap"
       },
       {
-       "id": 305690061,
-       "meals_id": 715491490,
+       "id": 324488287,
+       "meals_id": 739964080,
        "name": "Sojabönor"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

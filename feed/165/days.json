@@ -6,308 +6,11 @@
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
  "range": {
-  "from": "2026-12-04",
-  "to": "2026-12-13"
+  "from": "2026-12-11",
+  "to": "2026-12-20"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Falukorv serveras med makaroner och tillbehör",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305670625,
-       "meals_id": 715465483,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305670626,
-       "meals_id": 715465483,
-       "name": "Senap"
-      },
-      {
-       "id": 305670627,
-       "meals_id": 715465483,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vegkorv serveras med makaroner och tillbehör",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305670631,
-       "meals_id": 715465487,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305670632,
-       "meals_id": 715465487,
-       "name": "Senap"
-      },
-      {
-       "id": 305670633,
-       "meals_id": 715465487,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklingpanna med krämig sås på champinjoner och paprika serveras med ris",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305670640,
-       "meals_id": 715465503,
-       "name": "Vete"
-      },
-      {
-       "id": 305670641,
-       "meals_id": 715465503,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305670642,
-       "meals_id": 715465503,
-       "name": "deleted:Mjölkprotein"
-      },
-      {
-       "id": 305670643,
-       "meals_id": 715465503,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Krämig gryta på rostad svamp och örter serveras med ris",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305670644,
-       "meals_id": 715465509,
-       "name": "Vete"
-      },
-      {
-       "id": 305670645,
-       "meals_id": 715465509,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305670646,
-       "meals_id": 715465509,
-       "name": "deleted:Mjölkprotein"
-      },
-      {
-       "id": 305670647,
-       "meals_id": 715465509,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttbullar serveras med kokt potatis, gräddsås och tillbehör",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305670658,
-       "meals_id": 715465525,
-       "name": "deleted:Mjölkprotein"
-      },
-      {
-       "id": 305670659,
-       "meals_id": 715465525,
-       "name": "Laktos"
-      },
-      {
-       "id": 305670660,
-       "meals_id": 715465525,
-       "name": "Vete"
-      },
-      {
-       "id": 305670661,
-       "meals_id": 715465525,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Rödbetsbiffar serveras med kokt potatis och kall sås",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305670662,
-       "meals_id": 715465535,
-       "name": "Ägg"
-      },
-      {
-       "id": 305670663,
-       "meals_id": 715465535,
-       "name": "Senap"
-      },
-      {
-       "id": 305670664,
-       "meals_id": 715465535,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305670665,
-       "meals_id": 715465535,
-       "name": "Laktos"
-      },
-      {
-       "id": 305670666,
-       "meals_id": 715465535,
-       "name": "Vete"
-      },
-      {
-       "id": 305670667,
-       "meals_id": 715465535,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305670668,
-       "meals_id": 715465535,
-       "name": "deleted:Mjölkprotein"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sej i krämig tomatsås serveras med kokt potatis",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305670683,
-       "meals_id": 715465562,
-       "name": "deleted:Mjölkprotein"
-      },
-      {
-       "id": 305670684,
-       "meals_id": 715465562,
-       "name": "Laktos"
-      },
-      {
-       "id": 305670685,
-       "meals_id": 715465562,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blomkålsgratäng serveras med kokt potatis",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305670686,
-       "meals_id": 715465568,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305670687,
-       "meals_id": 715465568,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305670688,
-       "meals_id": 715465568,
-       "name": "deleted:Mjölkprotein"
-      },
-      {
-       "id": 305670689,
-       "meals_id": 715465568,
-       "name": "Laktos"
-      },
-      {
-       "id": 305670690,
-       "meals_id": 715465568,
-       "name": "Vete"
-      },
-      {
-       "id": 305670691,
-       "meals_id": 715465568,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ajvargratinerad korv serveras med kokt potatis",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305670711,
-       "meals_id": 715465589,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ajvargratinerad vegokorv serveras med kokt potatis",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305670712,
-       "meals_id": 715465592,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -318,23 +21,23 @@
      "type": "Lunch 1",
      "allergens": [
       {
-       "id": 305670723,
-       "meals_id": 715465613,
+       "id": 324496881,
+       "meals_id": 739974327,
        "name": "deleted:Mjölkprotein"
       },
       {
-       "id": 305670724,
-       "meals_id": 715465613,
+       "id": 324496882,
+       "meals_id": 739974327,
        "name": "Laktos"
       },
       {
-       "id": 305670725,
-       "meals_id": 715465613,
+       "id": 324496883,
+       "meals_id": 739974327,
        "name": "Ägg"
       },
       {
-       "id": 305670726,
-       "meals_id": 715465613,
+       "id": 324496884,
+       "meals_id": 739974327,
        "name": "Vete"
       }
      ],
@@ -350,6 +53,277 @@
   },
   {
    "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv, potatis och kall sås",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324496911,
+       "meals_id": 739974350,
+       "name": "Ägg"
+      },
+      {
+       "id": 324496912,
+       "meals_id": 739974350,
+       "name": "Senap"
+      },
+      {
+       "id": 324496913,
+       "meals_id": 739974350,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496914,
+       "meals_id": 739974350,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korv, potatis och kall sås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324496918,
+       "meals_id": 739974366,
+       "name": "Fisk"
+      },
+      {
+       "id": 324496919,
+       "meals_id": 739974366,
+       "name": "Senap"
+      },
+      {
+       "id": 324496920,
+       "meals_id": 739974366,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324496921,
+       "meals_id": 739974366,
+       "name": "Ägg"
+      },
+      {
+       "id": 324496922,
+       "meals_id": 739974366,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496923,
+       "meals_id": 739974366,
+       "name": "Vete"
+      },
+      {
+       "id": 324496924,
+       "meals_id": 739974366,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 324496925,
+       "meals_id": 739974366,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jullunch",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324496931,
+       "meals_id": 739974371,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324496932,
+       "meals_id": 739974371,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496933,
+       "meals_id": 739974371,
+       "name": "Ägg"
+      },
+      {
+       "id": 324496934,
+       "meals_id": 739974371,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 324496935,
+       "meals_id": 739974371,
+       "name": "Laktos"
+      },
+      {
+       "id": 324496936,
+       "meals_id": 739974371,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496937,
+       "meals_id": 739974371,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar och makaroner",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324496947,
+       "meals_id": 739974385,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496948,
+       "meals_id": 739974385,
+       "name": "Senap"
+      },
+      {
+       "id": 324496949,
+       "meals_id": 739974385,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegobullar och makaroner",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324496950,
+       "meals_id": 739974386,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Broccolisoppa, hembakt bröd och pålägg",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324496960,
+       "meals_id": 739974395,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 324496961,
+       "meals_id": 739974395,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Morot & pumpasoppa, hembakt bröd och pålägg",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324496974,
+       "meals_id": 739974401,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324496977,
+       "meals_id": 739974414,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324496978,
+       "meals_id": 739974414,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kökets val",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324496979,
+       "meals_id": 739974416,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324496980,
+       "meals_id": 739974416,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496981,
+       "meals_id": 739974416,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

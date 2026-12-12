@@ -5,83 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med ost och svampsås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305708736,
-       "meals_id": 715517981,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305708737,
-       "meals_id": 715517981,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305708738,
-       "meals_id": 715517981,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305708739,
-       "meals_id": 715517981,
-       "name": "Senap"
-      },
-      {
-       "id": 305708740,
-       "meals_id": 715517981,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pasta med ost- och skinksås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305708741,
-       "meals_id": 715517982,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305708742,
-       "meals_id": 715517982,
-       "name": "Vete"
-      },
-      {
-       "id": 305708743,
-       "meals_id": 715517982,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305708744,
-       "meals_id": 715517982,
-       "name": "Senap"
-      },
-      {
-       "id": 305708745,
-       "meals_id": 715517982,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -92,8 +19,8 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305708746,
-       "meals_id": 715517987,
+       "id": 324505769,
+       "meals_id": 739989356,
        "name": "Mjölk"
       }
      ],
@@ -104,20 +31,28 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305708747,
-       "meals_id": 715517988,
+       "id": 324505770,
+       "meals_id": 739989358,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

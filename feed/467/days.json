@@ -6,53 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-04",
-  "to": "2026-12-13"
+  "from": "2026-12-11",
+  "to": "2026-12-20"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -67,6 +25,171 @@
   },
   {
    "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ost & grönsaks sås med pasta",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503479,
+       "meals_id": 739987007,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324503480,
+       "meals_id": 739987007,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ost & kalkon sås med pasta.",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Moussaka Veg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503481,
+       "meals_id": 739987012,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Moussaka Veg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503482,
+       "meals_id": 739987015,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Panerad pannoumi med kokt potatis & sås.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503483,
+       "meals_id": 739987019,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnspanerad fisk med kokt potatis & kall sås.",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jul Lunch Veg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503484,
+       "meals_id": 739987025,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324503485,
+       "meals_id": 739987025,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jul Lunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503486,
+       "meals_id": 739987029,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med bröd & pålägg.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503487,
+       "meals_id": 739987034,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt med bröd & pålägg.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503488,
+       "meals_id": 739987037,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

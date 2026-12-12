@@ -6,24 +6,80 @@
  "organizationSlug": "borgholm",
  "county": "Kalmar län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Färsgryta",
+     "name": "Potatisbullar, bacon & lingon",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Potatisbullar, bacon & lingon",
+     "name": "Korv, potatismos & grillgurka",
+     "type": "Alternativ Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttsoppa m. rotfrukter",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttfärsruta",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Korv, potatismos & grillgurka",
+     "type": "Alternativ Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Potatis, kokt",
+     "type": "Tillbehör Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ostlåda med skinka",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv stroganoff",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Korv, potatismos & grillgurka",
      "type": "Alternativ Lunch",
      "allergens": [],
      "labels": []
@@ -35,112 +91,13 @@
      "labels": []
     },
     {
-     "name": "Blomkålssoppa",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
      "name": "Stekt fisk med en kall dillsås",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar, bacon & lingon",
-     "type": "Alternativ Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatis, kokt",
-     "type": "Tillbehör Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Skinka med legymsallad",
      "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatis, kokt",
-     "type": "Tillbehör Kvällsmat",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kokt varmkorv",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar, bacon & lingon",
-     "type": "Alternativ Lunch",
      "allergens": [],
      "labels": []
     },
     {
      "name": "Potatismos",
-     "type": "Tillbehör Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Broccoligratäng med bacon",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med currysås",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar, bacon & lingon",
-     "type": "Alternativ Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vitlökspotatis",
-     "type": "Tillbehör Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttfärsbiff",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatis, stekt",
      "type": "Tillbehör Kvällsmat",
      "allergens": [],
      "labels": []
@@ -148,30 +105,55 @@
    ]
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pastagratäng med nötkött",
+     "name": "Ärtsoppa m fläsk",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Potatisbullar, bacon & lingon",
+     "name": "Korv, potatismos & grillgurka",
      "type": "Alternativ Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Vitlökssås",
-     "type": "Tillbehör Lunch",
+     "name": "Pannkakor",
+     "type": "Efterrätt",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Frittata med lök och ost",
+     "name": "Potatistortilla med tomatsalsa",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatis- och köttfärslåda",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Korv, potatismos & grillgurka",
+     "type": "Alternativ Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Hawaiismörgås, varm, med ananas",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []

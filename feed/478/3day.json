@@ -5,53 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "vegetarisk kebab med klyftpotatis och bearnessås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305707407,
-       "meals_id": 715516577,
-       "name": "Vete"
-      },
-      {
-       "id": 305707408,
-       "meals_id": 715516577,
-       "name": "Havre"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kyckling kebab med klyftpotatis och bearnessås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305707409,
-       "meals_id": 715516580,
-       "name": "Vete"
-      },
-      {
-       "id": 305707410,
-       "meals_id": 715516580,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -62,13 +19,13 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305707411,
-       "meals_id": 715516586,
+       "id": 324504729,
+       "meals_id": 739988201,
        "name": "Sojabönor"
       },
       {
-       "id": 305707412,
-       "meals_id": 715516586,
+       "id": 324504730,
+       "meals_id": 739988201,
        "name": "Spannmål som innehåller gluten"
       }
      ],
@@ -79,25 +36,33 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305707413,
-       "meals_id": 715516587,
+       "id": 324504731,
+       "meals_id": 739988204,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305707414,
-       "meals_id": 715516587,
+       "id": 324504732,
+       "meals_id": 739988204,
        "name": "Sojabönor"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

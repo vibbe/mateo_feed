@@ -5,69 +5,10 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kökets vegetariska biff med currysås, kokt potatis",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 305662436,
-       "meals_id": 715456130,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305662437,
-       "meals_id": 715456130,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795945,
-       "meals_id": 715456130,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Pannbiff med currysås, kokt potatis",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 305662448,
-       "meals_id": 715456136,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305662449,
-       "meals_id": 715456136,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795946,
-       "meals_id": 715456136,
-       "name": "Kyckling ",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -78,20 +19,20 @@
      "type": "Alt1",
      "allergens": [
       {
-       "id": 305662467,
-       "meals_id": 715456158,
+       "id": 324488843,
+       "meals_id": 739964766,
        "name": "Mjölk"
       },
       {
-       "id": 305662468,
-       "meals_id": 715456158,
+       "id": 324488844,
+       "meals_id": 739964766,
        "name": "Sojabönor "
       }
      ],
      "labels": [
       {
-       "id": 125795950,
-       "meals_id": 715456158,
+       "id": 130990459,
+       "meals_id": 739964766,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -103,20 +44,20 @@
      "type": "Alt2",
      "allergens": [
       {
-       "id": 305662487,
-       "meals_id": 715456170,
+       "id": 324488853,
+       "meals_id": 739964779,
        "name": "Mjölk"
       },
       {
-       "id": 305662488,
-       "meals_id": 715456170,
+       "id": 324488854,
+       "meals_id": 739964779,
        "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": [
       {
-       "id": 125795953,
-       "meals_id": 715456170,
+       "id": 130990464,
+       "meals_id": 739964779,
        "name": "Närproducerat ",
        "color": "light-green",
        "icon": "climate"
@@ -124,12 +65,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

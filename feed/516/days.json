@@ -6,198 +6,36 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-04",
-  "to": "2026-12-13"
+  "from": "2026-12-11",
+  "to": "2026-12-20"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kryddig ugnsbakad falafel med vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttbiffar med gräddsky , ris / havreris, smörgåsgurka, stekta grönsaker",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709441,
-       "meals_id": 715518706,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305709442,
-       "meals_id": 715518706,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Morotsbollar i ugn, pasta, varm majs",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar, pasta, ketchup",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Nudelwok med äggnudlar och sojafärs, tai grönsaker, sweet chilisås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305709443,
-       "meals_id": 715518719,
-       "name": "Ägg"
-      },
-      {
-       "id": 305709444,
-       "meals_id": 715518719,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709445,
-       "meals_id": 715518719,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kryddiga falafelbiffar , bulgur, dressing",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Krämig sojagryta med grönsaker",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305709446,
-       "meals_id": 715518727,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305709447,
-       "meals_id": 715518727,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggryta med kokos och sweet chili, jasminris / havreris, wokgrönsaker, sweet chilisås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709448,
-       "meals_id": 715518728,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk schnitzel",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305709449,
-       "meals_id": 715518734,
-       "name": "Vete"
-      },
-      {
-       "id": 305709450,
-       "meals_id": 715518734,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ostpanerad kycklingschnitzel / kycklingspannbiffar , pommes, bearnaisesås, ketchup",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709451,
-       "meals_id": 715518735,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305709452,
-       "meals_id": 715518735,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709453,
-       "meals_id": 715518735,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Soppa",
+     "name": "Rest-fest",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324506461,
+       "meals_id": 739990069,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324506462,
+       "meals_id": 739990069,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506463,
+       "meals_id": 739990069,
+       "name": "Selleri"
+      }
+     ],
      "labels": []
     },
     {
@@ -205,8 +43,8 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305709454,
-       "meals_id": 715518742,
+       "id": 324506464,
+       "meals_id": 739990070,
        "name": "Mjölk"
       }
      ],
@@ -222,6 +60,185 @@
   },
   {
    "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk minestronesoppa med rustika grönsaker",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324506465,
+       "meals_id": 739990073,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324506466,
+       "meals_id": 739990073,
+       "name": "Selleri"
+      },
+      {
+       "id": 324506467,
+       "meals_id": 739990073,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324506468,
+       "meals_id": 739990073,
+       "name": "Vete"
+      },
+      {
+       "id": 324506469,
+       "meals_id": 739990073,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506470,
+       "meals_id": 739990073,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mustig köttfärssoppa med rotsaker, mjuk bröd, ost, creme fraiche",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506471,
+       "meals_id": 739990074,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324506472,
+       "meals_id": 739990074,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506473,
+       "meals_id": 739990077,
+       "name": "Ägg"
+      },
+      {
+       "id": 324506474,
+       "meals_id": 739990077,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Amerikanska pannkakor med sylt",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324506475,
+       "meals_id": 739990080,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324506476,
+       "meals_id": 739990080,
+       "name": "Ägg"
+      },
+      {
+       "id": 324506477,
+       "meals_id": 739990080,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ostgratinerad broccoli- och blomkålsgratäng",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506478,
+       "meals_id": 739990081,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar med lingonsylt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stekt blodpudding med lingonsylt",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506479,
+       "meals_id": 739990084,
+       "name": "Vete"
+      },
+      {
+       "id": 324506480,
+       "meals_id": 739990084,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506481,
+       "meals_id": 739990084,
+       "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

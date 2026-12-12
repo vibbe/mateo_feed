@@ -5,63 +5,32 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Smått och gott",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305703736,
-       "meals_id": 715511916,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305703737,
-       "meals_id": 715511916,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Smått och gott",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305703738,
-       "meals_id": 715511919,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305703739,
-       "meals_id": 715511919,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305703740,
-       "meals_id": 715511919,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
+    {
+     "name": "Risgrynsgröt med ost mjukbröd",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324501571,
+       "meals_id": 739983951,
+       "name": "Ägg"
+      },
+      {
+       "id": 324501572,
+       "meals_id": 739983951,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
     {
      "name": "Risgrynsgröt med mjukt bröd julskinka",
      "type": "Dagens 2",
@@ -73,25 +42,33 @@
      "type": "Extra",
      "allergens": [
       {
-       "id": 305703741,
-       "meals_id": 715511929,
+       "id": 324501573,
+       "meals_id": 739983957,
        "name": "Ägg"
       },
       {
-       "id": 305703742,
-       "meals_id": 715511929,
+       "id": 324501574,
+       "meals_id": 739983957,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

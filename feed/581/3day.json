@@ -5,31 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Laxsoppa med fänkål. mjukt bröd, pålägg, råkost",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305711760,
-       "meals_id": 715519781,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -40,25 +19,33 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711761,
-       "meals_id": 715519782,
+       "id": 324508555,
+       "meals_id": 739991680,
        "name": "Mjölk"
       },
       {
-       "id": 305711762,
-       "meals_id": 715519782,
+       "id": 324508556,
+       "meals_id": 739991680,
        "name": "Senap"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

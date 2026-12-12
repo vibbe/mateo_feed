@@ -5,83 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305706303,
-       "meals_id": 715515581,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305706304,
-       "meals_id": 715515581,
-       "name": "Vete"
-      },
-      {
-       "id": 305706305,
-       "meals_id": 715515581,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305706306,
-       "meals_id": 715515581,
-       "name": "Råg"
-      },
-      {
-       "id": 305706307,
-       "meals_id": 715515581,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305706308,
-       "meals_id": 715515582,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305706309,
-       "meals_id": 715515582,
-       "name": "Vete"
-      },
-      {
-       "id": 305706310,
-       "meals_id": 715515582,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305706311,
-       "meals_id": 715515582,
-       "name": "Råg"
-      },
-      {
-       "id": 305706312,
-       "meals_id": 715515582,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -92,13 +19,13 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305706313,
-       "meals_id": 715515587,
+       "id": 324503742,
+       "meals_id": 739987283,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305706314,
-       "meals_id": 715515587,
+       "id": 324503743,
+       "meals_id": 739987283,
        "name": "Mjölk"
       }
      ],
@@ -109,25 +36,33 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305706315,
-       "meals_id": 715515590,
+       "id": 324503744,
+       "meals_id": 739987284,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305706316,
-       "meals_id": 715515590,
+       "id": 324503745,
+       "meals_id": 739987284,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

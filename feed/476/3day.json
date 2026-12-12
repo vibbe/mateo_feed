@@ -5,51 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305707157,
-       "meals_id": 715516299,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305707158,
-       "meals_id": 715516299,
-       "name": "Vete"
-      },
-      {
-       "id": 305707159,
-       "meals_id": 715516299,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305707160,
-       "meals_id": 715516299,
-       "name": "Råg"
-      },
-      {
-       "id": 305707161,
-       "meals_id": 715516299,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -60,55 +19,63 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305707162,
-       "meals_id": 715516303,
+       "id": 324504507,
+       "meals_id": 739987948,
        "name": "Vete"
       },
       {
-       "id": 305707163,
-       "meals_id": 715516303,
+       "id": 324504508,
+       "meals_id": 739987948,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305707164,
-       "meals_id": 715516303,
+       "id": 324504509,
+       "meals_id": 739987948,
        "name": "Havre"
       },
       {
-       "id": 305707165,
-       "meals_id": 715516303,
+       "id": 324504510,
+       "meals_id": 739987948,
        "name": "Råg"
       },
       {
-       "id": 305707166,
-       "meals_id": 715516303,
+       "id": 324504511,
+       "meals_id": 739987948,
        "name": "Korn"
       },
       {
-       "id": 305707167,
-       "meals_id": 715516303,
+       "id": 324504512,
+       "meals_id": 739987948,
        "name": "Mjölk"
       },
       {
-       "id": 305707168,
-       "meals_id": 715516303,
+       "id": 324504513,
+       "meals_id": 739987948,
        "name": "Ägg"
       },
       {
-       "id": 305707169,
-       "meals_id": 715516303,
+       "id": 324504514,
+       "meals_id": 739987948,
        "name": "Senap"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

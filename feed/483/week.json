@@ -6,42 +6,24 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttbullar och makaroner, sås",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fisk med kokosmjölk",
+     "name": "Skinksås och spaghetti",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711029,
-       "meals_id": 715519574,
-       "name": "Fisk"
-      },
-      {
-       "id": 305711030,
-       "meals_id": 715519574,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 324507907,
+       "meals_id": 739991466,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -49,36 +31,18 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingsoppa med linser",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305711031,
-       "meals_id": 715519575,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305711032,
-       "meals_id": 715519575,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Parisare med bröd och potatismos",
+     "name": "Julbord",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []
@@ -86,43 +50,36 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rester julbord",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kebabjärpar på kyckling och bulgur",
+     "name": "Chili con carne 50/50",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711033,
-       "meals_id": 715519577,
+       "id": 324507908,
+       "meals_id": 739991473,
        "name": "Sojabönor"
       },
       {
-       "id": 305711034,
-       "meals_id": 715519577,
-       "name": "Ägg"
-      },
-      {
-       "id": 305711035,
-       "meals_id": 715519577,
-       "name": "Senap"
-      },
-      {
-       "id": 305711036,
-       "meals_id": 715519577,
-       "name": "Havre"
-      },
-      {
-       "id": 305711037,
-       "meals_id": 715519577,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305711038,
-       "meals_id": 715519577,
-       "name": "Mjölk"
+       "id": 324507909,
+       "meals_id": 739991473,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

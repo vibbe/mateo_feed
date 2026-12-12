@@ -5,65 +5,10 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": "Nobeldagen",
-   "meals": [
-    {
-     "name": "Frukost grahamsgröt",
-     "type": "Frukost",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Stekt kycklinglårfilé, rostad potatis och bearnaises",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800222,
-       "meals_id": 715472023,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Zucchinibiffar med rostad potatis och bearnaisesås",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kladdkaka",
-     "type": "Salladsbuffé",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800223,
-       "meals_id": 715472028,
-       "name": "Tillbehör",
-       "color": "light-green",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Mellanmål",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -81,15 +26,15 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125800226,
-       "meals_id": 715472035,
+       "id": 130994644,
+       "meals_id": 739980534,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
       },
       {
-       "id": 125800227,
-       "meals_id": 715472035,
+       "id": 130994645,
+       "meals_id": 739980534,
        "name": "Chark",
        "color": "deep-orange",
        "icon": null
@@ -102,8 +47,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125800228,
-       "meals_id": 715472037,
+       "id": 130994647,
+       "meals_id": 739980536,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -116,8 +61,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125800229,
-       "meals_id": 715472042,
+       "id": 130994649,
+       "meals_id": 739980539,
        "name": "Tillbehör",
        "color": "light-green",
        "icon": null
@@ -131,12 +76,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

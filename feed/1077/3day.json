@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med potatisgratäng och chilisky",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809326,
-       "meals_id": 715512400,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Kesobiffar, sås och potatisgratäng",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809327,
-       "meals_id": 715512402,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Kladdkaka med grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809328,
-       "meals_id": 715512404,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -71,8 +20,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809329,
-       "meals_id": 715512408,
+       "id": 131002994,
+       "meals_id": 740018931,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -85,8 +34,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809330,
-       "meals_id": 715512411,
+       "id": 131002995,
+       "meals_id": 740018935,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -99,8 +48,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809331,
-       "meals_id": 715512412,
+       "id": 131002996,
+       "meals_id": 740018936,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -108,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -122,8 +71,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809332,
-       "meals_id": 715512416,
+       "id": 131002997,
+       "meals_id": 740018940,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -136,8 +85,45 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809333,
-       "meals_id": 715512417,
+       "id": 131002998,
+       "meals_id": 740018941,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fetaost biffar med tomatsås och potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002999,
+       "meals_id": 740018947,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Lussekatter och pepparkaka",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003000,
+       "meals_id": 740018948,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

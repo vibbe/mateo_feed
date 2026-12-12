@@ -5,84 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kyckling tikka masala, bröd, ris, haricots verts",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305657301,
-       "meals_id": 715449211,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305657302,
-       "meals_id": 715449211,
-       "name": "Selleri"
-      },
-      {
-       "id": 305657303,
-       "meals_id": 715449211,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Jordgubbssoppa",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Biff lindström, potatis, brunsås, slottsgrönsaker",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305657306,
-       "meals_id": 715449221,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305657307,
-       "meals_id": 715449221,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305657308,
-       "meals_id": 715449221,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305657309,
-       "meals_id": 715449221,
-       "name": "Ägg"
-      },
-      {
-       "id": 305657310,
-       "meals_id": 715449221,
-       "name": "Senap"
-      },
-      {
-       "id": 305657311,
-       "meals_id": 715449221,
-       "name": "Havre"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -93,13 +19,13 @@
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305657312,
-       "meals_id": 715449242,
+       "id": 324485057,
+       "meals_id": 739960469,
        "name": "Mjölk"
       },
       {
-       "id": 305657313,
-       "meals_id": 715449242,
+       "id": 324485058,
+       "meals_id": 739960469,
        "name": "Senap"
       }
      ],
@@ -110,8 +36,8 @@
      "type": "Efterrätt",
      "allergens": [
       {
-       "id": 305657315,
-       "meals_id": 715449248,
+       "id": 324485059,
+       "meals_id": 739960477,
        "name": "Mjölk"
       }
      ],
@@ -122,20 +48,20 @@
      "type": "Middag",
      "allergens": [
       {
-       "id": 305657316,
-       "meals_id": 715449254,
+       "id": 324485060,
+       "meals_id": 739960483,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305657317,
-       "meals_id": 715449254,
+       "id": 324485061,
+       "meals_id": 739960483,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -148,13 +74,13 @@
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305657322,
-       "meals_id": 715449276,
+       "id": 324485095,
+       "meals_id": 739960509,
        "name": "Selleri"
       },
       {
-       "id": 305657323,
-       "meals_id": 715449276,
+       "id": 324485096,
+       "meals_id": 739960509,
        "name": "Mjölk"
       }
      ],
@@ -165,8 +91,8 @@
      "type": "Efterrätt",
      "allergens": [
       {
-       "id": 305657324,
-       "meals_id": 715449283,
+       "id": 324485103,
+       "meals_id": 739960518,
        "name": "Mjölk"
       }
      ],
@@ -177,13 +103,93 @@
      "type": "Middag",
      "allergens": [
       {
-       "id": 305657332,
-       "meals_id": 715449288,
+       "id": 324485107,
+       "meals_id": 739960526,
        "name": "Fisk"
       },
       {
-       "id": 305657333,
-       "meals_id": 715449288,
+       "id": 324485108,
+       "meals_id": 739960526,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fläskfilé med krämig ädelostsås, ugnstekt potatis och rostade rotsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485128,
+       "meals_id": 739960553,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485129,
+       "meals_id": 739960553,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324485130,
+       "meals_id": 739960553,
+       "name": "Selleri"
+      },
+      {
+       "id": 324485131,
+       "meals_id": 739960553,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pepparkakscheescake",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 324485136,
+       "meals_id": 739960558,
+       "name": "Vete"
+      },
+      {
+       "id": 324485137,
+       "meals_id": 739960558,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485138,
+       "meals_id": 739960558,
+       "name": "Ägg"
+      },
+      {
+       "id": 324485139,
+       "meals_id": 739960558,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kokt skinka, mimosasallad, potatis, grönsallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324485145,
+       "meals_id": 739960565,
+       "name": "Senap"
+      },
+      {
+       "id": 324485146,
+       "meals_id": 739960565,
        "name": "Mjölk"
       }
      ],

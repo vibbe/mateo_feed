@@ -6,37 +6,117 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324505877,
+       "meals_id": 739989456,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324505878,
+       "meals_id": 739989456,
+       "name": "Selleri"
+      },
+      {
+       "id": 324505879,
+       "meals_id": 739989456,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324505880,
+       "meals_id": 739989456,
+       "name": "Vete"
+      },
+      {
+       "id": 324505881,
+       "meals_id": 739989456,
+       "name": "Senap"
+      },
+      {
+       "id": 324505882,
+       "meals_id": 739989456,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324505883,
+       "meals_id": 739989456,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jullunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324505884,
+       "meals_id": 739989461,
+       "name": "Fisk"
+      },
+      {
+       "id": 324505885,
+       "meals_id": 739989461,
+       "name": "Senap"
+      },
+      {
+       "id": 324505886,
+       "meals_id": 739989461,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324505887,
+       "meals_id": 739989461,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324505888,
+       "meals_id": 739989461,
+       "name": "Ägg"
+      },
+      {
+       "id": 324505889,
+       "meals_id": 739989461,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

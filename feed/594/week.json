@@ -6,73 +6,67 @@
  "organizationSlug": "heby",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korv i ugn med äpple och kokt potatis",
+     "name": "Chili con carne, ris och smörslungad majs",
      "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305690577,
-       "meals_id": 715492315,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305690578,
-       "meals_id": 715492315,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305690579,
-       "meals_id": 715492315,
-       "name": "Senap"
-      }
-     ],
+     "allergens": [],
      "labels": []
     },
     {
-     "name": "Ananassoppa med gräddklick",
+     "name": "Fruktsoppa, vaniljgrädde",
      "type": "Efterrätt",
      "allergens": [
       {
-       "id": 305690583,
-       "meals_id": 715492319,
+       "id": 324489527,
+       "meals_id": 739965672,
        "name": "Mjölk"
-      },
-      {
-       "id": 305690584,
-       "meals_id": 715492319,
-       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
     },
     {
-     "name": "Potatisbullar, baconfräs, lingonsylt, vitkålssallad",
+     "name": "Makaronipudding med lingonsylt och rårivna morötter",
      "type": "Middag",
      "allergens": [
       {
-       "id": 305690591,
-       "meals_id": 715492327,
+       "id": 324489534,
+       "meals_id": 739965679,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489535,
+       "meals_id": 739965679,
        "name": "Senap"
       },
       {
-       "id": 305690592,
-       "meals_id": 715492327,
-       "name": "Mjölk"
+       "id": 324489536,
+       "meals_id": 739965679,
+       "name": "Vete"
       },
       {
-       "id": 305690593,
-       "meals_id": 715492327,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 324489537,
+       "meals_id": 739965679,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324489538,
+       "meals_id": 739965679,
+       "name": "Ägg"
+      },
+      {
+       "id": 324489539,
+       "meals_id": 739965679,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -80,70 +74,66 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Lättpanerad fisk med kall sås, potatis och kokta tricoloregrönsaker",
+     "name": "Stekt falukorv, stuvad blomkål, kokt potatis",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305690618,
-       "meals_id": 715492362,
-       "name": "Fisk"
-      },
-      {
-       "id": 305690619,
-       "meals_id": 715492362,
-       "name": "Vete"
-      },
-      {
-       "id": 305690620,
-       "meals_id": 715492362,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305690621,
-       "meals_id": 715492362,
-       "name": "Senap"
-      },
-      {
-       "id": 305690622,
-       "meals_id": 715492362,
+       "id": 324489559,
+       "meals_id": 739965696,
        "name": "Mjölk"
       }
      ],
      "labels": []
     },
     {
-     "name": "Päronkräm",
+     "name": "Svartvinbärskräm",
      "type": "Efterrätt",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324489560,
+       "meals_id": 739965703,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
      "labels": []
     },
     {
-     "name": "Fläskpannkaka med sylt och grädde",
+     "name": "Potatis- och purjolökssoppa, morotsbröd, ost",
      "type": "Middag",
      "allergens": [
       {
-       "id": 305690623,
-       "meals_id": 715492368,
-       "name": "Ägg"
+       "id": 324489566,
+       "meals_id": 739965709,
+       "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305690624,
-       "meals_id": 715492368,
+       "id": 324489567,
+       "meals_id": 739965709,
        "name": "Mjölk"
       },
       {
-       "id": 305690625,
-       "meals_id": 715492368,
+       "id": 324489568,
+       "meals_id": 739965709,
+       "name": "Laktos"
+      },
+      {
+       "id": 324489569,
+       "meals_id": 739965709,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305690626,
-       "meals_id": 715492368,
+       "id": 324489570,
+       "meals_id": 739965709,
+       "name": "Havre"
+      },
+      {
+       "id": 324489571,
+       "meals_id": 739965709,
        "name": "Vete"
       }
      ],
@@ -152,51 +142,91 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Citronkyckling, Kokt ris, Grönsallad",
+     "name": "Stekt strömming, potatismos, skirat smör, ärter",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305690638,
-       "meals_id": 715492391,
-       "name": "Selleri"
+       "id": 324489596,
+       "meals_id": 739965735,
+       "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305690639,
-       "meals_id": 715492391,
+       "id": 324489597,
+       "meals_id": 739965735,
        "name": "Mjölk"
       },
       {
-       "id": 305690640,
-       "meals_id": 715492391,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 324489598,
+       "meals_id": 739965735,
+       "name": "Fisk"
+      },
+      {
+       "id": 324489599,
+       "meals_id": 739965735,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489600,
+       "meals_id": 739965735,
+       "name": "Vete"
       }
      ],
      "labels": []
     },
     {
-     "name": "Rabarber- och jordgubbssoppa, grädde",
+     "name": "Kanelstekta äpplen med glass",
      "type": "Efterrätt",
      "allergens": [
       {
-       "id": 305690652,
-       "meals_id": 715492400,
+       "id": 324489605,
+       "meals_id": 739965740,
        "name": "Mjölk"
+      },
+      {
+       "id": 324489606,
+       "meals_id": 739965740,
+       "name": "Ägg"
       }
      ],
      "labels": []
     },
     {
-     "name": "Korv- och rotsaksgryta med potatis och broccoli",
+     "name": "Gräddstuvad pytt i panna med stekt ägg och rödbetor",
      "type": "Middag",
      "allergens": [
       {
-       "id": 305690653,
-       "meals_id": 715492402,
+       "id": 324489607,
+       "meals_id": 739965746,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489608,
+       "meals_id": 739965746,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489609,
+       "meals_id": 739965746,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324489610,
+       "meals_id": 739965746,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324489611,
+       "meals_id": 739965746,
+       "name": "Ägg"
+      },
+      {
+       "id": 324489612,
+       "meals_id": 739965746,
        "name": "Senap"
       }
      ],
@@ -205,122 +235,87 @@
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Örtmarinerad kotlett med potatisgratäng, bearnaisesås och rostade rotsaker",
+     "name": "Ärtsoppa med hembakt mjukt bröd och ost",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305690678,
-       "meals_id": 715492422,
+       "id": 324489639,
+       "meals_id": 739965773,
+       "name": "Laktos"
+      },
+      {
+       "id": 324489640,
+       "meals_id": 739965773,
        "name": "Mjölk"
       },
       {
-       "id": 305690679,
-       "meals_id": 715492422,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305690680,
-       "meals_id": 715492422,
-       "name": "Ägg"
-      },
-      {
-       "id": 305690681,
-       "meals_id": 715492422,
+       "id": 324489641,
+       "meals_id": 739965773,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305690682,
-       "meals_id": 715492422,
-       "name": "Sojabönor"
+       "id": 324489642,
+       "meals_id": 739965773,
+       "name": "Havre"
       },
       {
-       "id": 305690683,
-       "meals_id": 715492422,
-       "name": "Selleri"
-      },
-      {
-       "id": 305690684,
-       "meals_id": 715492422,
-       "name": "Hasselnöt"
-      },
-      {
-       "id": 305690685,
-       "meals_id": 715492422,
-       "name": "Mandel"
+       "id": 324489643,
+       "meals_id": 739965773,
+       "name": "Vete"
       }
      ],
      "labels": []
     },
     {
-     "name": "Chokladmousse med hallon- och jordgubbscoulis",
+     "name": "Pannkaka med vispad grädde och sylt",
      "type": "Efterrätt",
      "allergens": [
       {
-       "id": 305690693,
-       "meals_id": 715492430,
+       "id": 324489646,
+       "meals_id": 739965782,
        "name": "Mjölk"
       },
       {
-       "id": 305690694,
-       "meals_id": 715492430,
+       "id": 324489647,
+       "meals_id": 739965782,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489648,
+       "meals_id": 739965782,
+       "name": "Vete"
+      },
+      {
+       "id": 324489649,
+       "meals_id": 739965782,
        "name": "Ägg"
-      },
-      {
-       "id": 305690695,
-       "meals_id": 715492430,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305690696,
-       "meals_id": 715492430,
-       "name": "Hasselnöt"
-      },
-      {
-       "id": 305690697,
-       "meals_id": 715492430,
-       "name": "Mandel"
-      },
-      {
-       "id": 305690698,
-       "meals_id": 715492430,
-       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
     },
     {
-     "name": "Frödinge ostkaka med sylt och grädde",
+     "name": "Lunchkorv, senapssås, potatis, morötter",
      "type": "Middag",
      "allergens": [
       {
-       "id": 305690699,
-       "meals_id": 715492433,
+       "id": 324489655,
+       "meals_id": 739965786,
+       "name": "Selleri"
+      },
+      {
+       "id": 324489656,
+       "meals_id": 739965786,
        "name": "Mjölk"
       },
       {
-       "id": 305690700,
-       "meals_id": 715492433,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305690701,
-       "meals_id": 715492433,
-       "name": "Ägg"
-      },
-      {
-       "id": 305690702,
-       "meals_id": 715492433,
-       "name": "Hasselnöt"
-      },
-      {
-       "id": 305690703,
-       "meals_id": 715492433,
-       "name": "Nötter"
+       "id": 324489657,
+       "meals_id": 739965786,
+       "name": "Senap"
       }
      ],
      "labels": []
@@ -328,56 +323,72 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kålpudding med brunsås, potatis, rårivna morötter och lingonsylt",
+     "name": "Köttfärslimpa med gräddsås, potatis och bukettgrönsaker",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305690731,
-       "meals_id": 715492462,
+       "id": 324489680,
+       "meals_id": 739965811,
        "name": "Mjölk"
       },
       {
-       "id": 305690732,
-       "meals_id": 715492462,
+       "id": 324489681,
+       "meals_id": 739965811,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305690733,
-       "meals_id": 715492462,
+       "id": 324489682,
+       "meals_id": 739965811,
        "name": "Sojabönor"
       }
      ],
      "labels": []
     },
     {
-     "name": "Blåbärskräm",
+     "name": "Persikahalva, gräddklick",
      "type": "Efterrätt",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324489683,
+       "meals_id": 739965813,
+       "name": "Mjölk"
+      }
+     ],
      "labels": []
     },
     {
-     "name": "Pizza och vitkålssallad",
+     "name": "Broccoli- och ostpaj med kall örtsås",
      "type": "Middag",
      "allergens": [
       {
-       "id": 305690749,
-       "meals_id": 715492474,
-       "name": "Spannmål som innehåller gluten"
+       "id": 324489690,
+       "meals_id": 739965823,
+       "name": "Vete"
       },
       {
-       "id": 305690750,
-       "meals_id": 715492474,
+       "id": 324489691,
+       "meals_id": 739965823,
+       "name": "Havre"
+      },
+      {
+       "id": 324489692,
+       "meals_id": 739965823,
+       "name": "Ägg"
+      },
+      {
+       "id": 324489693,
+       "meals_id": 739965823,
        "name": "Mjölk"
       },
       {
-       "id": 305690751,
-       "meals_id": 715492474,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 324489694,
+       "meals_id": 739965823,
+       "name": "Senap"
       }
      ],
      "labels": []

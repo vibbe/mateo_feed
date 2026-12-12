@@ -6,82 +6,101 @@
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
  "range": {
-  "from": "2026-12-04",
-  "to": "2026-12-13"
+  "from": "2026-12-11",
+  "to": "2026-12-20"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-11",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Raggmunk serveras med vitkålsfräs och lingonsylt",
+     "name": "Risgrynsgröt med kanel och mjölk",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305667114,
-       "meals_id": 715460805,
+       "id": 324493425,
+       "meals_id": 739969492,
        "name": "Mjölk"
       },
       {
-       "id": 305667115,
-       "meals_id": 715460805,
+       "id": 324493426,
+       "meals_id": 739969492,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Skinksmörgås med senap",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493431,
+       "meals_id": 739969500,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493432,
+       "meals_id": 739969500,
+       "name": "Fisk"
+      },
+      {
+       "id": 324493433,
+       "meals_id": 739969500,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Grönsakssoppa med färskost",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493437,
+       "meals_id": 739969505,
        "name": "Vete"
       },
       {
-       "id": 305667116,
-       "meals_id": 715460805,
-       "name": "Ägg"
-      },
-      {
-       "id": 305667117,
-       "meals_id": 715460805,
-       "name": "Laktos"
-      },
-      {
-       "id": 305667118,
-       "meals_id": 715460805,
+       "id": 324493438,
+       "meals_id": 739969505,
        "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125797044,
-       "meals_id": 715460805,
-       "name": "Potatis",
-       "color": "yellow",
-       "icon": null
       },
       {
-       "id": 125797045,
-       "meals_id": 715460805,
-       "name": "Ägg",
-       "color": "indigo",
-       "icon": "egg"
-      }
-     ]
-    },
-    {
-     "name": "Grönsaksomelett med harissa",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305667129,
-       "meals_id": 715460817,
-       "name": "Ägg"
+       "id": 324493439,
+       "meals_id": 739969505,
+       "name": "Havre"
       },
       {
-       "id": 305667130,
-       "meals_id": 715460817,
+       "id": 324493440,
+       "meals_id": 739969505,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493441,
+       "meals_id": 739969505,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493442,
+       "meals_id": 739969505,
        "name": "Mjölk"
       }
      ],
      "labels": [
       {
-       "id": 125797046,
-       "meals_id": 715460817,
+       "id": 130991655,
+       "meals_id": 739969505,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991656,
+       "meals_id": 739969505,
        "name": "Vegetarisk",
        "color": "green",
        "icon": "vegetarian"
@@ -91,48 +110,6 @@
    ]
   },
   {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
-  },
-  {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
@@ -140,6 +117,251 @@
   },
   {
    "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Liten julbuffe",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493450,
+       "meals_id": 739969522,
+       "name": "Vete"
+      },
+      {
+       "id": 324493451,
+       "meals_id": 739969522,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493452,
+       "meals_id": 739969522,
+       "name": "Havre"
+      },
+      {
+       "id": 324493453,
+       "meals_id": 739969522,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493454,
+       "meals_id": 739969522,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493455,
+       "meals_id": 739969522,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991663,
+       "meals_id": 739969522,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991664,
+       "meals_id": 739969522,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493459,
+       "meals_id": 739969527,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493460,
+       "meals_id": 739969527,
+       "name": "Fisk"
+      },
+      {
+       "id": 324493461,
+       "meals_id": 739969527,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Litet julbord",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493468,
+       "meals_id": 739969542,
+       "name": "Vete"
+      },
+      {
+       "id": 324493469,
+       "meals_id": 739969542,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493470,
+       "meals_id": 739969542,
+       "name": "Havre"
+      },
+      {
+       "id": 324493471,
+       "meals_id": 739969542,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493472,
+       "meals_id": 739969542,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493473,
+       "meals_id": 739969542,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991673,
+       "meals_id": 739969542,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991674,
+       "meals_id": 739969542,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493480,
+       "meals_id": 739969549,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493481,
+       "meals_id": 739969549,
+       "name": "Fisk"
+      },
+      {
+       "id": 324493482,
+       "meals_id": 739969549,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "God Jul och Gott nytt år! Syns i Januari",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493494,
+       "meals_id": 739969568,
+       "name": "Vete"
+      },
+      {
+       "id": 324493495,
+       "meals_id": 739969568,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493496,
+       "meals_id": 739969568,
+       "name": "Havre"
+      },
+      {
+       "id": 324493497,
+       "meals_id": 739969568,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493498,
+       "meals_id": 739969568,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493499,
+       "meals_id": 739969568,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991675,
+       "meals_id": 739969568,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991676,
+       "meals_id": 739969568,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

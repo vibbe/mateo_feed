@@ -6,34 +6,66 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Raggmunkar med lingonsylt",
+     "name": "ChickenStyle Nuggets med ris och vitlöksdressing",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305709726,
-       "meals_id": 715518985,
+       "id": 324506692,
+       "meals_id": 739990354,
+       "name": "Vete"
+      },
+      {
+       "id": 324506693,
+       "meals_id": 739990354,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506694,
+       "meals_id": 739990354,
        "name": "Mjölk"
       },
       {
-       "id": 305709727,
-       "meals_id": 715518985,
-       "name": "Ägg"
+       "id": 324506695,
+       "meals_id": 739990354,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "kycklingkebab med vitlöksdressing & ris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506696,
+       "meals_id": 739990355,
+       "name": "Vete"
       },
       {
-       "id": 305709728,
-       "meals_id": 715518985,
+       "id": 324506697,
+       "meals_id": 739990355,
        "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506698,
+       "meals_id": 739990355,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324506699,
+       "meals_id": 739990355,
+       "name": "Senap"
       }
      ],
      "labels": []
@@ -41,39 +73,37 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Sojagryta med grönsaker och kokt potatis",
+     "name": "Tortellini gratäng",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305709729,
-       "meals_id": 715518988,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305709730,
-       "meals_id": 715518988,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Biffgrytan med kokt potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709731,
-       "meals_id": 715518989,
+       "id": 324506700,
+       "meals_id": 739990359,
        "name": "Mjölk"
       },
       {
-       "id": 305709732,
-       "meals_id": 715518989,
+       "id": 324506701,
+       "meals_id": 739990359,
+       "name": "Vete"
+      },
+      {
+       "id": 324506702,
+       "meals_id": 739990359,
+       "name": "Ägg"
+      },
+      {
+       "id": 324506703,
+       "meals_id": 739990359,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324506704,
+       "meals_id": 739990359,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
@@ -82,35 +112,45 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Rödcurry Chickenstyle Gryta",
+     "name": "Quorn Tikka Masala med bulgur",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305709733,
-       "meals_id": 715518990,
-       "name": "Spannmål som innehåller gluten"
+       "id": 324506705,
+       "meals_id": 739990362,
+       "name": "Ägg"
       },
       {
-       "id": 305709734,
-       "meals_id": 715518990,
-       "name": "Sojabönor"
+       "id": 324506706,
+       "meals_id": 739990362,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324506707,
+       "meals_id": 739990362,
+       "name": "Vete"
       }
      ],
      "labels": []
     },
     {
-     "name": "Rödcurry Gryta med kyckling och ris",
+     "name": "Kyckling tikka masala med bulgur",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305709735,
-       "meals_id": 715518991,
-       "name": "Fisk"
+       "id": 324506708,
+       "meals_id": 739990363,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324506709,
+       "meals_id": 739990363,
+       "name": "Vete"
       }
      ],
      "labels": []
@@ -118,17 +158,59 @@
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tomtegröt med julskinka och mjukt bröd",
+     "name": "Tacokryddad vegfärsgratäng med pasta",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305709736,
-       "meals_id": 715518992,
+       "id": 324506710,
+       "meals_id": 739990366,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506711,
+       "meals_id": 739990366,
+       "name": "Senap"
+      },
+      {
+       "id": 324506712,
+       "meals_id": 739990366,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324506713,
+       "meals_id": 739990366,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med tacokryddad nötfärs och ostgrädde",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506714,
+       "meals_id": 739990367,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506715,
+       "meals_id": 739990367,
+       "name": "Senap"
+      },
+      {
+       "id": 324506716,
+       "meals_id": 739990367,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324506717,
+       "meals_id": 739990367,
        "name": "Mjölk"
       }
      ],
@@ -137,14 +219,20 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julbord",
+     "name": "Potatisbullar med lingonsylt och hummus",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324506718,
+       "meals_id": 739990370,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
      "labels": []
     }
    ]

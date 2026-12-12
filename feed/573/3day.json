@@ -5,58 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med soltorkade tomater, potatis",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 305689325,
-       "meals_id": 715490989,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305689326,
-       "meals_id": 715490989,
-       "name": "Fisk"
-      },
-      {
-       "id": 305689327,
-       "meals_id": 715490989,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Korvsås, potatis",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 305689335,
-       "meals_id": 715490994,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305689336,
-       "meals_id": 715490994,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -67,18 +19,18 @@
      "type": "Lunch ML",
      "allergens": [
       {
-       "id": 305689357,
-       "meals_id": 715491015,
+       "id": 324488002,
+       "meals_id": 739963894,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305689358,
-       "meals_id": 715491015,
+       "id": 324488003,
+       "meals_id": 739963894,
        "name": "Senap"
       },
       {
-       "id": 305689359,
-       "meals_id": 715491015,
+       "id": 324488004,
+       "meals_id": 739963894,
        "name": "Sojabönor"
       }
      ],
@@ -89,20 +41,20 @@
      "type": "Middag ML",
      "allergens": [
       {
-       "id": 305689361,
-       "meals_id": 715491021,
+       "id": 324488013,
+       "meals_id": 739963899,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305689362,
-       "meals_id": 715491021,
+       "id": 324488014,
+       "meals_id": 739963899,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -115,28 +67,28 @@
      "type": "Lunch ML",
      "allergens": [
       {
-       "id": 305689384,
-       "meals_id": 715491049,
+       "id": 324488056,
+       "meals_id": 739963925,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305689385,
-       "meals_id": 715491049,
+       "id": 324488057,
+       "meals_id": 739963925,
        "name": "Mjölk"
       },
       {
-       "id": 305689386,
-       "meals_id": 715491049,
+       "id": 324488058,
+       "meals_id": 739963925,
        "name": "Ägg"
       },
       {
-       "id": 305689387,
-       "meals_id": 715491049,
+       "id": 324488059,
+       "meals_id": 739963925,
        "name": "Senap"
       },
       {
-       "id": 305689388,
-       "meals_id": 715491049,
+       "id": 324488060,
+       "meals_id": 739963925,
        "name": "Spannmål som innehåller gluten"
       }
      ],
@@ -147,19 +99,67 @@
      "type": "Middag ML",
      "allergens": [
       {
-       "id": 305689390,
-       "meals_id": 715491054,
+       "id": 324488061,
+       "meals_id": 739963926,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305689391,
-       "meals_id": 715491054,
+       "id": 324488062,
+       "meals_id": 739963926,
        "name": "Fisk"
       },
       {
-       "id": 305689392,
-       "meals_id": 715491054,
+       "id": 324488063,
+       "meals_id": 739963926,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fläskfile pepparsås potatisgratäng",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 324488097,
+       "meals_id": 739963949,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488098,
+       "meals_id": 739963949,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488099,
+       "meals_id": 739963949,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488100,
+       "meals_id": 739963949,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Sjömansbiff",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 324488110,
+       "meals_id": 739963955,
+       "name": "Korn"
       }
      ],
      "labels": []

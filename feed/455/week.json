@@ -6,34 +6,24 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Soppa. Kokt pasta. Pålägg.",
-     "type": "Dagens 1",
+     "name": "Spenatsoppa. Ägghalva. Vörtbröd. Julskinka.",
+     "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305704716,
-       "meals_id": 715513702,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305704717,
-       "meals_id": 715513702,
+       "id": 324502411,
+       "meals_id": 739985366,
        "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305704718,
-       "meals_id": 715513702,
-       "name": "Selleri"
       }
      ],
      "labels": []
@@ -41,76 +31,35 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Böngryta. Kylft potatis.",
+     "name": "Vegetarisk korv. Potatis.",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305704719,
-       "meals_id": 715513709,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggryta. Kylft potatis.",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305704720,
-       "meals_id": 715513712,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305704721,
-       "meals_id": 715513712,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk schniztel. Ris.",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704722,
-       "meals_id": 715513720,
-       "name": "Ägg"
-      },
-      {
-       "id": 305704723,
-       "meals_id": 715513720,
+       "id": 324502412,
+       "meals_id": 739985373,
        "name": "Mjölk"
       }
      ],
      "labels": []
     },
     {
-     "name": "Fish,n chips roll. Ris. Sweet chilisås.",
+     "name": "Prinskorv. Potatis. Spenatstuvning.",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305704724,
-       "meals_id": 715513724,
-       "name": "Senap"
+       "id": 324502413,
+       "meals_id": 739985375,
+       "name": "Ägg"
       },
       {
-       "id": 305704725,
-       "meals_id": 715513724,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 324502414,
+       "meals_id": 739985375,
+       "name": "Senap"
       }
      ],
      "labels": []
@@ -118,49 +67,107 @@
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Morotsbollar. Potatis. Brunsås.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502415,
+       "meals_id": 739985381,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskbullar i dillsås. Potatis. Janssons. Lax. Rödbetssallad.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324502416,
+       "meals_id": 739985382,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Makaronipudding.",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305704726,
-       "meals_id": 715513733,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Dhal, indisk linsgryta",
+     "name": "Vegbullar. Potatis. Brunsås.",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305704727,
-       "meals_id": 715513736,
+       "id": 324502417,
+       "meals_id": 739985391,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
     },
     {
-     "name": "Fiskgratäng. Ris.",
+     "name": "Köttbullar. Potatis. Brunsås. Västerbotenspaj.",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305704728,
-       "meals_id": 715513737,
-       "name": "Vete"
+       "id": 324502418,
+       "meals_id": 739985393,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk gryta. Potatis. Inlagdsvamp.Tunnbröd. Rödbetsallad.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502419,
+       "meals_id": 739985400,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324502420,
+       "meals_id": 739985400,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskgratäng. Potatis. Sill. Tunnbröd. Rödbetsallad.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324502421,
+       "meals_id": 739985403,
+       "name": "Fisk"
+      },
+      {
+       "id": 324502422,
+       "meals_id": 739985403,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502423,
+       "meals_id": 739985403,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

@@ -5,31 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ärtsoppa med fläsk & hembakt bröd",
-     "type": " Lunch dagens",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Husets kvällsmat",
-     "type": " Kvällsmat",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -38,17 +17,49 @@
     {
      "name": "Schnitzel med skysås & stekt potatis",
      "type": " Lunch dagens",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484115,
+       "meals_id": 739958865,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484116,
+       "meals_id": 739958865,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324484117,
+       "meals_id": 739958865,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
      "labels": []
     },
     {
      "name": "Bakad potatis med tonfiskröra",
      "type": " Kvällsmat",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484118,
+       "meals_id": 739958871,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484119,
+       "meals_id": 739958871,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484120,
+       "meals_id": 739958871,
+       "name": "Senap"
+      }
+     ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -59,13 +70,128 @@
     {
      "name": "Biff Lindström med gräddsås & potatis",
      "type": " Lunch dagens",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484128,
+       "meals_id": 739958884,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484129,
+       "meals_id": 739958884,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484130,
+       "meals_id": 739958884,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484131,
+       "meals_id": 739958884,
+       "name": "Ägg"
+      }
+     ],
      "labels": []
     },
     {
      "name": "Janssons frestelse med ägghalva",
      "type": " Kvällsmat",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484132,
+       "meals_id": 739958889,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484133,
+       "meals_id": 739958889,
+       "name": "Fisk"
+      },
+      {
+       "id": 324484134,
+       "meals_id": 739958889,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484135,
+       "meals_id": 739958889,
+       "name": "Vete"
+      },
+      {
+       "id": 324484136,
+       "meals_id": 739958889,
+       "name": "Råg"
+      },
+      {
+       "id": 324484137,
+       "meals_id": 739958889,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kalkon med sås & rödkål samt potatis",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 324484150,
+       "meals_id": 739958909,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484151,
+       "meals_id": 739958909,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484152,
+       "meals_id": 739958909,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Julskinka med brunkål & vörtbröd",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 324484154,
+       "meals_id": 739958916,
+       "name": "Vete"
+      },
+      {
+       "id": 324484155,
+       "meals_id": 739958916,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484156,
+       "meals_id": 739958916,
+       "name": "Korn"
+      },
+      {
+       "id": 324484157,
+       "meals_id": 739958916,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324484158,
+       "meals_id": 739958916,
+       "name": "Senap"
+      }
+     ],
      "labels": []
     }
    ],

@@ -5,47 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tunnpannkaka, sylt",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305669361,
-       "meals_id": 715463669,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305669362,
-       "meals_id": 715463669,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305669363,
-       "meals_id": 715463669,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ärtsoppa",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -56,8 +19,8 @@
      "type": "Lunch 1",
      "allergens": [
       {
-       "id": 305669364,
-       "meals_id": 715463686,
+       "id": 324495448,
+       "meals_id": 739972209,
        "name": "Mjölk"
       }
      ],
@@ -68,30 +31,38 @@
      "type": "Lunch 2",
      "allergens": [
       {
-       "id": 305669370,
-       "meals_id": 715463689,
+       "id": 324495449,
+       "meals_id": 739972214,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305669371,
-       "meals_id": 715463689,
+       "id": 324495450,
+       "meals_id": 739972214,
        "name": "Vete"
       },
       {
-       "id": 305669372,
-       "meals_id": 715463689,
+       "id": 324495451,
+       "meals_id": 739972214,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

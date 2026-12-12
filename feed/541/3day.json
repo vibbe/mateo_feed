@@ -5,78 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Krämig tomatsoppa med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305700126,
-       "meals_id": 715505855,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305700127,
-       "meals_id": 715505855,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305700128,
-       "meals_id": 715505855,
-       "name": "Senap"
-      },
-      {
-       "id": 305700129,
-       "meals_id": 715505855,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305700130,
-       "meals_id": 715505858,
-       "name": "Vete"
-      },
-      {
-       "id": 305700131,
-       "meals_id": 715505858,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305700132,
-       "meals_id": 715505858,
-       "name": "Råg"
-      },
-      {
-       "id": 305700133,
-       "meals_id": 715505858,
-       "name": "Korn"
-      },
-      {
-       "id": 305700134,
-       "meals_id": 715505858,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -93,25 +25,33 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305700135,
-       "meals_id": 715505869,
+       "id": 324498484,
+       "meals_id": 739978413,
        "name": "Sojabönor"
       },
       {
-       "id": 305700136,
-       "meals_id": 715505869,
+       "id": 324498485,
+       "meals_id": 739978413,
        "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

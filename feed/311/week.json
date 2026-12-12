@@ -6,101 +6,24 @@
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttfärssås och spaghetti",
+     "name": "Chili con pollo serveras med bulgur",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125801260,
-       "meals_id": 715474795,
-       "name": "Nötkött ",
-       "color": "red",
-       "icon": "meat"
-      },
-      {
-       "id": 125801261,
-       "meals_id": 715474795,
-       "name": "Klimartsmart",
-       "color": "light-green",
-       "icon": "climate"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Blodpudding och potatisbullar med tillbehör",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125801263,
-       "meals_id": 715474803,
-       "name": "Fläskkött",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ost och broccolisoppa serveras med mjukt bröd och färskost",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125801265,
-       "meals_id": 715474811,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      },
-      {
-       "id": 125801266,
-       "meals_id": 715474811,
-       "name": "Soppa",
-       "color": "amber",
-       "icon": "soup"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": "Nobeldagen",
-   "meals": [
-    {
-     "name": "Stekt kycklinglårfilé, rostad potatis och bearnaises",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125801267,
-       "meals_id": 715474815,
+       "id": 130995496,
+       "meals_id": 739983187,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -110,23 +33,77 @@
    ]
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": "Lucia",
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
    "meals": [
     {
-     "name": "Chili sin carne serveras med bulgur",
+     "name": "Jullunch",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kyckling grillkorv med potatismos",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125801269,
-       "meals_id": 715474822,
+       "id": 130995497,
+       "meals_id": 739983201,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tomatsoppa serveras med mjukt bröd och färskost",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995498,
+       "meals_id": 739983208,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
+      },
+      {
+       "id": 130995499,
+       "meals_id": 739983208,
+       "name": "Soppa",
+       "color": "amber",
+       "icon": "soup"
       }
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
     }
    ]
   }

@@ -6,109 +6,32 @@
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttfärssås och spaghetti",
+     "name": "Kikärts curry serveras med nudlar",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125800580,
-       "meals_id": 715473012,
-       "name": "Nötkött ",
-       "color": "red",
-       "icon": "meat"
-      },
-      {
-       "id": 125800581,
-       "meals_id": 715473012,
-       "name": "Klimartsmart",
-       "color": "light-green",
-       "icon": "climate"
-      }
-     ]
-    },
-    {
-     "name": "Vegetarisk Bolognese med spaghetti",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800582,
-       "meals_id": 715473013,
+       "id": 130994949,
+       "meals_id": 739981500,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
       }
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Blodpudding och potatisbullar med tillbehör",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800585,
-       "meals_id": 715473020,
-       "name": "Fläskkött",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
     },
     {
-     "name": "Morotsbiffar med bulgur och vitlökssås",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800586,
-       "meals_id": 715473021,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kökets val av soppa",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125800589,
-       "meals_id": 715473026,
-       "name": "Soppa",
-       "color": "amber",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Kökets val av soppa",
+     "name": "Rotfruktsgratäng med svamp och linser",
      "type": "Lunch 2",
      "allergens": [],
      "labels": []
@@ -116,18 +39,18 @@
    ]
   },
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": "Nobeldagen",
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
    "meals": [
     {
-     "name": "Ugnsbakad gårdskyckling med rostad örtpotatis och bearnaisesås",
+     "name": "Chili con pollo serveras med bulgur",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125800592,
-       "meals_id": 715473032,
+       "id": 130994951,
+       "meals_id": 739981508,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -135,38 +58,44 @@
      ]
     },
     {
-     "name": "Zucchinibiffar med rostad potatis och bearnaisesås",
+     "name": "Vegfärsbiff serveras med kokt potatis och svampsås",
      "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130994954,
+       "meals_id": 739981511,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Lunch 1",
      "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": "Lucia",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
    "meals": [
     {
-     "name": "Risgrynsgröt, mjukt bröd, julskinka, clementin",
+     "name": "Kökets val",
      "type": "Lunch 1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 125800593,
-       "meals_id": 715473037,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      },
-      {
-       "id": 125800594,
-       "meals_id": 715473037,
-       "name": "Chark",
-       "color": "deep-orange",
-       "icon": null
-      }
-     ]
+     "labels": []
     },
     {
      "name": "Kökets val av vegetarisk",
@@ -174,8 +103,35 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125800595,
-       "meals_id": 715473039,
+       "id": 130994958,
+       "meals_id": 739981521,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets val av vegetarisk",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130994960,
+       "meals_id": 739981526,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"

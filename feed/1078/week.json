@@ -6,38 +6,30 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Lasagne",
+     "name": "Kycklinggryta med curry & jasminris",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 125809353,
-       "meals_id": 715512497,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
+     "labels": []
     },
     {
-     "name": "Pasta med champinjoner",
+     "name": "Pasta med tomatsås",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125809354,
-       "meals_id": 715512498,
+       "id": 131003035,
+       "meals_id": 740019115,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,71 +39,42 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
-   "deviation": "Lovdag fritis & förskola stängt",
+   "deviation": null,
    "meals": [
     {
-     "name": "Kockens val (lovdag)",
+     "name": "Kokt korv med potatismos & senapssås",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
+    },
+    {
+     "name": "Gröna ärtbiffar med potatis",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003036,
+       "meals_id": 740019118,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
     }
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskpudding med sås och kokt potatis",
+     "name": "Julbord",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 125809355,
-       "meals_id": 715512505,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Morotsbiffar med stekt potatis",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809356,
-       "meals_id": 715512506,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Nobellmiddag",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809357,
-       "meals_id": 715512508,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
+     "labels": []
     },
     {
      "name": "Kökets vegetariska",
@@ -119,8 +82,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809358,
-       "meals_id": 715512509,
+       "id": 131003037,
+       "meals_id": 740019122,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -130,29 +93,50 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig tomatsoppa med pasta",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fyllda tortillas med tex mex fyllning",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003038,
+       "meals_id": 740019126,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttgryta med kokt potatis eller ris",
+     "name": "Risgrynsgröt med skinksmörgås",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125809359,
-       "meals_id": 715512511,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
+       "id": 131003039,
+       "meals_id": 740019131,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
       }
      ]
-    },
-    {
-     "name": "Kockens val",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": []
     }
    ]
   }

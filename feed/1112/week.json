@@ -6,24 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Italiensk lasagne",
+     "name": "Köttfärssås med pasta",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125807908,
-       "meals_id": 715507937,
+       "id": 131001801,
+       "meals_id": 740014887,
        "name": "Färs",
        "color": "deep-orange",
        "icon": "pot"
@@ -31,13 +31,13 @@
      ]
     },
     {
-     "name": "Indisk gryta serveras med gryn",
+     "name": "Grekisk paj",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125807909,
-       "meals_id": 715507940,
+       "id": 131001802,
+       "meals_id": 740014890,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,38 +47,18 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kockens val",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskpudding med smörsås, lingon o kokt potatis",
+     "name": "Stekt fisk med kall sås samt kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125807916,
-       "meals_id": 715507960,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      },
-      {
-       "id": 125807917,
-       "meals_id": 715507960,
+       "id": 131001803,
+       "meals_id": 740014895,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -86,13 +66,13 @@
      ]
     },
     {
-     "name": "Morots stroganoff med gryn",
+     "name": "Nudelwok med grönsaker",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125807920,
-       "meals_id": 715507962,
+       "id": 131001804,
+       "meals_id": 740014898,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -102,39 +82,45 @@
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt kyckling serveras med gräddsås och klyftpotatis",
+     "name": "Risgrynsgröt serveras med nybakat bröd och julskinka",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125807921,
-       "meals_id": 715507976,
+       "id": 131001808,
+       "meals_id": 740014912,
        "name": "Tillbehör",
        "color": "blue",
        "icon": "pot"
-      },
-      {
-       "id": 125807922,
-       "meals_id": 715507976,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
       }
      ]
     },
     {
-     "name": "Broccoli biffar med kall sås",
+     "name": "Grönsakssoppa",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125807925,
-       "meals_id": 715507983,
+       "id": 131001809,
+       "meals_id": 740014916,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -144,27 +130,13 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Högsbosoppa med nybakat bröd",
+     "name": "Save the planet",
      "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125807928,
-       "meals_id": 715507993,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Kockens val",
-     "type": "Lunch alt2",
      "allergens": [],
      "labels": []
     }

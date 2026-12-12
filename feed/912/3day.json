@@ -5,75 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gröt, äppelmos, kanel, bröd, smör & pålägg",
-     "type": "Frukost ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809421,
-       "meals_id": 715512749,
-       "name": "Frukost",
-       "color": "blue",
-       "icon": "coffee"
-      }
-     ]
-    },
-    {
-     "name": "Stekt kyckling & potatisgratäng",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809422,
-       "meals_id": 715512750,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Biffar, kall sås & potatisgratäng",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809423,
-       "meals_id": 715512754,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Smoothies, bröd, smör & pålägg",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809424,
-       "meals_id": 715512756,
-       "name": "Mellanmål",
-       "color": "deep-orange",
-       "icon": "bread"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -85,8 +20,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809425,
-       "meals_id": 715512764,
+       "id": 130995894,
+       "meals_id": 739984902,
        "name": "Frukost",
        "color": "blue",
        "icon": "coffee"
@@ -99,8 +34,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809426,
-       "meals_id": 715512765,
+       "id": 130995895,
+       "meals_id": 739984904,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -113,8 +48,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809427,
-       "meals_id": 715512766,
+       "id": 130995896,
+       "meals_id": 739984906,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -127,8 +62,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809428,
-       "meals_id": 715512767,
+       "id": 130995897,
+       "meals_id": 739984907,
        "name": "Mellanmål",
        "color": "deep-orange",
        "icon": "bread"
@@ -136,12 +71,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

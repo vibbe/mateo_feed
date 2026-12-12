@@ -5,50 +5,45 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
+   "date": "2026-12-11",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vegetarisk schnitzel",
+     "name": "Rest-fest",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305709449,
-       "meals_id": 715518734,
-       "name": "Vete"
+       "id": 324506461,
+       "meals_id": 739990069,
+       "name": "Mjölk"
       },
       {
-       "id": 305709450,
-       "meals_id": 715518734,
+       "id": 324506462,
+       "meals_id": 739990069,
        "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506463,
+       "meals_id": 739990069,
+       "name": "Selleri"
       }
      ],
      "labels": []
     },
     {
-     "name": "Ostpanerad kycklingschnitzel / kycklingspannbiffar , pommes, bearnaisesås, ketchup",
+     "name": "Risgrynsgröt, kanelbulle, skinka, socker & kanel, apelsin",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305709451,
-       "meals_id": 715518735,
+       "id": 324506464,
+       "meals_id": 739990070,
        "name": "Mjölk"
-      },
-      {
-       "id": 305709452,
-       "meals_id": 715518735,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709453,
-       "meals_id": 715518735,
-       "name": "Selleri"
       }
      ],
      "labels": []
@@ -58,35 +53,16 @@
    "missing": false
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Soppa",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt, kanelbulle, skinka, socker & kanel, apelsin",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709454,
-       "meals_id": 715518742,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
+   "meals": [],
    "relative": "today",
    "missing": false
   },
   {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

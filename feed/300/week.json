@@ -6,71 +6,52 @@
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Buffé a la Sörgården",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Soppbuffé serveras med mjukt bröd och färskost",
+     "name": "Risgrynsgröt, mjukt bröd, julskinka, clementin",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125800745,
-       "meals_id": 715473460,
+       "id": 130995093,
+       "meals_id": 739981909,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
       },
       {
-       "id": 125800746,
-       "meals_id": 715473460,
-       "name": "Soppa",
-       "color": "amber",
-       "icon": "soup"
+       "id": 130995094,
+       "meals_id": 739981909,
+       "name": "Chark",
+       "color": "deep-orange",
+       "icon": null
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": "Nobeldagen",
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
    "meals": [
     {
-     "name": "Stekt kycklinglårfilé, rostad potatis och bearnaises",
+     "name": "Chili con pollo serveras med bulgur",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125800747,
-       "meals_id": 715473465,
+       "id": 130995097,
+       "meals_id": 739981916,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -80,23 +61,41 @@
    ]
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": "Lucia",
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
    "meals": [
     {
-     "name": "Blodpudding och potatisbullar med tillbehör",
+     "name": "Jullunch",
      "type": "Lunch 1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 125800748,
-       "meals_id": 715473472,
-       "name": "Fläskkött",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
     }
    ]
   }

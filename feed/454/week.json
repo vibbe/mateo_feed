@@ -6,39 +6,62 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Pannbiff, potatis sås",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Nudel wok/gryta",
+     "name": "Potatisbullar, hummus och sylt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "JUlbord",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "köket väljer",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305704675,
-       "meals_id": 715513514,
-       "name": "Ägg"
-      },
-      {
-       "id": 305704676,
-       "meals_id": 715513514,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305704677,
-       "meals_id": 715513514,
+       "id": 324502382,
+       "meals_id": 739985277,
        "name": "Sojabönor"
       }
      ],
@@ -47,65 +70,12 @@
    ]
   },
   {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fisknuggets, potatis kallsås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704678,
-       "meals_id": 715513525,
-       "name": "Vete"
-      },
-      {
-       "id": 305704679,
-       "meals_id": 715513525,
-       "name": "Fisk"
-      },
-      {
-       "id": 305704680,
-       "meals_id": 715513525,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Soppa, mjukt bröd pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704681,
-       "meals_id": 715513533,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305704682,
-       "meals_id": 715513533,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kebabgryta, ris",
+     "name": "köket väljer",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []

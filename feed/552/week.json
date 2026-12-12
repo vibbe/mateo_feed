@@ -6,102 +6,327 @@
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Rimmad fläsklägg med rotmos & senapsås",
+     "name": "Köttfärssås med spaghetti",
      "type": " Lunch dagens",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484159,
+       "meals_id": 739958927,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484160,
+       "meals_id": 739958927,
+       "name": "Senap"
+      },
+      {
+       "id": 324484161,
+       "meals_id": 739958927,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324484162,
+       "meals_id": 739958927,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
      "labels": []
     },
     {
-     "name": "Grön ärtsoppa med brytbröd",
+     "name": "skogssvampsoppa med parmesansticks",
      "type": " Kvällsmat",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484163,
+       "meals_id": 739958934,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484164,
+       "meals_id": 739958934,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484165,
+       "meals_id": 739958934,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pocherad fisk med varm dillsås & potatis",
+     "name": "Lutfisk med senapssås och potatis",
      "type": " Lunch dagens",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484181,
+       "meals_id": 739958947,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484182,
+       "meals_id": 739958947,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484183,
+       "meals_id": 739958947,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484184,
+       "meals_id": 739958947,
+       "name": "Senap"
+      },
+      {
+       "id": 324484185,
+       "meals_id": 739958947,
+       "name": "Fisk"
+      }
+     ],
      "labels": []
     },
     {
-     "name": "Kycklingpaj",
+     "name": "Paj -Ost och grönsak med sås",
      "type": " Kvällsmat",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484194,
+       "meals_id": 739958951,
+       "name": "Vete"
+      },
+      {
+       "id": 324484195,
+       "meals_id": 739958951,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484196,
+       "meals_id": 739958951,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484197,
+       "meals_id": 739958951,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484198,
+       "meals_id": 739958951,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484199,
+       "meals_id": 739958951,
+       "name": "Senap"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Smakrik korvgryta med pasta",
+     "name": "Korv med stekt potatis & sås",
      "type": " Lunch dagens",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484200,
+       "meals_id": 739958966,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484201,
+       "meals_id": 739958966,
+       "name": "Senap"
+      },
+      {
+       "id": 324484202,
+       "meals_id": 739958966,
+       "name": "Mjölk"
+      }
+     ],
      "labels": []
     },
     {
-     "name": "köttfärslåda med strimlad potatis",
+     "name": "Varm smörgås",
      "type": " Kvällsmat",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484208,
+       "meals_id": 739958969,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484209,
+       "meals_id": 739958969,
+       "name": "Vete"
+      },
+      {
+       "id": 324484210,
+       "meals_id": 739958969,
+       "name": "Korn"
+      },
+      {
+       "id": 324484211,
+       "meals_id": 739958969,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324484212,
+       "meals_id": 739958969,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484213,
+       "meals_id": 739958969,
+       "name": "Laktos"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ärtsoppa med fläsk & hembakt bröd",
+     "name": "Tomatsoppa med hembaktbröd",
      "type": " Lunch dagens",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484220,
+       "meals_id": 739958989,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484221,
+       "meals_id": 739958989,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484222,
+       "meals_id": 739958989,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484223,
+       "meals_id": 739958989,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484224,
+       "meals_id": 739958989,
+       "name": "Senap"
+      }
+     ],
      "labels": []
     },
     {
-     "name": "Husets kvällsmat",
+     "name": "Färsbiff-låda med potatismos och sås",
      "type": " Kvällsmat",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484225,
+       "meals_id": 739958991,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484226,
+       "meals_id": 739958991,
+       "name": "Laktos"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Schnitzel med skysås & stekt potatis",
+     "name": "Äggakaka med stekt fläsk",
      "type": " Lunch dagens",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484239,
+       "meals_id": 739959000,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484240,
+       "meals_id": 739959000,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484241,
+       "meals_id": 739959000,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484242,
+       "meals_id": 739959000,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     },
     {
-     "name": "Bakad potatis med tonfiskröra",
+     "name": "Kyckling drumstick med krämig potatissallad",
      "type": " Kvällsmat",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324484243,
+       "meals_id": 739959006,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484244,
+       "meals_id": 739959006,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484245,
+       "meals_id": 739959006,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484246,
+       "meals_id": 739959006,
+       "name": "Senap"
+      },
+      {
+       "id": 324484247,
+       "meals_id": 739959006,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     }
    ]

@@ -6,15 +6,15 @@ The API is undocumented but public and needs no key. It was found in the JS bund
 
 **Feeds:** every unit has a weekly RSS and JSON feed with the coming week's menu, linked in the tables below, and a 3-day feed (yesterday, today, tomorrow) at the same address with `3day.xml` / `3day.json` instead. See the [README](README.md) for details, or [https://vibbe.github.io/mateo_feed/feed/index.json](https://vibbe.github.io/mateo_feed/feed/index.json) for all units in machine-readable form.
 
-**Fetched:** 2026-12-05 (updated automatically every Friday)
+**Fetched:** 2026-12-12 (updated automatically every Friday)
 
 - 22 counties (21 Swedish counties plus "Övrigt", which holds organizations not tied to a county: Mateo)
 - 290 organizations (45 with published units). Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization.
-- **911 units in total**
+- **910 units in total**
 
 Units per type:
 
-- Preschool: 396
+- Preschool: 395
 - School: 352
 - Retirement home: 85
 - Home care: 25
@@ -35,7 +35,7 @@ Units per type:
 Example:
 
 ```bash
-curl -s "https://meny-api.mateo.se/api/v1/days/23?from=2026-12-07&to=2026-12-11"
+curl -s "https://meny-api.mateo.se/api/v1/days/23?from=2026-12-14&to=2026-12-18"
 ```
 
 `unitId` in the tables is the id that `/days/{unitId}` takes. It is also the number at the end of the meny.mateo.se URL. The meny.mateo.se links are built from the same id and slug but have not been checked one by one.
@@ -124,7 +124,7 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 
 ## Hallands län
 
-### Varberg (`varberg`, 84 units)
+### Varberg (`varberg`, 83 units)
 
 | unitId | Name | Type | Menu | Feed |
 |---:|---|---|---|---|
@@ -198,7 +198,6 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 | 1111 | Sunnanängs förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1111) | [RSS](https://vibbe.github.io/mateo_feed/feed/1111/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1111/week.json) |
 | 1119 | Söderlyckans förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1119) | [RSS](https://vibbe.github.io/mateo_feed/feed/1119/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1119/week.json) |
 | 1117 | Södertulls Seniorrestaurang | Day program | [meny.mateo.se](https://meny.mateo.se/varberg/1117) | [RSS](https://vibbe.github.io/mateo_feed/feed/1117/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1117/week.json) |
-| 1118 | Travarens förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1118) | [RSS](https://vibbe.github.io/mateo_feed/feed/1118/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1118/week.json) |
 | 908 | Trönninge skola | School | [meny.mateo.se](https://meny.mateo.se/varberg/908) | [RSS](https://vibbe.github.io/mateo_feed/feed/908/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/908/week.json) |
 | 1107 | Trönningebjärs förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1107) | [RSS](https://vibbe.github.io/mateo_feed/feed/1107/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1107/week.json) |
 | 1108 | Trönningenäs förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1108) | [RSS](https://vibbe.github.io/mateo_feed/feed/1108/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1108/week.json) |

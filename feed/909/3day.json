@@ -5,86 +5,42 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "quornfile",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305711998,
-       "meals_id": 715519902,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklingpannbiff, klyftpotatis bearnaise",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305711999,
-       "meals_id": 715519903,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305712000,
-       "meals_id": 715519903,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Nobellunch",
-     "type": "Extra",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pasta med sojafärssås",
+     "name": "Pasta med vegfärssås",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305712001,
-       "meals_id": 715519905,
+       "id": 324508731,
+       "meals_id": 739991772,
        "name": "Vete"
       },
       {
-       "id": 305712002,
-       "meals_id": 715519905,
+       "id": 324508732,
+       "meals_id": 739991772,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305712003,
-       "meals_id": 715519905,
+       "id": 324508733,
+       "meals_id": 739991772,
        "name": "Senap"
       },
       {
-       "id": 305712004,
-       "meals_id": 715519905,
+       "id": 324508734,
+       "meals_id": 739991772,
        "name": "Sojabönor"
       },
       {
-       "id": 305712005,
-       "meals_id": 715519905,
+       "id": 324508735,
+       "meals_id": 739991772,
        "name": "Selleri"
       }
      ],
@@ -95,20 +51,28 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305712006,
-       "meals_id": 715519906,
+       "id": 324508736,
+       "meals_id": 739991773,
        "name": "Sojabönor"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

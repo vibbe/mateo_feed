@@ -5,29 +5,121 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
+   "date": "2026-12-11",
+   "weekday": "Fredag",
    "deviation": null,
-   "meals": [],
+   "meals": [
+    {
+     "name": "Risgrynsgröt med kanel och mjölk",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493425,
+       "meals_id": 739969492,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324493426,
+       "meals_id": 739969492,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Skinksmörgås med senap",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493431,
+       "meals_id": 739969500,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493432,
+       "meals_id": 739969500,
+       "name": "Fisk"
+      },
+      {
+       "id": 324493433,
+       "meals_id": 739969500,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Grönsakssoppa med färskost",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493437,
+       "meals_id": 739969505,
+       "name": "Vete"
+      },
+      {
+       "id": 324493438,
+       "meals_id": 739969505,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493439,
+       "meals_id": 739969505,
+       "name": "Havre"
+      },
+      {
+       "id": 324493440,
+       "meals_id": 739969505,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493441,
+       "meals_id": 739969505,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493442,
+       "meals_id": 739969505,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991655,
+       "meals_id": 739969505,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991656,
+       "meals_id": 739969505,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
    "relative": "yesterday",
    "missing": false
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
    "deviation": null,
    "meals": [],
    "relative": "today",
    "missing": false
   },
   {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

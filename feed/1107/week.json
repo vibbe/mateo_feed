@@ -6,24 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttfärssås med spagetti",
+     "name": "Kyckling i currysås med kökets val av gryn",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125807306,
-       "meals_id": 715506320,
+       "id": 131001174,
+       "meals_id": 740013323,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -33,31 +33,18 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kockens val (lovdag)",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnsstekt panerad fisk med kall sås och kokt potatis",
+     "name": "Stekt fisk med kall sås och kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125807315,
-       "meals_id": 715506343,
+       "id": 131001177,
+       "meals_id": 740013332,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -67,42 +54,54 @@
    ]
   },
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vi firar Nobel med stekt kyckling, klyftpotatis och bearnaisesås. Vi bjuder på dessert!",
+     "name": "Julbord",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 125807317,
-       "meals_id": 715506353,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
+     "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Save the planet",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Högsbosoppa med nybakat bröd och ost",
+     "name": "Lasagne",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125807322,
-       "meals_id": 715506366,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
+       "id": 131001179,
+       "meals_id": 740013353,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      },
+      {
+       "id": 131001180,
+       "meals_id": 740013353,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
       }
      ]
     }

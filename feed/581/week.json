@@ -6,23 +6,23 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttbullar, brunsås, kokt potatis, råkost/varma grönsaker",
+     "name": "Varmkorv, potatismos, senap, ketchup, råkost/varma grönsaker",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711754,
-       "meals_id": 715519778,
+       "id": 324508557,
+       "meals_id": 739991681,
        "name": "Mjölk"
       }
      ],
@@ -31,18 +31,23 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Risgrynsgröt, mjukt bröd, kokt skinka, råkost",
+     "name": "Blomkålssoppa, mjukt bröd, köttpålägg, råkost",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711755,
-       "meals_id": 715519779,
-       "name": "Mjölk"
+       "id": 324508558,
+       "meals_id": 739991682,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324508559,
+       "meals_id": 739991682,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
@@ -50,33 +55,18 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tortellini med ricotta, spenat och tomatsås, råkost/varma grönsaker",
+     "name": "Fiskgratäng, kokt potatis, råkost/varma grönsaker",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711756,
-       "meals_id": 715519780,
+       "id": 324508560,
+       "meals_id": 739991683,
        "name": "Mjölk"
-      },
-      {
-       "id": 305711757,
-       "meals_id": 715519780,
-       "name": "Vete"
-      },
-      {
-       "id": 305711758,
-       "meals_id": 715519780,
-       "name": "Ägg"
-      },
-      {
-       "id": 305711759,
-       "meals_id": 715519780,
-       "name": "Sojabönor"
       }
      ],
      "labels": []
@@ -84,17 +74,17 @@
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Laxsoppa med fänkål. mjukt bröd, pålägg, råkost",
+     "name": "Jullunch",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711760,
-       "meals_id": 715519781,
+       "id": 324508561,
+       "meals_id": 739991684,
        "name": "Mjölk"
       }
      ],
@@ -103,23 +93,18 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korv a lá forsell, havreris, råkost/varma grönsaker",
+     "name": "Chili con carne, havreris, nachochips, råkost/varma grönsaker",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711761,
-       "meals_id": 715519782,
+       "id": 324508562,
+       "meals_id": 739991685,
        "name": "Mjölk"
-      },
-      {
-       "id": 305711762,
-       "meals_id": 715519782,
-       "name": "Senap"
       }
      ],
      "labels": []

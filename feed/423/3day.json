@@ -5,83 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med italiensk sojafärssås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305699588,
-       "meals_id": 715504259,
-       "name": "Vete"
-      },
-      {
-       "id": 305699589,
-       "meals_id": 715504259,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305699590,
-       "meals_id": 715504259,
-       "name": "Senap"
-      },
-      {
-       "id": 305699591,
-       "meals_id": 715504259,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305699592,
-       "meals_id": 715504259,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pasta med ost- och skinksås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305699593,
-       "meals_id": 715504263,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305699594,
-       "meals_id": 715504263,
-       "name": "Vete"
-      },
-      {
-       "id": 305699595,
-       "meals_id": 715504263,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305699596,
-       "meals_id": 715504263,
-       "name": "Senap"
-      },
-      {
-       "id": 305699597,
-       "meals_id": 715504263,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -92,28 +19,28 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305699598,
-       "meals_id": 715504277,
+       "id": 324497946,
+       "meals_id": 739976680,
        "name": "Vete"
       },
       {
-       "id": 305699599,
-       "meals_id": 715504277,
+       "id": 324497947,
+       "meals_id": 739976680,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305699600,
-       "meals_id": 715504277,
+       "id": 324497948,
+       "meals_id": 739976680,
        "name": "Råg"
       },
       {
-       "id": 305699601,
-       "meals_id": 715504277,
+       "id": 324497949,
+       "meals_id": 739976680,
        "name": "Korn"
       },
       {
-       "id": 305699602,
-       "meals_id": 715504277,
+       "id": 324497950,
+       "meals_id": 739976680,
        "name": "Mjölk"
       }
      ],
@@ -124,20 +51,28 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305699603,
-       "meals_id": 715504278,
+       "id": 324497951,
+       "meals_id": 739976682,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

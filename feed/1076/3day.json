@@ -5,75 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med potatisgratäng och chilisky",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809265,
-       "meals_id": 715512189,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Kesobiffar, sås och potatisgratäng",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809266,
-       "meals_id": 715512191,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Kladdkaka med grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809267,
-       "meals_id": 715512195,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Nobelmiddag",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809268,
-       "meals_id": 715512197,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -85,8 +20,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809269,
-       "meals_id": 715512203,
+       "id": 131002928,
+       "meals_id": 740018731,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -99,8 +34,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809270,
-       "meals_id": 715512206,
+       "id": 131002929,
+       "meals_id": 740018732,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -113,8 +48,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809271,
-       "meals_id": 715512207,
+       "id": 131002930,
+       "meals_id": 740018733,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -127,8 +62,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809272,
-       "meals_id": 715512209,
+       "id": 131002931,
+       "meals_id": 740018736,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
@@ -136,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -150,8 +85,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809273,
-       "meals_id": 715512214,
+       "id": 131002932,
+       "meals_id": 740018739,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -164,8 +99,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809274,
-       "meals_id": 715512217,
+       "id": 131002933,
+       "meals_id": 740018740,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -178,11 +113,62 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809275,
-       "meals_id": 715512220,
+       "id": 131002934,
+       "meals_id": 740018741,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fetaost biffar med tomatsås och potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002935,
+       "meals_id": 740018746,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Lussekatter och pepparkaka",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002936,
+       "meals_id": 740018747,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Grönkål och skinkpaj med dressing",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002937,
+       "meals_id": 740018750,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
       }
      ]
     }

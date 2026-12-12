@@ -5,68 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kyckling tikka masala, bröd, ris",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 305656174,
-       "meals_id": 715448229,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305656175,
-       "meals_id": 715448229,
-       "name": "Selleri"
-      },
-      {
-       "id": 305656176,
-       "meals_id": 715448229,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Quorn- och grönsaksmasala, bröd, ris",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 305656177,
-       "meals_id": 715448232,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305656178,
-       "meals_id": 715448232,
-       "name": "Selleri"
-      },
-      {
-       "id": 305656179,
-       "meals_id": 715448232,
-       "name": "Ägg"
-      },
-      {
-       "id": 305656180,
-       "meals_id": 715448232,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -77,28 +19,28 @@
      "type": "Lunch 1",
      "allergens": [
       {
-       "id": 305656194,
-       "meals_id": 715448246,
+       "id": 324483303,
+       "meals_id": 739958060,
        "name": "Mjölk"
       },
       {
-       "id": 305656195,
-       "meals_id": 715448246,
+       "id": 324483304,
+       "meals_id": 739958060,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305656196,
-       "meals_id": 715448246,
+       "id": 324483305,
+       "meals_id": 739958060,
        "name": "Vete"
       },
       {
-       "id": 305656197,
-       "meals_id": 715448246,
+       "id": 324483306,
+       "meals_id": 739958060,
        "name": "Råg"
       },
       {
-       "id": 305656198,
-       "meals_id": 715448246,
+       "id": 324483307,
+       "meals_id": 739958060,
        "name": "Korn"
       }
      ],
@@ -109,40 +51,48 @@
      "type": "Lunch 2",
      "allergens": [
       {
-       "id": 305656199,
-       "meals_id": 715448248,
+       "id": 324483308,
+       "meals_id": 739958064,
        "name": "Mjölk"
       },
       {
-       "id": 305656200,
-       "meals_id": 715448248,
+       "id": 324483309,
+       "meals_id": 739958064,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305656201,
-       "meals_id": 715448248,
+       "id": 324483310,
+       "meals_id": 739958064,
        "name": "Vete"
       },
       {
-       "id": 305656202,
-       "meals_id": 715448248,
+       "id": 324483311,
+       "meals_id": 739958064,
        "name": "Råg"
       },
       {
-       "id": 305656203,
-       "meals_id": 715448248,
+       "id": 324483312,
+       "meals_id": 739958064,
        "name": "Korn"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

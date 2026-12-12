@@ -6,132 +6,175 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Potatisbullar med tillbehör",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503017,
+       "meals_id": 739986478,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503018,
+       "meals_id": 739986478,
+       "name": "Ägg"
+      },
+      {
+       "id": 324503019,
+       "meals_id": 739986478,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503020,
+       "meals_id": 739986479,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503021,
+       "meals_id": 739986479,
+       "name": "Ägg"
+      },
+      {
+       "id": 324503022,
+       "meals_id": 739986479,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Jullunch",
+     "name": "Köket väljer",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305705445,
-       "meals_id": 715514720,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305705446,
-       "meals_id": 715514720,
-       "name": "Selleri"
-      },
-      {
-       "id": 305705447,
-       "meals_id": 715514720,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305705448,
-       "meals_id": 715514720,
-       "name": "Vete"
-      },
-      {
-       "id": 305705449,
-       "meals_id": 715514720,
-       "name": "Senap"
-      },
-      {
-       "id": 305705450,
-       "meals_id": 715514720,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305705451,
-       "meals_id": 715514720,
-       "name": "Ägg"
-      }
-     ],
+     "allergens": [],
      "labels": []
     },
     {
-     "name": "Jullunch",
+     "name": "Köket väljer",
      "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305705452,
-       "meals_id": 715514721,
-       "name": "Fisk"
-      },
-      {
-       "id": 305705453,
-       "meals_id": 715514721,
-       "name": "Senap"
-      },
-      {
-       "id": 305705454,
-       "meals_id": 715514721,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305705455,
-       "meals_id": 715514721,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305705456,
-       "meals_id": 715514721,
-       "name": "Ägg"
-      },
-      {
-       "id": 305705457,
-       "meals_id": 715514721,
-       "name": "Vete"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskpanett med kall sås och kokt potatis",
+     "name": "Svartrotssoppa med mjukt bröd och pålägg",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305705458,
-       "meals_id": 715514727,
+       "id": 324503023,
+       "meals_id": 739986484,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503024,
+       "meals_id": 739986484,
        "name": "Vete"
       },
       {
-       "id": 305705459,
-       "meals_id": 715514727,
-       "name": "Fisk"
+       "id": 324503025,
+       "meals_id": 739986484,
+       "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305705460,
-       "meals_id": 715514727,
+       "id": 324503026,
+       "meals_id": 739986484,
+       "name": "Råg"
+      },
+      {
+       "id": 324503027,
+       "meals_id": 739986484,
+       "name": "Korn"
+      },
+      {
+       "id": 324503028,
+       "meals_id": 739986484,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Svartrotssoppa med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503029,
+       "meals_id": 739986486,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503030,
+       "meals_id": 739986486,
+       "name": "Vete"
+      },
+      {
+       "id": 324503031,
+       "meals_id": 739986486,
        "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324503032,
+       "meals_id": 739986486,
+       "name": "Råg"
+      },
+      {
+       "id": 324503033,
+       "meals_id": 739986486,
+       "name": "Korn"
+      },
+      {
+       "id": 324503034,
+       "meals_id": 739986486,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
@@ -139,100 +182,18 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Green nuggets med havreris och vitlöksdressing",
+     "name": "Majsbiff med sweetchilidressing och bulgur",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305705461,
-       "meals_id": 715514733,
-       "name": "Vete"
-      },
-      {
-       "id": 305705462,
-       "meals_id": 715514733,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305705463,
-       "meals_id": 715514733,
+       "id": 324503035,
+       "meals_id": 739986488,
        "name": "Havre"
-      },
-      {
-       "id": 305705464,
-       "meals_id": 715514733,
-       "name": "Råg"
-      },
-      {
-       "id": 305705465,
-       "meals_id": 715514733,
-       "name": "Korn"
-      },
-      {
-       "id": 305705466,
-       "meals_id": 715514733,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305705467,
-       "meals_id": 715514733,
-       "name": "Ägg"
-      },
-      {
-       "id": 305705468,
-       "meals_id": 715514733,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Green nuggets med havreris och vitlöksdressing",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305705469,
-       "meals_id": 715514734,
-       "name": "Vete"
-      },
-      {
-       "id": 305705470,
-       "meals_id": 715514734,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305705471,
-       "meals_id": 715514734,
-       "name": "Havre"
-      },
-      {
-       "id": 305705472,
-       "meals_id": 715514734,
-       "name": "Råg"
-      },
-      {
-       "id": 305705473,
-       "meals_id": 715514734,
-       "name": "Korn"
-      },
-      {
-       "id": 305705474,
-       "meals_id": 715514734,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305705475,
-       "meals_id": 715514734,
-       "name": "Ägg"
-      },
-      {
-       "id": 305705476,
-       "meals_id": 715514734,
-       "name": "Senap"
       }
      ],
      "labels": []

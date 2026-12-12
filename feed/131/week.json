@@ -6,18 +6,18 @@
  "organizationSlug": "sjobo",
  "county": "Skåne län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "spaghetti med krämig skinksås",
+     "name": "Spaghetti med köttfärssås",
      "type": "Lunch",
      "allergens": [],
      "labels": []
@@ -31,18 +31,18 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Panerad fisk med potatis och kall sås",
+     "name": "Kokt fisk med potatis och sås",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Kökets val",
+     "name": "Kökets gröna val",
      "type": "Alternativrätt ",
      "allergens": [],
      "labels": []
@@ -50,50 +50,38 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
+   "deviation": "Julbord",
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingsoppa, bröd, ost",
+     "name": "Drumsticks med ris och vitlök sås",
      "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets gröna val",
-     "type": "Alternativrätt ",
      "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": "Nobel",
-   "meals": [
-    {
-     "name": "Nobelmiddag Schnitzel med stekt potatis och bearnaise.",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets gröna val",
-     "type": "Alternativrätt ",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
-   "deviation": "Lucia",
+   "deviation": null,
    "meals": [
     {
-     "name": "Kökets val, Green nuggets med ugnspotatis och bearnaisesås",
+     "name": "Korv med bröd",
      "type": "Lunch",
      "allergens": [],
      "labels": []

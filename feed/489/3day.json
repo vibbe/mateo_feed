@@ -5,35 +5,50 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
+   "date": "2026-12-11",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Nobellunch",
+     "name": "Rester",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305702429,
-       "meals_id": 715510275,
-       "name": "Senap"
+       "id": 324500426,
+       "meals_id": 739982447,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324500427,
+       "meals_id": 739982447,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324500428,
+       "meals_id": 739982447,
+       "name": "Selleri"
       }
      ],
      "labels": []
     },
     {
-     "name": "Nobellunch",
+     "name": "Rester",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305702430,
-       "meals_id": 715510276,
-       "name": "Senap"
+       "id": 324500429,
+       "meals_id": 739982449,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324500430,
+       "meals_id": 739982449,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -43,56 +58,16 @@
    "missing": false
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Currygryta med stekt potatis",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305702431,
-       "meals_id": 715510281,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305702432,
-       "meals_id": 715510281,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305702433,
-       "meals_id": 715510281,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Citronkyckling med stekt potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305702434,
-       "meals_id": 715510283,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305702435,
-       "meals_id": 715510283,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
+   "meals": [],
    "relative": "today",
    "missing": false
   },
   {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

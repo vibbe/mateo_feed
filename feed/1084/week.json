@@ -6,24 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Husets goda lasagne",
+     "name": "Spagetti bolognese",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125806983,
-       "meals_id": 715505509,
+       "id": 131000881,
+       "meals_id": 740012507,
        "name": "Färs",
        "color": "deep-orange",
        "icon": "pot"
@@ -31,13 +31,13 @@
      ]
     },
     {
-     "name": "Matladans grekiska paj",
+     "name": "Tomatsås med pasta",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125806987,
-       "meals_id": 715505515,
+       "id": 131000884,
+       "meals_id": 740012513,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,12 +47,12 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kockens val (lovdag)",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -63,8 +63,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125806994,
-       "meals_id": 715505531,
+       "id": 131000889,
+       "meals_id": 740012531,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -74,59 +74,24 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskpudding med Skirat Smör",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806997,
-       "meals_id": 715505543,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Dubbelbakad potatis med vitlök och örter",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125806999,
-       "meals_id": 715505545,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Nobelmiddagen",
+     "name": "Julbord",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Husets soppa",
+     "name": "Kökets vegetariska",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125807002,
-       "meals_id": 715505560,
+       "id": 131000894,
+       "meals_id": 740012544,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -136,35 +101,54 @@
    ]
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Högsbosoppa med hembakt bröd",
+     "name": "Tomtegröt med ost -& skinkmacka",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 125807005,
-       "meals_id": 715505571,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
+     "labels": []
     },
     {
-     "name": "Husets soppa",
+     "name": "Kökets vegetariska",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125807007,
-       "meals_id": 715505574,
-       "name": "Soppa",
+       "id": 131000898,
+       "meals_id": 740012559,
+       "name": "Vegetariskt",
        "color": "green",
-       "icon": "soup"
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Save the planet",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131000903,
+       "meals_id": 740012572,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
       }
      ]
     }

@@ -6,24 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Husets goda lasagne",
+     "name": "Spagetti bolognese",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125807057,
-       "meals_id": 715505728,
+       "id": 131000946,
+       "meals_id": 740012730,
        "name": "Färs",
        "color": "deep-orange",
        "icon": "pot"
@@ -33,12 +33,12 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kockens val (lovdag)",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -46,33 +46,12 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskpudding med Skirat Smör",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125807067,
-       "meals_id": 715505754,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Nobelmiddagen",
+     "name": "Julbord",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -80,23 +59,28 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tomtegröt med ost -& skinkmacka",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Högsbosoppa med hembakt bröd",
+     "name": "Save the planet",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 125807075,
-       "meals_id": 715505777,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
+     "labels": []
     }
    ]
   }

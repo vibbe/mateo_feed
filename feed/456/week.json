@@ -6,64 +6,30 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk grekisk pytt i panna",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704768,
-       "meals_id": 715513883,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305704769,
-       "meals_id": 715513883,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305704770,
-       "meals_id": 715513883,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305704771,
-       "meals_id": 715513883,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingbiffar serveras med potatis och sås",
+     "name": "Rotfruktsmedaljong med lingonsylt",
      "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetariska biffar serveras med potatis och sås",
-     "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305704772,
-       "meals_id": 715513892,
-       "name": "Sojabönor"
+       "id": 324502447,
+       "meals_id": 739985499,
+       "name": "Selleri"
       }
      ],
      "labels": []
@@ -71,23 +37,28 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Asiatisk fisk med smak av mango serveras med ris",
+     "name": "Ugnspannkaka med bär",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305704773,
-       "meals_id": 715513900,
-       "name": "Fisk"
+       "id": 324502448,
+       "meals_id": 739985509,
+       "name": "Mjölk"
       },
       {
-       "id": 305704774,
-       "meals_id": 715513900,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 324502449,
+       "meals_id": 739985509,
+       "name": "Ägg"
+      },
+      {
+       "id": 324502450,
+       "meals_id": 739985509,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
@@ -95,26 +66,20 @@
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Risgrynsgröt serveras med, julskinka och tunnbröd",
+     "name": "Jul lunch",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704775,
-       "meals_id": 715513907,
-       "name": "Mjölk"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
@@ -123,8 +88,13 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305704776,
-       "meals_id": 715513914,
+       "id": 324502451,
+       "meals_id": 739985526,
+       "name": "Selleri"
+      },
+      {
+       "id": 324502452,
+       "meals_id": 739985526,
        "name": "Mjölk"
       }
      ],

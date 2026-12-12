@@ -5,47 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Färsbiff, vitlöksdressing och klyftpotatis alt bulgur. Chokladpudding med vispgrädde",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802056,
-       "meals_id": 715484048,
-       "name": "Nötkött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Grönsaksbiff, vitlöksdressing och klyftpotatis alt bulgur. Chokladpudding med vispad grädde",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125802057,
-       "meals_id": 715484052,
-       "name": "Vegetarisk",
-       "color": "teal",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -57,15 +20,15 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125802059,
-       "meals_id": 715484058,
+       "id": 130996348,
+       "meals_id": 739992797,
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"
       },
       {
-       "id": 125802060,
-       "meals_id": 715484058,
+       "id": 130996349,
+       "meals_id": 739992797,
        "name": "Fläsk",
        "color": "deep-orange",
        "icon": "pork"
@@ -78,8 +41,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125802061,
-       "meals_id": 715484060,
+       "id": 130996350,
+       "meals_id": 739992802,
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"
@@ -87,12 +50,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

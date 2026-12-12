@@ -5,55 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": "Nobeldagen",
-   "meals": [
-    {
-     "name": "Laxsoppa med fänkål. mjukt bröd, pålägg",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305711815,
-       "meals_id": 715519831,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Bakelse",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 305711816,
-       "meals_id": 715519832,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fläskytterfilégryta med svamp, potatisgratäng, varma grönsaker",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 305711817,
-       "meals_id": 715519833,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -64,13 +19,13 @@
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305711818,
-       "meals_id": 715519834,
+       "id": 324508601,
+       "meals_id": 739991720,
        "name": "Mjölk"
       },
       {
-       "id": 305711819,
-       "meals_id": 715519834,
+       "id": 324508602,
+       "meals_id": 739991720,
        "name": "Senap"
       }
      ],
@@ -81,8 +36,8 @@
      "type": "Dessert",
      "allergens": [
       {
-       "id": 305711820,
-       "meals_id": 715519835,
+       "id": 324508603,
+       "meals_id": 739991721,
        "name": "Mjölk"
       }
      ],
@@ -93,15 +48,15 @@
      "type": "Middag",
      "allergens": [
       {
-       "id": 305711821,
-       "meals_id": 715519836,
+       "id": 324508604,
+       "meals_id": 739991722,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -114,8 +69,8 @@
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305711822,
-       "meals_id": 715519837,
+       "id": 324508605,
+       "meals_id": 739991723,
        "name": "Mjölk"
       }
      ],
@@ -126,8 +81,8 @@
      "type": "Dessert",
      "allergens": [
       {
-       "id": 305711823,
-       "meals_id": 715519838,
+       "id": 324508606,
+       "meals_id": 739991724,
        "name": "Mjölk"
       }
      ],
@@ -138,8 +93,53 @@
      "type": "Middag",
      "allergens": [
       {
-       "id": 305711824,
-       "meals_id": 715519839,
+       "id": 324508607,
+       "meals_id": 739991725,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": "3 advent, Luciadagen",
+   "meals": [
+    {
+     "name": "Pannkaka, sylt, råkost",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324508608,
+       "meals_id": 739991726,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Saffransbulle, pepparkaka",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 324508609,
+       "meals_id": 739991727,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "*Ugnsbakad fläskkarré, sås, klyftpotatis, gelé, varma grönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324508610,
+       "meals_id": 739991728,
        "name": "Mjölk"
       }
      ],

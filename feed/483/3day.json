@@ -5,25 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Parisare med bröd och potatismos",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -34,45 +19,53 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711033,
-       "meals_id": 715519577,
+       "id": 324507901,
+       "meals_id": 739991464,
        "name": "Sojabönor"
       },
       {
-       "id": 305711034,
-       "meals_id": 715519577,
+       "id": 324507902,
+       "meals_id": 739991464,
        "name": "Ägg"
       },
       {
-       "id": 305711035,
-       "meals_id": 715519577,
+       "id": 324507903,
+       "meals_id": 739991464,
        "name": "Senap"
       },
       {
-       "id": 305711036,
-       "meals_id": 715519577,
+       "id": 324507904,
+       "meals_id": 739991464,
        "name": "Havre"
       },
       {
-       "id": 305711037,
-       "meals_id": 715519577,
+       "id": 324507905,
+       "meals_id": 739991464,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305711038,
-       "meals_id": 715519577,
+       "id": 324507906,
+       "meals_id": 739991464,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

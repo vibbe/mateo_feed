@@ -6,633 +6,11 @@
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
  "range": {
-  "from": "2026-12-04",
-  "to": "2026-12-13"
+  "from": "2026-12-11",
+  "to": "2026-12-20"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "carbonara serveras med pasta",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659175,
-       "meals_id": 715452309,
-       "name": "Vete"
-      },
-      {
-       "id": 305659176,
-       "meals_id": 715452309,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659177,
-       "meals_id": 715452309,
-       "name": "Havre"
-      },
-      {
-       "id": 305659178,
-       "meals_id": 715452309,
-       "name": "Råg"
-      },
-      {
-       "id": 305659179,
-       "meals_id": 715452309,
-       "name": "Korn"
-      },
-      {
-       "id": 305659180,
-       "meals_id": 715452309,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795012,
-       "meals_id": 715452309,
-       "name": "Fågel",
-       "color": "amber",
-       "icon": "chicken"
-      },
-      {
-       "id": 125795013,
-       "meals_id": 715452309,
-       "name": "Korv",
-       "color": "blue",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "ostsås med pasta",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659196,
-       "meals_id": 715452323,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659197,
-       "meals_id": 715452323,
-       "name": "Vete"
-      },
-      {
-       "id": 305659198,
-       "meals_id": 715452323,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659199,
-       "meals_id": 715452323,
-       "name": "Havre"
-      },
-      {
-       "id": 305659200,
-       "meals_id": 715452323,
-       "name": "Råg"
-      },
-      {
-       "id": 305659201,
-       "meals_id": 715452323,
-       "name": "Korn"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795016,
-       "meals_id": 715452323,
-       "name": "Korv",
-       "color": "blue",
-       "icon": null
-      },
-      {
-       "id": 125795017,
-       "meals_id": 715452323,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Kökets mellanmåls val",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305659202,
-       "meals_id": 715452329,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659203,
-       "meals_id": 715452329,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659204,
-       "meals_id": 715452329,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305659205,
-       "meals_id": 715452329,
-       "name": "Råg"
-      },
-      {
-       "id": 305659206,
-       "meals_id": 715452329,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795020,
-       "meals_id": 715452329,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-06",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Basilika- och parmesansås serveras med pasta",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659241,
-       "meals_id": 715452352,
-       "name": "Vete"
-      },
-      {
-       "id": 305659242,
-       "meals_id": 715452352,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659243,
-       "meals_id": 715452352,
-       "name": "Ägg"
-      },
-      {
-       "id": 305659244,
-       "meals_id": 715452352,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795027,
-       "meals_id": 715452352,
-       "name": "Pastasås/rätt",
-       "color": "deep-purple",
-       "icon": null
-      },
-      {
-       "id": 125795028,
-       "meals_id": 715452352,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Ratatouille serveras med pasta",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659253,
-       "meals_id": 715452359,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795031,
-       "meals_id": 715452359,
-       "name": "Pastasås/rätt",
-       "color": "deep-purple",
-       "icon": null
-      },
-      {
-       "id": 125795032,
-       "meals_id": 715452359,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Mjölk med smörgås och pålägg",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305659267,
-       "meals_id": 715452374,
-       "name": "Vete"
-      },
-      {
-       "id": 305659268,
-       "meals_id": 715452374,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659269,
-       "meals_id": 715452374,
-       "name": "Havre"
-      },
-      {
-       "id": 305659270,
-       "meals_id": 715452374,
-       "name": "Råg"
-      },
-      {
-       "id": 305659271,
-       "meals_id": 715452374,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795035,
-       "meals_id": 715452374,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med vitvinssås serveras med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659286,
-       "meals_id": 715452401,
-       "name": "Fisk"
-      },
-      {
-       "id": 305659287,
-       "meals_id": 715452401,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659288,
-       "meals_id": 715452401,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795042,
-       "meals_id": 715452401,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Blomkålsgratäng med dragon serveras med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659292,
-       "meals_id": 715452408,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659293,
-       "meals_id": 715452408,
-       "name": "Vete"
-      },
-      {
-       "id": 305659294,
-       "meals_id": 715452408,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795045,
-       "meals_id": 715452408,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Fil/yoghurt med flingor",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305659318,
-       "meals_id": 715452422,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659319,
-       "meals_id": 715452422,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659320,
-       "meals_id": 715452422,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305659321,
-       "meals_id": 715452422,
-       "name": "Råg"
-      },
-      {
-       "id": 305659322,
-       "meals_id": 715452422,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795047,
-       "meals_id": 715452422,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Broccolisoppa serveras med nybakat bröd",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659346,
-       "meals_id": 715452447,
-       "name": "Vete"
-      },
-      {
-       "id": 305659347,
-       "meals_id": 715452447,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659348,
-       "meals_id": 715452447,
-       "name": "Havre"
-      },
-      {
-       "id": 305659349,
-       "meals_id": 715452447,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305659350,
-       "meals_id": 715452447,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659351,
-       "meals_id": 715452447,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795057,
-       "meals_id": 715452447,
-       "name": "Soppa",
-       "color": "red",
-       "icon": "soup"
-      },
-      {
-       "id": 125795058,
-       "meals_id": 715452447,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Fisksoppa serveras med vitlöksaioli",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659362,
-       "meals_id": 715452461,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659363,
-       "meals_id": 715452461,
-       "name": "Selleri"
-      },
-      {
-       "id": 305659364,
-       "meals_id": 715452461,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659365,
-       "meals_id": 715452461,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795060,
-       "meals_id": 715452461,
-       "name": "Pastasås/rätt",
-       "color": "deep-purple",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Havregrynsgröt serveras med äppelmos och mjölk",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305659370,
-       "meals_id": 715452467,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305659371,
-       "meals_id": 715452467,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659372,
-       "meals_id": 715452467,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795062,
-       "meals_id": 715452467,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "NOBEL: Stekt kycklinglårfile med potatisgratäng och bearnaisesås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659386,
-       "meals_id": 715452491,
-       "name": "Selleri"
-      },
-      {
-       "id": 305659387,
-       "meals_id": 715452491,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305659388,
-       "meals_id": 715452491,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795067,
-       "meals_id": 715452491,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Quornfile med potatisgratäng och bearnaisesås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305659391,
-       "meals_id": 715452496,
-       "name": "Ägg"
-      },
-      {
-       "id": 305659392,
-       "meals_id": 715452496,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659393,
-       "meals_id": 715452496,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 305659394,
-       "meals_id": 715452496,
-       "name": "Vete"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795070,
-       "meals_id": 715452496,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Mjölk med smörgås och pålägg",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305659398,
-       "meals_id": 715452502,
-       "name": "Vete"
-      },
-      {
-       "id": 305659399,
-       "meals_id": 715452502,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305659400,
-       "meals_id": 715452502,
-       "name": "Havre"
-      },
-      {
-       "id": 305659401,
-       "meals_id": 715452502,
-       "name": "Råg"
-      },
-      {
-       "id": 305659402,
-       "meals_id": 715452502,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125795072,
-       "meals_id": 715452502,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -643,22 +21,22 @@
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305659412,
-       "meals_id": 715452517,
+       "id": 324485025,
+       "meals_id": 739960426,
        "name": "Mjölk"
       }
      ],
      "labels": [
       {
-       "id": 125795075,
-       "meals_id": 715452517,
+       "id": 130989483,
+       "meals_id": 739960426,
        "name": "Potatis",
        "color": "yellow",
        "icon": null
       },
       {
-       "id": 125795076,
-       "meals_id": 715452517,
+       "id": 130989484,
+       "meals_id": 739960426,
        "name": "Vegetarisk",
        "color": "green",
        "icon": "vegetarian"
@@ -666,19 +44,19 @@
      ]
     },
     {
-     "name": "Veg pyttipanna med rödbetor",
+     "name": "Vegetarisk couscouspytt",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305659416,
-       "meals_id": 715452522,
+       "id": 324485027,
+       "meals_id": 739960442,
        "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": [
       {
-       "id": 125795079,
-       "meals_id": 715452522,
+       "id": 130989485,
+       "meals_id": 739960442,
        "name": "Gris",
        "color": "pink",
        "icon": "pork"
@@ -690,35 +68,35 @@
      "type": "Mellanmål",
      "allergens": [
       {
-       "id": 305659421,
-       "meals_id": 715452527,
+       "id": 324485034,
+       "meals_id": 739960449,
        "name": "Mjölk"
       },
       {
-       "id": 305659422,
-       "meals_id": 715452527,
+       "id": 324485035,
+       "meals_id": 739960449,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305659423,
-       "meals_id": 715452527,
+       "id": 324485036,
+       "meals_id": 739960449,
        "name": "Sojabönor "
       },
       {
-       "id": 305659424,
-       "meals_id": 715452527,
+       "id": 324485037,
+       "meals_id": 739960449,
        "name": "Råg"
       },
       {
-       "id": 305659425,
-       "meals_id": 715452527,
+       "id": 324485038,
+       "meals_id": 739960449,
        "name": "Havre"
       }
      ],
      "labels": [
       {
-       "id": 125795082,
-       "meals_id": 715452527,
+       "id": 130989486,
+       "meals_id": 739960449,
        "name": "Mellanmål",
        "color": "green",
        "icon": null
@@ -735,6 +113,587 @@
   },
   {
    "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt serveras med vörtbröd och skinka",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485042,
+       "meals_id": 739960460,
+       "name": "Vete"
+      },
+      {
+       "id": 324485043,
+       "meals_id": 739960460,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485044,
+       "meals_id": 739960460,
+       "name": "Havre"
+      },
+      {
+       "id": 324485045,
+       "meals_id": 739960460,
+       "name": "Selleri"
+      },
+      {
+       "id": 324485046,
+       "meals_id": 739960460,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324485047,
+       "meals_id": 739960460,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989487,
+       "meals_id": 739960460,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130989488,
+       "meals_id": 739960460,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Grönsakssoppa",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485048,
+       "meals_id": 739960464,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324485049,
+       "meals_id": 739960464,
+       "name": "Fisk"
+      },
+      {
+       "id": 324485050,
+       "meals_id": 739960464,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mjölk med smörgås och pålägg",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324485051,
+       "meals_id": 739960470,
+       "name": "Vete"
+      },
+      {
+       "id": 324485052,
+       "meals_id": 739960470,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485053,
+       "meals_id": 739960470,
+       "name": "Havre"
+      },
+      {
+       "id": 324485054,
+       "meals_id": 739960470,
+       "name": "Råg"
+      },
+      {
+       "id": 324485055,
+       "meals_id": 739960470,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989489,
+       "meals_id": 739960470,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Våra egna köttbullar serveras med kokt potatis och rödbetssallad",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485062,
+       "meals_id": 739960487,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485063,
+       "meals_id": 739960487,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485064,
+       "meals_id": 739960487,
+       "name": "Senap"
+      },
+      {
+       "id": 324485065,
+       "meals_id": 739960487,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989490,
+       "meals_id": 739960487,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      },
+      {
+       "id": 130989491,
+       "meals_id": 739960487,
+       "name": "Nöt",
+       "color": "brown",
+       "icon": "meat"
+      },
+      {
+       "id": 130989492,
+       "meals_id": 739960487,
+       "name": "Prot.växlad",
+       "color": "deep-orange",
+       "icon": null
+      },
+      {
+       "id": 130989493,
+       "meals_id": 739960487,
+       "name": "Färs",
+       "color": "red",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk prinskorv servras med rostad potatis och rödbetssallad",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485066,
+       "meals_id": 739960489,
+       "name": "Selleri"
+      },
+      {
+       "id": 324485067,
+       "meals_id": 739960489,
+       "name": "Vete"
+      },
+      {
+       "id": 324485068,
+       "meals_id": 739960489,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485069,
+       "meals_id": 739960489,
+       "name": "Havre"
+      },
+      {
+       "id": 324485070,
+       "meals_id": 739960489,
+       "name": "Råg"
+      },
+      {
+       "id": 324485071,
+       "meals_id": 739960489,
+       "name": "Korn"
+      },
+      {
+       "id": 324485072,
+       "meals_id": 739960489,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485073,
+       "meals_id": 739960489,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989494,
+       "meals_id": 739960489,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Fil/yoghurt med flingor",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324485074,
+       "meals_id": 739960493,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485075,
+       "meals_id": 739960493,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485076,
+       "meals_id": 739960493,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324485077,
+       "meals_id": 739960493,
+       "name": "Råg"
+      },
+      {
+       "id": 324485078,
+       "meals_id": 739960493,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989495,
+       "meals_id": 739960493,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Prinskorv serveras med rostad potatis och rödbetssallad",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485092,
+       "meals_id": 739960510,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324485093,
+       "meals_id": 739960510,
+       "name": "Vete"
+      },
+      {
+       "id": 324485094,
+       "meals_id": 739960510,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989496,
+       "meals_id": 739960510,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk grillad korv serveras med rostad potatis och goda tillbehör",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485097,
+       "meals_id": 739960514,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324485098,
+       "meals_id": 739960514,
+       "name": "Selleri"
+      },
+      {
+       "id": 324485099,
+       "meals_id": 739960514,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324485100,
+       "meals_id": 739960514,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485101,
+       "meals_id": 739960514,
+       "name": "Senap"
+      },
+      {
+       "id": 324485102,
+       "meals_id": 739960514,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989497,
+       "meals_id": 739960514,
+       "name": "Potatis",
+       "color": "yellow",
+       "icon": null
+      },
+      {
+       "id": 130989498,
+       "meals_id": 739960514,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 130989499,
+       "meals_id": 739960514,
+       "name": "Korv",
+       "color": "blue",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Havregrynsgröt serveras med äppelmos och mjölk",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324485104,
+       "meals_id": 739960523,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485105,
+       "meals_id": 739960523,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485106,
+       "meals_id": 739960523,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989500,
+       "meals_id": 739960523,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485114,
+       "meals_id": 739960535,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485115,
+       "meals_id": 739960535,
+       "name": "Selleri"
+      },
+      {
+       "id": 324485116,
+       "meals_id": 739960535,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485117,
+       "meals_id": 739960535,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989501,
+       "meals_id": 739960535,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mjölk med smörgås och pålägg",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324485123,
+       "meals_id": 739960542,
+       "name": "Vete"
+      },
+      {
+       "id": 324485124,
+       "meals_id": 739960542,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485125,
+       "meals_id": 739960542,
+       "name": "Havre"
+      },
+      {
+       "id": 324485126,
+       "meals_id": 739960542,
+       "name": "Råg"
+      },
+      {
+       "id": 324485127,
+       "meals_id": 739960542,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989502,
+       "meals_id": 739960542,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324485132,
+       "meals_id": 739960556,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485133,
+       "meals_id": 739960556,
+       "name": "Selleri"
+      },
+      {
+       "id": 324485134,
+       "meals_id": 739960556,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485135,
+       "meals_id": 739960556,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989503,
+       "meals_id": 739960556,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Kökets mellanmåls val",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324485140,
+       "meals_id": 739960561,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485141,
+       "meals_id": 739960561,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485142,
+       "meals_id": 739960561,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324485143,
+       "meals_id": 739960561,
+       "name": "Råg"
+      },
+      {
+       "id": 324485144,
+       "meals_id": 739960561,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989504,
+       "meals_id": 739960561,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

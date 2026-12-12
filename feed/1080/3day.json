@@ -5,75 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Helstekt kotlett med potatisgratäng",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809490,
-       "meals_id": 715512965,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "kockens val",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809491,
-       "meals_id": 715512968,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Pannkaka med sylt och grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809492,
-       "meals_id": 715512970,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Bakad potatis med skinkröra",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809493,
-       "meals_id": 715512972,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -85,8 +20,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809494,
-       "meals_id": 715512980,
+       "id": 131003144,
+       "meals_id": 740019493,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
@@ -105,8 +40,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809495,
-       "meals_id": 715512984,
+       "id": 131003145,
+       "meals_id": 740019499,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -119,8 +54,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809496,
-       "meals_id": 715512986,
+       "id": 131003146,
+       "meals_id": 740019500,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
@@ -128,7 +63,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -142,8 +77,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809497,
-       "meals_id": 715512995,
+       "id": 131003147,
+       "meals_id": 740019505,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -156,8 +91,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809498,
-       "meals_id": 715512998,
+       "id": 131003148,
+       "meals_id": 740019506,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -170,8 +105,59 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125809499,
-       "meals_id": 715512999,
+       "id": 131003149,
+       "meals_id": 740019507,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Baconlindad köttfärslimpa med persiljesås & kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003150,
+       "meals_id": 740019514,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Fruktkompott med vaniljglass",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003151,
+       "meals_id": 740019515,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Tacopaj med kall sås",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003152,
+       "meals_id": 740019516,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"

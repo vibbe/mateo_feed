@@ -6,24 +6,24 @@
  "organizationSlug": "kavlinge-utbildning",
  "county": "Skåne län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korv Stroganoff serveras med ris/havreris",
+     "name": "Carbonara med skinka serveras med pasta",
      "type": "Meny 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Veggi stroganoff serveras med couscous",
+     "name": "Ostsås med broccoli och bönor serveras med pasta",
      "type": "Meny 2",
      "allergens": [],
      "labels": []
@@ -31,18 +31,18 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Guldlax serveras med dillsås och potatis",
+     "name": "Ljungens krispiga fisk serveras med potatis & kall sås",
      "type": "Meny 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Morotsboll serveras med dillsås och potatis",
+     "name": "Ugnsbakad potatis med krämig grönsaksröra",
      "type": "Meny 2",
      "allergens": [],
      "labels": []
@@ -50,56 +50,62 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Hedvigsoppa serveras med hembakat bröd och färskost",
+     "name": "Jullunch",
      "type": "Meny 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Morotssoppa",
+     "name": "Vegetarisk Jullunch",
      "type": "Meny 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Janssons frestelse",
+     "type": "Meny 3",
      "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
-   "deviation": "NOBEL",
-   "meals": [
-    {
-     "name": "Stekt kyckling serveras med Potatisgratäng, rödvinssky & varma grönsaker",
-     "type": "Meny 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Stekt quornfilé serveras med potatisgratäng, rödvinssky & varma grönsaker",
-     "type": "Meny 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Choladas gryta serveras med havreris",
+     "name": "Kökets val",
      "type": "Meny 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Pastasås Verona serveras med pasta",
+     "name": "Husets vegetariska",
+     "type": "Meny 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": "TERMINAVSLUTNING",
+   "meals": [
+    {
+     "name": "Risgrynsgröt serveras med kökets tillbehör",
+     "type": "Meny 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Grönsakssoppa, hembakat bröd och färskost",
      "type": "Meny 2",
      "allergens": [],
      "labels": []

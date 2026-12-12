@@ -6,129 +6,142 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttkorv serveras med senapstuvad potatis",
+     "name": "Curry kyckling serveras med ris",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125809190,
-       "meals_id": 715511920,
+       "id": 131002874,
+       "meals_id": 740018542,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Gratinerad falukorv serveras med potatismos",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002875,
+       "meals_id": 740018543,
        "name": "Korv",
        "color": "pink",
        "icon": null
       }
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fläsk med lösås och kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
     },
     {
-     "name": "Stekt strömming med potatismos",
+     "name": "Pannbiff serveras med gräddsås och kokt potatis",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125809191,
-       "meals_id": 715511922,
+       "id": 131002876,
+       "meals_id": 740018547,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Örtbakad fisk serveras med vitvinssås och kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002877,
+       "meals_id": 740018549,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
       }
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Dillkött serveras med kokt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125809192,
-       "meals_id": 715511930,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
     },
     {
-     "name": "Pytt i panna med stekt ägg",
+     "name": "Lasagne",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125809193,
-       "meals_id": 715511933,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord Kall-& Varmtallrik. 180kr/ 240kr båda tallrikarna",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
+       "id": 131002878,
+       "meals_id": 740018550,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      },
       {
-       "id": 125809194,
-       "meals_id": 715511940,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
+       "id": 131002879,
+       "meals_id": 740018550,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ärtsoppa med fläsk serveras med pannkaka, sylt och grädde",
+     "name": "Pepparrotskött på fläskköttt serveras med kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125809195,
-       "meals_id": 715511948,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
+       "id": 131002880,
+       "meals_id": 740018552,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
     },
     {
-     "name": "Fläskköttsgryta serveras med kokt potatis",
+     "name": "Pasta Carbonara",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125809196,
-       "meals_id": 715511950,
+       "id": 131002881,
+       "meals_id": 740018553,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
@@ -138,35 +151,35 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Helstekt fläskytter med champinjonsås och klyftpotatis",
+     "name": "Chili con carne serveras med ris",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125809197,
-       "meals_id": 715511958,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
+       "id": 131002882,
+       "meals_id": 740018560,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
       }
      ]
     },
     {
-     "name": "Stekt kyckling serveras med choronsås och klyftpotatis",
+     "name": "Havets Wallenbergare serveras med potatismos",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125809198,
-       "meals_id": 715511960,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
+       "id": 131002883,
+       "meals_id": 740018563,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
       }
      ]
     }

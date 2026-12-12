@@ -6,102 +6,27 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tacogratäng.",
+     "name": "Köttfärssås serveras med pasta",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125805445,
-       "meals_id": 715499264,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Pyttipanna",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125805448,
-       "meals_id": 715499269,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kockens val (lovdag)",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med dillslungad potatis.",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Omelett.",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125805460,
-       "meals_id": 715499323,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med klyftpotatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125805465,
-       "meals_id": 715499346,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
+       "id": 130999438,
+       "meals_id": 740006352,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     },
@@ -111,8 +36,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125805468,
-       "meals_id": 715499354,
+       "id": 130999440,
+       "meals_id": 740006356,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -122,37 +47,126 @@
    ]
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatis och purjolökssoppa med nybakat bröd och tillbehör.",
+     "name": "Stekt fisk serveras med kall sås och potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125805475,
-       "meals_id": 715499378,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
+       "id": 130999443,
+       "meals_id": 740006367,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
       }
      ]
     },
     {
-     "name": "Kökets soppa.",
+     "name": "Kökets vegetariska",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 125805477,
-       "meals_id": 715499388,
+       "id": 130999444,
+       "meals_id": 740006371,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
       }
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130999446,
+       "meals_id": 740006383,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skinksås med Pasta",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130999447,
+       "meals_id": 740006392,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130999449,
+       "meals_id": 740006398,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med skinksmörgås",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130999452,
+       "meals_id": 740006411,
+       "name": "Mellanmål",
+       "color": "deep-orange",
+       "icon": "bread"
+      }
+     ]
+    },
+    {
+     "name": "Save the planet",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": []
     }
    ]
   }

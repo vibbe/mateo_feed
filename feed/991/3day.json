@@ -5,68 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Färsbiff med vitlöksdressing, ugnspotatis och grönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803392,
-       "meals_id": 715490341,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      },
-      {
-       "id": 125803393,
-       "meals_id": 715490341,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Kycklinggrillkorv med potatismos, gurkmajonnäs och grönsaker",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803397,
-       "meals_id": 715490344,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Chokladpudding med vispgrädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803398,
-       "meals_id": 715490347,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -78,15 +20,15 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125803404,
-       "meals_id": 715490356,
+       "id": 130997793,
+       "meals_id": 739999801,
        "name": "Fläsk",
        "color": "deep-orange",
        "icon": "pork"
       },
       {
-       "id": 125803405,
-       "meals_id": 715490356,
+       "id": 130997794,
+       "meals_id": 739999801,
        "name": "Köttfärs ",
        "color": "red",
        "icon": "meat"
@@ -99,8 +41,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125803406,
-       "meals_id": 715490359,
+       "id": 130997795,
+       "meals_id": 739999805,
        "name": "Kyckling",
        "color": "yellow",
        "icon": "chicken"
@@ -114,7 +56,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -128,8 +70,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125803411,
-       "meals_id": 715490371,
+       "id": 130997802,
+       "meals_id": 739999819,
        "name": "Köttfärs ",
        "color": "red",
        "icon": "meat"
@@ -142,8 +84,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125803412,
-       "meals_id": 715490374,
+       "id": 130997806,
+       "meals_id": 739999823,
        "name": "Kyckling",
        "color": "yellow",
        "icon": "chicken"
@@ -156,8 +98,66 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125803416,
-       "meals_id": 715490377,
+       "id": 130997810,
+       "meals_id": 739999830,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lutfisk med vitsås, kokt potatis och ärtor",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997814,
+       "meals_id": 739999843,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Risgrynsgröt och julskinka",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997818,
+       "meals_id": 739999850,
+       "name": "Vegetarisk",
+       "color": "teal",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 130997819,
+       "meals_id": 739999850,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Saffransruta",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997820,
+       "meals_id": 739999855,
        "name": "Dessert & fikabröd",
        "color": "deep-orange",
        "icon": "dessert"

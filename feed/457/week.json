@@ -6,107 +6,65 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tortellini med tomatsås",
+     "name": "Köttbullar med kokt potatis med gräddsås",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704808,
-       "meals_id": 715514040,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305704809,
-       "meals_id": 715514040,
-       "name": "Vete"
-      },
-      {
-       "id": 305704810,
-       "meals_id": 715514040,
-       "name": "Ägg"
-      },
-      {
-       "id": 305704811,
-       "meals_id": 715514040,
-       "name": "Sojabönor"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kikärtsgryta med indiska smaker och bulgur",
+     "name": "Kyckling prinskorv med husets mos och ketchup",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305704812,
-       "meals_id": 715514047,
-       "name": "Selleri"
-      },
-      {
-       "id": 305704813,
-       "meals_id": 715514047,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305704814,
-       "meals_id": 715514047,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Havets lasagne med lax",
+     "name": "Fiskbullar i sås med kokt potatis",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305704815,
-       "meals_id": 715514054,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305704816,
-       "meals_id": 715514054,
-       "name": "Senap"
-      },
-      {
-       "id": 305704817,
-       "meals_id": 715514054,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305704818,
-       "meals_id": 715514054,
+       "id": 324502486,
+       "meals_id": 739985685,
        "name": "Fisk"
       },
       {
-       "id": 305704819,
-       "meals_id": 715514054,
+       "id": 324502487,
+       "meals_id": 739985685,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324502488,
+       "meals_id": 739985685,
        "name": "Mjölk"
+      },
+      {
+       "id": 324502489,
+       "meals_id": 739985685,
+       "name": "Vete"
       }
      ],
      "labels": []
@@ -114,22 +72,17 @@
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Blomkålssoppa med hem bakat bröd pasta och pålägg",
+     "name": "spenatsoppa med ägghalvor vörtbröd och julskinka",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305704820,
-       "meals_id": 715514061,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305704821,
-       "meals_id": 715514061,
+       "id": 324502490,
+       "meals_id": 739985689,
        "name": "Mjölk"
       }
      ],
@@ -138,14 +91,30 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pytt i panna Serveras med ketchup",
+     "name": "Saffrans Pannkaka med hallon och grädde",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 324502491,
+       "meals_id": 739985697,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502492,
+       "meals_id": 739985697,
+       "name": "Ägg"
+      },
+      {
+       "id": 324502493,
+       "meals_id": 739985697,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     }
    ]

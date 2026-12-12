@@ -5,43 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sunny soup",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305711250,
-       "meals_id": 715519629,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Sunny soup",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305711251,
-       "meals_id": 715519630,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -52,13 +19,13 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305711252,
-       "meals_id": 715519631,
+       "id": 324508097,
+       "meals_id": 739991542,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305711253,
-       "meals_id": 715519631,
+       "id": 324508098,
+       "meals_id": 739991542,
        "name": "Mjölk"
       }
      ],
@@ -69,25 +36,33 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305711254,
-       "meals_id": 715519632,
+       "id": 324508099,
+       "meals_id": 739991543,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305711255,
-       "meals_id": 715519632,
+       "id": 324508100,
+       "meals_id": 739991543,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

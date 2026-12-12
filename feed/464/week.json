@@ -6,24 +6,49 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Planeringsdag",
+     "name": "Potatisbullar med tillbehör",
      "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vego snitzel med kokt potatis",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Lax, sill och kokt potatis",
+     "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305705598,
-       "meals_id": 715514919,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 324503123,
+       "meals_id": 739986646,
+       "name": "Fisk"
       }
      ],
      "labels": []
@@ -31,28 +56,66 @@
    ]
   },
   {
-   "date": "2026-12-08",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Risgrynsgröt med kanel, skinka & tunnbröd",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503124,
+       "meals_id": 739986650,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503125,
+       "meals_id": 739986654,
+       "name": "Fisk"
+      },
+      {
+       "id": 324503126,
+       "meals_id": 739986654,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   }
  ]
 }

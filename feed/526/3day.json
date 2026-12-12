@@ -5,34 +5,49 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
+   "date": "2026-12-11",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vårrulle sötsursås jasminris",
+     "name": "Cajungryta kokt potatis",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305701733,
-       "meals_id": 715509347,
+       "id": 324499860,
+       "meals_id": 739981659,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324499861,
+       "meals_id": 739981659,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324499862,
+       "meals_id": 739981659,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
     },
     {
-     "name": "Kycklingnuggets sötsursås jasminris",
+     "name": "Kalops kokt potatis rödbetor",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305701734,
-       "meals_id": 715509352,
+       "id": 324499863,
+       "meals_id": 739981660,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324499864,
+       "meals_id": 739981660,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
@@ -49,62 +64,16 @@
    "missing": false
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Cajungryta kokt potatis",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305701735,
-       "meals_id": 715509362,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305701736,
-       "meals_id": 715509362,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305701737,
-       "meals_id": 715509362,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kalops kokt potatis rödbetor",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305701738,
-       "meals_id": 715509366,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305701739,
-       "meals_id": 715509366,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffe",
-     "type": "Sallad",
-     "allergens": [],
-     "labels": []
-    }
-   ],
+   "meals": [],
    "relative": "today",
    "missing": false
   },
   {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

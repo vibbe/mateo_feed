@@ -5,47 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Grillad kyckling serveras med bearnaise och rostad potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125808245,
-       "meals_id": 715508954,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Krämig ost- och broccolipaj",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125808246,
-       "meals_id": 715508955,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -57,8 +20,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125808249,
-       "meals_id": 715508964,
+       "id": 131002086,
+       "meals_id": 740015766,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -71,8 +34,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 125808250,
-       "meals_id": 715508965,
+       "id": 131002087,
+       "meals_id": 740015767,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -80,12 +43,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

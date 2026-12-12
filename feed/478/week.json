@@ -6,41 +6,29 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "vegetarisk sås makaroner",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305707398,
-       "meals_id": 715516564,
-       "name": "Selleri"
-      },
-      {
-       "id": 305707399,
-       "meals_id": 715516564,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "ost och skinksås pasta",
+     "name": "Ravioli tomatsås",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305707400,
-       "meals_id": 715516566,
-       "name": "Mjölk"
+       "id": 324504733,
+       "meals_id": 739988209,
+       "name": "Vete"
+      },
+      {
+       "id": 324504734,
+       "meals_id": 739988209,
+       "name": "Selleri"
       }
      ],
      "labels": []
@@ -48,28 +36,28 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fisk bullar med dill sås och kokt potatis",
+     "name": "Fisk torsk sprödbakad dressing kokt potatis",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305707401,
-       "meals_id": 715516570,
-       "name": "Mjölk"
+       "id": 324504735,
+       "meals_id": 739988213,
+       "name": "Vete"
       },
       {
-       "id": 305707402,
-       "meals_id": 715516570,
+       "id": 324504736,
+       "meals_id": 739988213,
        "name": "Fisk"
       },
       {
-       "id": 305707403,
-       "meals_id": 715516570,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 324504737,
+       "meals_id": 739988213,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
@@ -77,69 +65,63 @@
    ]
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Rotsak soppa hembakt bröd pålägg kokt ägg halva",
+     "name": "JUL LUNCH",
      "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305707404,
-       "meals_id": 715516573,
-       "name": "Selleri"
-      },
-      {
-       "id": 305707405,
-       "meals_id": 715516573,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305707406,
-       "meals_id": 715516573,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "vegetarisk kebab med klyftpotatis och bearnessås",
+     "name": "Vegetarisk LASAGNE",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305707407,
-       "meals_id": 715516577,
+       "id": 324504738,
+       "meals_id": 739988223,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324504739,
+       "meals_id": 739988223,
        "name": "Vete"
       },
       {
-       "id": 305707408,
-       "meals_id": 715516577,
-       "name": "Havre"
+       "id": 324504740,
+       "meals_id": 739988223,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324504741,
+       "meals_id": 739988223,
+       "name": "Senap"
+      },
+      {
+       "id": 324504742,
+       "meals_id": 739988223,
+       "name": "Mjölk"
       }
      ],
      "labels": []
     },
     {
-     "name": "Kyckling kebab med klyftpotatis och bearnessås",
+     "name": "LASAGNE",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305707409,
-       "meals_id": 715516580,
-       "name": "Vete"
-      },
-      {
-       "id": 305707410,
-       "meals_id": 715516580,
-       "name": "Spannmål som innehåller gluten"
+       "id": 324504743,
+       "meals_id": 739988224,
+       "name": "Selleri"
       }
      ],
      "labels": []
@@ -147,40 +129,30 @@
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Chili sin carne med ris",
+     "name": "Vegetarisk gryta med ris",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305707411,
-       "meals_id": 715516586,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305707412,
-       "meals_id": 715516586,
-       "name": "Spannmål som innehåller gluten"
+       "id": 324504744,
+       "meals_id": 739988228,
+       "name": "Mjölk"
       }
      ],
      "labels": []
     },
     {
-     "name": "Chili can carne med ris",
+     "name": "Kyckling gryta med ris",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305707413,
-       "meals_id": 715516587,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305707414,
-       "meals_id": 715516587,
-       "name": "Sojabönor"
+       "id": 324504745,
+       "meals_id": 739988230,
+       "name": "Mjölk"
       }
      ],
      "labels": []

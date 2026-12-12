@@ -5,49 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "NOBEL: Stekt kycklinglårfile med potatisgratäng och bearnaisesås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305664355,
-       "meals_id": 715457905,
-       "name": "Selleri"
-      },
-      {
-       "id": 305664356,
-       "meals_id": 715457905,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305664357,
-       "meals_id": 715457905,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125796273,
-       "meals_id": 715457905,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -58,22 +19,22 @@
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305664383,
-       "meals_id": 715457917,
+       "id": 324490346,
+       "meals_id": 739966592,
        "name": "Mjölk"
       }
      ],
      "labels": [
       {
-       "id": 125796278,
-       "meals_id": 715457917,
+       "id": 130990870,
+       "meals_id": 739966592,
        "name": "Potatis",
        "color": "yellow",
        "icon": null
       },
       {
-       "id": 125796279,
-       "meals_id": 715457917,
+       "id": 130990871,
+       "meals_id": 739966592,
        "name": "Vegetarisk",
        "color": "green",
        "icon": "vegetarian"
@@ -81,12 +42,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

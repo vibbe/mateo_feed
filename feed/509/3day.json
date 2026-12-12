@@ -5,83 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kebabtallrik",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305708613,
-       "meals_id": 715517855,
-       "name": "Vete"
-      },
-      {
-       "id": 305708614,
-       "meals_id": 715517855,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305708615,
-       "meals_id": 715517855,
-       "name": "Senap"
-      },
-      {
-       "id": 305708616,
-       "meals_id": 715517855,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305708617,
-       "meals_id": 715517855,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kebabtallrik",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305708618,
-       "meals_id": 715517856,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305708619,
-       "meals_id": 715517856,
-       "name": "Vete"
-      },
-      {
-       "id": 305708620,
-       "meals_id": 715517856,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305708621,
-       "meals_id": 715517856,
-       "name": "Senap"
-      },
-      {
-       "id": 305708622,
-       "meals_id": 715517856,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -92,18 +19,18 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305708623,
-       "meals_id": 715517862,
+       "id": 324505684,
+       "meals_id": 739989245,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305708624,
-       "meals_id": 715517862,
+       "id": 324505685,
+       "meals_id": 739989245,
        "name": "Mjölk"
       },
       {
-       "id": 305708625,
-       "meals_id": 715517862,
+       "id": 324505686,
+       "meals_id": 739989245,
        "name": "Selleri"
       }
      ],
@@ -114,25 +41,33 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305708626,
-       "meals_id": 715517863,
+       "id": 324505687,
+       "meals_id": 739989248,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305708627,
-       "meals_id": 715517863,
+       "id": 324505688,
+       "meals_id": 739989248,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

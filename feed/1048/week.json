@@ -6,39 +6,60 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pasta med köttfärssås",
+     "name": "Mustig köttfärssoppa med bröd",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125803982,
-       "meals_id": 715493042,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
+       "id": 130997736,
+       "meals_id": 739999633,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
-   "deviation": "LOVDAG. Inga utskick.",
+   "deviation": null,
    "meals": [
     {
-     "name": "Kockens val (lovdag)",
+     "name": "Currykryddad korvgryta med ris",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997737,
+       "meals_id": 739999645,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": "Julbordsservering",
+   "meals": [
+    {
+     "name": "Julbord",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -46,63 +67,42 @@
    ]
   },
   {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskgryta med tomat och kokt potatis",
+     "name": "Pasta med carbonarasås",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125803986,
-       "meals_id": 715493068,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
+       "id": 130997749,
+       "meals_id": 739999668,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": "Nobeldagen. Ni ordnar dessert",
-   "meals": [
-    {
-     "name": "Stekt kyckling med klyftpotatis och varm sås",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803989,
-       "meals_id": 715493083,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Högsbosoppa med husets bröd",
+     "name": "Husets soppa och tomtegröt",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125803995,
-       "meals_id": 715493096,
-       "name": "Soppa",
+       "id": 130997754,
+       "meals_id": 739999680,
+       "name": "Vegetariskt",
        "color": "green",
-       "icon": "soup"
+       "icon": "vegetarian"
       }
      ]
     }

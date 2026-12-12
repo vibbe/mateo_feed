@@ -6,39 +6,60 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Thaigryta med kyckling och ris",
+     "name": "Köttfärssås , pasta",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125805797,
-       "meals_id": 715501422,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
+       "id": 130999811,
+       "meals_id": 740008505,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kockens val (lovdag)",
+     "name": "Spenatsoppa , hembakat bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130999813,
+       "meals_id": 740008517,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -46,18 +67,18 @@
    ]
   },
   {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskgratäng med vitvin och dill, potatis",
+     "name": "Stekt fisk, kall sås, potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 125805802,
-       "meals_id": 715501456,
+       "id": 130999821,
+       "meals_id": 740008544,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -67,44 +88,15 @@
    ]
   },
   {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling, klyftpotatis, gräddsås och gele. dessert kökets pannacotta",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125805804,
-       "meals_id": 715501477,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Högsbosoppa med hembakat bröd",
+     "name": "Save the planet",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 125805807,
-       "meals_id": 715501500,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
+     "labels": []
     }
    ]
   }

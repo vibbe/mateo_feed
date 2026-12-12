@@ -5,71 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Broccolisoppa med mjukt bröd och pålägg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305704886,
-       "meals_id": 715514182,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305704887,
-       "meals_id": 715514182,
-       "name": "Senap"
-      },
-      {
-       "id": 305704888,
-       "meals_id": 715514182,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305704889,
-       "meals_id": 715514182,
-       "name": "Selleri"
-      },
-      {
-       "id": 305704890,
-       "meals_id": 715514182,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305704891,
-       "meals_id": 715514182,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305704892,
-       "meals_id": 715514182,
-       "name": "Vete"
-      },
-      {
-       "id": 305704893,
-       "meals_id": 715514182,
-       "name": "Råg"
-      },
-      {
-       "id": 305704894,
-       "meals_id": 715514182,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -80,35 +19,43 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305704895,
-       "meals_id": 715514185,
+       "id": 324502538,
+       "meals_id": 739985768,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305704896,
-       "meals_id": 715514185,
+       "id": 324502539,
+       "meals_id": 739985768,
        "name": "Mjölk"
       },
       {
-       "id": 305704897,
-       "meals_id": 715514185,
+       "id": 324502540,
+       "meals_id": 739985768,
        "name": "Ägg"
       },
       {
-       "id": 305704898,
-       "meals_id": 715514185,
+       "id": 324502541,
+       "meals_id": 739985768,
        "name": "Senap"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

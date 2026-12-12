@@ -5,89 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling serveras med gräddsky, gelé och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 305657956,
-       "meals_id": 715450190,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305657957,
-       "meals_id": 715450190,
-       "name": "Laktos"
-      },
-      {
-       "id": 305657958,
-       "meals_id": 715450190,
-       "name": "Senap"
-      },
-      {
-       "id": 305657959,
-       "meals_id": 715450190,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305657960,
-       "meals_id": 715450190,
-       "name": "Selleri"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794651,
-       "meals_id": 715450190,
-       "name": "Fågel",
-       "color": "amber",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Varm choklad med smörgås (mellanmål)",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 305657974,
-       "meals_id": 715450198,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305657975,
-       "meals_id": 715450198,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305657976,
-       "meals_id": 715450198,
-       "name": "Råg"
-      }
-     ],
-     "labels": [
-      {
-       "id": 125794653,
-       "meals_id": 715450198,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -98,15 +19,15 @@
      "type": "Lunch",
      "allergens": [
       {
-       "id": 305657991,
-       "meals_id": 715450225,
+       "id": 324483939,
+       "meals_id": 739958686,
        "name": "Mjölk"
       }
      ],
      "labels": [
       {
-       "id": 125794658,
-       "meals_id": 715450225,
+       "id": 130989157,
+       "meals_id": 739958686,
        "name": "Gris",
        "color": "pink",
        "icon": "pork"
@@ -118,35 +39,35 @@
      "type": "Mellanmål",
      "allergens": [
       {
-       "id": 305658006,
-       "meals_id": 715450236,
+       "id": 324483940,
+       "meals_id": 739958699,
        "name": "Mjölk"
       },
       {
-       "id": 305658007,
-       "meals_id": 715450236,
+       "id": 324483941,
+       "meals_id": 739958699,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 305658008,
-       "meals_id": 715450236,
+       "id": 324483942,
+       "meals_id": 739958699,
        "name": "Sojabönor "
       },
       {
-       "id": 305658009,
-       "meals_id": 715450236,
+       "id": 324483943,
+       "meals_id": 739958699,
        "name": "Råg"
       },
       {
-       "id": 305658010,
-       "meals_id": 715450236,
+       "id": 324483944,
+       "meals_id": 739958699,
        "name": "Havre"
       }
      ],
      "labels": [
       {
-       "id": 125794662,
-       "meals_id": 715450236,
+       "id": 130989158,
+       "meals_id": 739958699,
        "name": "Mellanmål",
        "color": "green",
        "icon": null
@@ -154,12 +75,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

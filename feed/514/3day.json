@@ -5,68 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Minestronesoppa med sojafärs",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305709156,
-       "meals_id": 715518361,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 305709157,
-       "meals_id": 715518361,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kejsarens soppa med pålägg och hembakt bröd",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 305709158,
-       "meals_id": 715518362,
-       "name": "Vete"
-      },
-      {
-       "id": 305709159,
-       "meals_id": 715518362,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305709160,
-       "meals_id": 715518362,
-       "name": "Råg"
-      },
-      {
-       "id": 305709161,
-       "meals_id": 715518362,
-       "name": "Korn"
-      },
-      {
-       "id": 305709162,
-       "meals_id": 715518362,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -77,8 +19,8 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305709163,
-       "meals_id": 715518367,
+       "id": 324506157,
+       "meals_id": 739989722,
        "name": "Selleri"
       }
      ],
@@ -91,12 +33,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

@@ -5,55 +5,10 @@
  "organization": "Malmö",
  "organizationSlug": "malmo",
  "county": "Skåne län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": "Nobeldagen",
-   "meals": [
-    {
-     "name": "Förrätt-Pumpernickel med ostcrème och picklad rödlök. Huvudrätt-Pocherad lax, hollandaisesås, dillslungad potatis och kokta ärtor",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Nobelbakelse (rulltårta, jordgubbsmousse, choklad dekoration)",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Rimmad oxbringa, pepparrotssås, potatis och kokta grönsaker serveras med *riven pepparrot",
-     "type": "Veckans Alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk schnitzel med potatis, kokta grönsaker och bearnaisesås",
-     "type": "Veckans Gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Räkmacka med citron/dillmajonnäs, *sallad och *ägg",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Burek med spenat och ost serveras med *crème fraiche",
-     "type": "Veckans Kvällsalternativ",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -96,7 +51,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -130,6 +85,51 @@
     },
     {
      "name": "Bakad potatis med tonfiskröra och *grönsaker",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Burek med spenat och ost serveras med *crème fraiche",
+     "type": "Veckans Kvällsalternativ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": "Tredje advent, Lucia",
+   "meals": [
+    {
+     "name": "Kotlettrad med grönpepparsås, potatis och broccoli",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Saffranspannacotta",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Rimmad oxbringa, pepparrotssås, potatis och kokta grönsaker serveras med *riven pepparrot",
+     "type": "Veckans Alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk schnitzel med potatis, kokta grönsaker och bearnaisesås",
+     "type": "Veckans Gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Smörgås med rullsylta, rödbetssallad och *grönsak",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []

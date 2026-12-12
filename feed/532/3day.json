@@ -5,56 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-11",
- "built": "2026-12-11T11:59:08+00:00",
- "fetched": "2026-12-04T23:53:47+00:00",
+ "today": "2026-12-12",
+ "built": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Krämig blomkålssoppa med potatis och mjukt bröd",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 305710909,
-       "meals_id": 715519526,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 305710910,
-       "meals_id": 715519526,
-       "name": "Mjölk"
-      },
-      {
-       "id": 305710911,
-       "meals_id": 715519526,
-       "name": "Vete"
-      },
-      {
-       "id": 305710912,
-       "meals_id": 715519526,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 305710913,
-       "meals_id": 715519526,
-       "name": "Råg"
-      },
-      {
-       "id": 305710914,
-       "meals_id": 715519526,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-11",
    "weekday": "Fredag",
@@ -65,18 +19,18 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 305710915,
-       "meals_id": 715519527,
+       "id": 324507792,
+       "meals_id": 739991326,
        "name": "Mjölk"
       },
       {
-       "id": 305710916,
-       "meals_id": 715519527,
+       "id": 324507793,
+       "meals_id": 739991326,
        "name": "Senap"
       },
       {
-       "id": 305710917,
-       "meals_id": 715519527,
+       "id": 324507794,
+       "meals_id": 739991326,
        "name": "Spannmål som innehåller gluten"
       }
      ],
@@ -87,35 +41,43 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 305710918,
-       "meals_id": 715519528,
+       "id": 324507795,
+       "meals_id": 739991327,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 305710919,
-       "meals_id": 715519528,
+       "id": 324507796,
+       "meals_id": 739991327,
        "name": "Mjölk"
       },
       {
-       "id": 305710920,
-       "meals_id": 715519528,
+       "id": 324507797,
+       "meals_id": 739991327,
        "name": "Senap"
       },
       {
-       "id": 305710921,
-       "meals_id": 715519528,
+       "id": 324507798,
+       "meals_id": 739991327,
        "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

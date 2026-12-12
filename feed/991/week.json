@@ -6,24 +6,38 @@
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-07",
-  "to": "2026-12-11"
+  "from": "2026-12-14",
+  "to": "2026-12-18"
  },
- "fetched": "2026-12-04T23:53:47+00:00",
+ "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt fiskpanett med kall örtsås, kokt potatis och grönsaker",
+     "name": "Stekt fläsk med löksås, kokt potatis och grönsaker",
      "type": "Lunch alt 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125803369,
-       "meals_id": 715490290,
+       "id": 130997829,
+       "meals_id": 739999880,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Pasta med tonfisksås och grönsaker",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997830,
+       "meals_id": 739999884,
        "name": "Fisk & skaldjur",
        "color": "light-blue",
        "icon": "fish"
@@ -31,20 +45,6 @@
      ]
     },
     {
-     "name": "Kycklingkassler med potatis och rotfrukstgratäng, grönsaker",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803370,
-       "meals_id": 715490291,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
      "name": "Erbjuds ej",
      "type": "Dessert",
      "allergens": [],
@@ -53,184 +53,121 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt isterband med dillstuvad potatis, inlagd rödbeta och grönsaker",
+     "name": "Redd grönsakssoppa, mannagrynspudding och saftsås",
      "type": "Lunch alt 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125803376,
-       "meals_id": 715490307,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Krämig tomatsoppa med pasta och kesokaka med sylt",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
+       "id": 130997842,
+       "meals_id": 739999910,
+       "name": "Grönsaksrätt",
+       "color": "lime",
+       "icon": "climate"
+      },
       {
-       "id": 125803377,
-       "meals_id": 715490310,
+       "id": 130997843,
+       "meals_id": 739999910,
        "name": "Soppor",
        "color": "light-green",
        "icon": "soup"
       },
       {
-       "id": 125803378,
-       "meals_id": 715490310,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      },
-      {
-       "id": 125803379,
-       "meals_id": 715490310,
-       "name": "Grönsaksrätt",
-       "color": "lime",
-       "icon": "climate"
-      }
-     ]
-    },
-    {
-     "name": "Erbjuds ej",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Raggmunk med bacon, lingonsylt och grönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803385,
-       "meals_id": 715490325,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Köttbullar med brunsås, kokt potatis, inlagd gurka och grönsaker",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803386,
-       "meals_id": 715490327,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      },
-      {
-       "id": 125803387,
-       "meals_id": 715490327,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Erbjuds ej",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Färsbiff med vitlöksdressing, ugnspotatis och grönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803392,
-       "meals_id": 715490341,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      },
-      {
-       "id": 125803393,
-       "meals_id": 715490341,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Kycklinggrillkorv med potatismos, gurkmajonnäs och grönsaker",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803397,
-       "meals_id": 715490344,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Chokladpudding med vispgrädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 125803398,
-       "meals_id": 715490347,
+       "id": 130997844,
+       "meals_id": 739999910,
        "name": "Dessert & fikabröd",
        "color": "deep-orange",
        "icon": "dessert"
       }
      ]
+    },
+    {
+     "name": "Kryddstark korvgryta, ris och grönsaker",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997846,
+       "meals_id": 739999920,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Chili con carne och ris och grönsaker",
+     "name": "Fiskgratäng med örter, kokt potatis och grönsaker",
      "type": "Lunch alt 1",
      "allergens": [],
      "labels": [
       {
-       "id": 125803404,
-       "meals_id": 715490356,
+       "id": 130997856,
+       "meals_id": 739999946,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Pyttipanna med stekt ägg, inlagd rödbeta och grönsaker",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997858,
+       "meals_id": 739999952,
        "name": "Fläsk",
        "color": "deep-orange",
        "icon": "pork"
       },
       {
-       "id": 125803405,
-       "meals_id": 715490356,
+       "id": 130997859,
+       "meals_id": 739999952,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Spaghetti med köttfärssås och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997866,
+       "meals_id": 739999980,
        "name": "Köttfärs ",
        "color": "red",
        "icon": "meat"
@@ -238,16 +175,57 @@
      ]
     },
     {
-     "name": "Kycklingkylett med bearnaisesås, stekt potatis och grönsaker",
+     "name": "Pizza med skinka, cole slaw",
      "type": "Lunch alt 2",
      "allergens": [],
      "labels": [
       {
-       "id": 125803406,
-       "meals_id": 715490359,
+       "id": 130997868,
+       "meals_id": 739999984,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Chicken ala king, ris och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997875,
+       "meals_id": 740000011,
        "name": "Kyckling",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Stekt prinskorv, kall chilisås, stekt potatis och grönsaker",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997879,
+       "meals_id": 740000022,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
       }
      ]
     },
