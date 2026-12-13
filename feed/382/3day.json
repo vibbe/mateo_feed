@@ -5,69 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklinglårfilé, currysås, ris, tricoloregrönsaker",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 324491846,
-       "meals_id": 739967783,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kroppkakor, skirat smör, morötter",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 324491851,
-       "meals_id": 739967787,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324491852,
-       "meals_id": 739967787,
-       "name": "Selleri"
-      },
-      {
-       "id": 324491853,
-       "meals_id": 739967787,
-       "name": "Ägg"
-      },
-      {
-       "id": 324491854,
-       "meals_id": 739967787,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324491855,
-       "meals_id": 739967787,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Drottningkräm",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
@@ -155,7 +96,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -222,6 +163,75 @@
        "name": "Vete"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biff stroganoff, potatis, broccoli",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 324491935,
+       "meals_id": 739967868,
+       "name": "Selleri"
+      },
+      {
+       "id": 324491936,
+       "meals_id": 739967868,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324491937,
+       "meals_id": 739967868,
+       "name": "Senap"
+      },
+      {
+       "id": 324491938,
+       "meals_id": 739967868,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fläskpannkaka, rårivna morötter",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 324491947,
+       "meals_id": 739967873,
+       "name": "Ägg"
+      },
+      {
+       "id": 324491948,
+       "meals_id": 739967873,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324491949,
+       "meals_id": 739967873,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324491950,
+       "meals_id": 739967873,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jordgubbssoppa",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [],
      "labels": []
     }
    ],

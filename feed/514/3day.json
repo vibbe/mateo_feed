@@ -5,43 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Currygryta med kikärtor och ris",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324506157,
-       "meals_id": 739989722,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kebabskavsgryta med ris",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -49,6 +22,79 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med ärt och bondböna i krämig ostsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324506158,
+       "meals_id": 739989726,
+       "name": "Vete"
+      },
+      {
+       "id": 324506159,
+       "meals_id": 739989726,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506160,
+       "meals_id": 739989726,
+       "name": "Senap"
+      },
+      {
+       "id": 324506161,
+       "meals_id": 739989726,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324506162,
+       "meals_id": 739989726,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med rökt hönssås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506163,
+       "meals_id": 739989727,
+       "name": "Vete"
+      },
+      {
+       "id": 324506164,
+       "meals_id": 739989727,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506165,
+       "meals_id": 739989727,
+       "name": "Senap"
+      },
+      {
+       "id": 324506166,
+       "meals_id": 739989727,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324506167,
+       "meals_id": 739989727,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

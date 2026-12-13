@@ -5,75 +5,16 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk tacobuffé med ris, tortillabröd",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 324488843,
-       "meals_id": 739964766,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488844,
-       "meals_id": 739964766,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": [
-      {
-       "id": 130990459,
-       "meals_id": 739964766,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Tacobuffé med ris och tortillabröd",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 324488853,
-       "meals_id": 739964779,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488854,
-       "meals_id": 739964779,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130990464,
-       "meals_id": 739964779,
-       "name": "Närproducerat ",
-       "color": "light-green",
-       "icon": "climate"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -81,6 +22,87 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ostgratinerad tacogratäng",
+     "type": "Alt1",
+     "allergens": [
+      {
+       "id": 324488871,
+       "meals_id": 739964807,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488872,
+       "meals_id": 739964807,
+       "name": "Ägg"
+      },
+      {
+       "id": 324488873,
+       "meals_id": 739964807,
+       "name": "Laktos"
+      },
+      {
+       "id": 324488874,
+       "meals_id": 739964807,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": [
+      {
+       "id": 130990471,
+       "meals_id": 739964807,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Risgrynsgröt med tillbehör",
+     "type": "Alt2",
+     "allergens": [
+      {
+       "id": 324488890,
+       "meals_id": 739964819,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488891,
+       "meals_id": 739964819,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488892,
+       "meals_id": 739964819,
+       "name": "Vete"
+      },
+      {
+       "id": 324488893,
+       "meals_id": 739964819,
+       "name": "Sesamfrön"
+      },
+      {
+       "id": 324488894,
+       "meals_id": 739964819,
+       "name": "Senap"
+      },
+      {
+       "id": 324488895,
+       "meals_id": 739964819,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

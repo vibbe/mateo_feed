@@ -5,33 +5,42 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": "Lucia",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
    "meals": [
     {
-     "name": "Risgrynsgröt, mjukt bröd, julskinka, clementin",
+     "name": "Mac n cheese",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 130995424,
-       "meals_id": 739982961,
+       "id": 130995427,
+       "meals_id": 739982968,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
-      },
-      {
-       "id": 130995425,
-       "meals_id": 739982961,
-       "name": "Chark",
-       "color": "deep-orange",
-       "icon": null
       }
      ]
     },
@@ -41,8 +50,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 130995426,
-       "meals_id": 739982963,
+       "id": 130995428,
+       "meals_id": 739982969,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -50,22 +59,6 @@
      ]
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

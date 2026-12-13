@@ -5,37 +5,16 @@
  "organization": "Härjedalen",
  "organizationSlug": "harjedalen",
  "county": "Jämtlands län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Helstekt fläskkarré serveras med klyftpotatis och bearnaisesås",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Quornfilé serveras med klyftpotatis och bearnaisesås",
-     "type": "Vegetarisk",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -43,6 +22,27 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta carbonara med rökt kycklingkött",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pasta Carbonara på gröna ärtor",
+     "type": "Vegetarisk",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

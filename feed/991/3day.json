@@ -5,60 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Chili con carne och ris och grönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997793,
-       "meals_id": 739999801,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      },
-      {
-       "id": 130997794,
-       "meals_id": 739999801,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Kycklingkylett med bearnaisesås, stekt potatis och grönsaker",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997795,
-       "meals_id": 739999805,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Erbjuds ej",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
@@ -107,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -163,6 +113,49 @@
        "icon": "dessert"
       }
      ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fläsk med löksås, kokt potatis och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997829,
+       "meals_id": 739999880,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Pasta med tonfisksås och grönsaker",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997830,
+       "meals_id": 739999884,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
     }
    ],
    "relative": "tomorrow",

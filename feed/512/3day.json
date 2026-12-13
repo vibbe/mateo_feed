@@ -5,64 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324505949,
-       "meals_id": 739989526,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324505950,
-       "meals_id": 739989526,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324505951,
-       "meals_id": 739989526,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324505952,
-       "meals_id": 739989528,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324505953,
-       "meals_id": 739989528,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +22,89 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Macaroni cheese",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324505954,
+       "meals_id": 739989533,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324505955,
+       "meals_id": 739989533,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324505956,
+       "meals_id": 739989533,
+       "name": "Senap"
+      },
+      {
+       "id": 324505957,
+       "meals_id": 739989533,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324505958,
+       "meals_id": 739989533,
+       "name": "Vete"
+      },
+      {
+       "id": 324505959,
+       "meals_id": 739989533,
+       "name": "Råg"
+      },
+      {
+       "id": 324505960,
+       "meals_id": 739989533,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med sojafärssås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324505961,
+       "meals_id": 739989534,
+       "name": "Vete"
+      },
+      {
+       "id": 324505962,
+       "meals_id": 739989534,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324505963,
+       "meals_id": 739989534,
+       "name": "Råg"
+      },
+      {
+       "id": 324505964,
+       "meals_id": 739989534,
+       "name": "Korn"
+      },
+      {
+       "id": 324505965,
+       "meals_id": 739989534,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

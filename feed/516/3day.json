@@ -5,59 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rest-fest",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324506461,
-       "meals_id": 739990069,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324506462,
-       "meals_id": 739990069,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324506463,
-       "meals_id": 739990069,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt, kanelbulle, skinka, socker & kanel, apelsin",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324506464,
-       "meals_id": 739990070,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -65,6 +22,69 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk minestronesoppa med rustika grönsaker",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324506465,
+       "meals_id": 739990073,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324506466,
+       "meals_id": 739990073,
+       "name": "Selleri"
+      },
+      {
+       "id": 324506467,
+       "meals_id": 739990073,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324506468,
+       "meals_id": 739990073,
+       "name": "Vete"
+      },
+      {
+       "id": 324506469,
+       "meals_id": 739990073,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506470,
+       "meals_id": 739990073,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mustig köttfärssoppa med rotsaker, mjuk bröd, ost, creme fraiche",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506471,
+       "meals_id": 739990074,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324506472,
+       "meals_id": 739990074,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,69 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kålpudding med brunsås, potatis, rårivna morötter och lingonsylt",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324489433,
-       "meals_id": 739965555,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324489434,
-       "meals_id": 739965555,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324489435,
-       "meals_id": 739965555,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blåbärskräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Pizza och vitkålssallad",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324489436,
-       "meals_id": 739965560,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324489437,
-       "meals_id": 739965560,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324489438,
-       "meals_id": 739965560,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
@@ -185,7 +126,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -229,6 +170,70 @@
       {
        "id": 324489508,
        "meals_id": 739965639,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Chili con carne, ris och smörslungad majs",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fruktsoppa, vaniljgrädde",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 324489527,
+       "meals_id": 739965672,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Makaronipudding med lingonsylt och rårivna morötter",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324489534,
+       "meals_id": 739965679,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489535,
+       "meals_id": 739965679,
+       "name": "Senap"
+      },
+      {
+       "id": 324489536,
+       "meals_id": 739965679,
+       "name": "Vete"
+      },
+      {
+       "id": 324489537,
+       "meals_id": 739965679,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324489538,
+       "meals_id": 739965679,
+       "name": "Ägg"
+      },
+      {
+       "id": 324489539,
+       "meals_id": 739965679,
        "name": "Mjölk"
       }
      ],

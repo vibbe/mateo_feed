@@ -5,63 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Schnitzel med skysås & stekt potatis",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 324484115,
-       "meals_id": 739958865,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324484116,
-       "meals_id": 739958865,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324484117,
-       "meals_id": 739958865,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Bakad potatis med tonfiskröra",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 324484118,
-       "meals_id": 739958871,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324484119,
-       "meals_id": 739958871,
-       "name": "Ägg"
-      },
-      {
-       "id": 324484120,
-       "meals_id": 739958871,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
@@ -132,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -190,6 +137,64 @@
        "id": 324484158,
        "meals_id": 739958916,
        "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttfärssås med spaghetti",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 324484159,
+       "meals_id": 739958927,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484160,
+       "meals_id": 739958927,
+       "name": "Senap"
+      },
+      {
+       "id": 324484161,
+       "meals_id": 739958927,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324484162,
+       "meals_id": 739958927,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "skogssvampsoppa med parmesansticks",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 324484163,
+       "meals_id": 739958934,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484164,
+       "meals_id": 739958934,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484165,
+       "meals_id": 739958934,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

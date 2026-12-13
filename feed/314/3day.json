@@ -5,85 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gyros på fläskkött tacostyle",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324483939,
-       "meals_id": 739958686,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130989157,
-       "meals_id": 739958686,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Kökets mellanmåls val",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 324483940,
-       "meals_id": 739958699,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324483941,
-       "meals_id": 739958699,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324483942,
-       "meals_id": 739958699,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324483943,
-       "meals_id": 739958699,
-       "name": "Råg"
-      },
-      {
-       "id": 324483944,
-       "meals_id": 739958699,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130989158,
-       "meals_id": 739958699,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -91,6 +22,60 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding serveras med rostad potatis och lingonsylt",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324483974,
+       "meals_id": 739958724,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989159,
+       "meals_id": 739958724,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Risgrynsgröt med kanel och mjölk (mellanmål)",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324483982,
+       "meals_id": 739958731,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324483983,
+       "meals_id": 739958731,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989161,
+       "meals_id": 739958731,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,69 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "köket väljer",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324507514,
-       "meals_id": 739991110,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324507515,
-       "meals_id": 739991110,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324507516,
-       "meals_id": 739991110,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "köket väljer",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324507517,
-       "meals_id": 739991111,
-       "name": "Vete"
-      },
-      {
-       "id": 324507518,
-       "meals_id": 739991111,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324507519,
-       "meals_id": 739991111,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +22,89 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Soppa med mjukt bröd och pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324507520,
+       "meals_id": 739991113,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324507521,
+       "meals_id": 739991113,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324507522,
+       "meals_id": 739991113,
+       "name": "Senap"
+      },
+      {
+       "id": 324507523,
+       "meals_id": 739991113,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324507524,
+       "meals_id": 739991113,
+       "name": "Vete"
+      },
+      {
+       "id": 324507525,
+       "meals_id": 739991113,
+       "name": "Råg"
+      },
+      {
+       "id": 324507526,
+       "meals_id": 739991113,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324507527,
+       "meals_id": 739991115,
+       "name": "Vete"
+      },
+      {
+       "id": 324507528,
+       "meals_id": 739991115,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324507529,
+       "meals_id": 739991115,
+       "name": "Råg"
+      },
+      {
+       "id": 324507530,
+       "meals_id": 739991115,
+       "name": "Korn"
+      },
+      {
+       "id": 324507531,
+       "meals_id": 739991115,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

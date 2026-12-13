@@ -5,59 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatis och purjolöksoppa, makaroner, hembakt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324503427,
-       "meals_id": 739986916,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324503428,
-       "meals_id": 739986916,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatis och purjolöksoppa, makaroner, hembakt bröd och pålägg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324503429,
-       "meals_id": 739986917,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324503430,
-       "meals_id": 739986917,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -65,6 +22,59 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503431,
+       "meals_id": 739986924,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503432,
+       "meals_id": 739986924,
+       "name": "Ägg"
+      },
+      {
+       "id": 324503433,
+       "meals_id": 739986924,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503434,
+       "meals_id": 739986926,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503435,
+       "meals_id": 739986926,
+       "name": "Ägg"
+      },
+      {
+       "id": 324503436,
+       "meals_id": 739986926,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

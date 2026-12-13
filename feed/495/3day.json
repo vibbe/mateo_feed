@@ -5,64 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324501410,
-       "meals_id": 739983763,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324501411,
-       "meals_id": 739983763,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324501412,
-       "meals_id": 739983763,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324501413,
-       "meals_id": 739983764,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324501414,
-       "meals_id": 739983764,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +22,43 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pytt i panna med sojabönor, rödbetor",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324501415,
+       "meals_id": 739983768,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324501416,
+       "meals_id": 739983768,
+       "name": "Ägg"
+      },
+      {
+       "id": 324501417,
+       "meals_id": 739983768,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pytt i panna med rödbetor",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

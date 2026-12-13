@@ -5,108 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklinglårfilé, currysås, ris, tricoloregrönsaker",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324489413,
-       "meals_id": 739965540,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Leverbiff, ris, brunsås",
-     "type": "Lunch alt.",
-     "allergens": [
-      {
-       "id": 324489419,
-       "meals_id": 739965543,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324489420,
-       "meals_id": 739965543,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324489421,
-       "meals_id": 739965543,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324489422,
-       "meals_id": 739965543,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Drottningkräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kroppkakor, skirat smör, morötter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324489427,
-       "meals_id": 739965549,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324489428,
-       "meals_id": 739965549,
-       "name": "Selleri"
-      },
-      {
-       "id": 324489429,
-       "meals_id": 739965549,
-       "name": "Ägg"
-      },
-      {
-       "id": 324489430,
-       "meals_id": 739965549,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324489431,
-       "meals_id": 739965549,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt 2",
-     "type": "Middag alt.",
-     "allergens": [
-      {
-       "id": 324489432,
-       "meals_id": 739965552,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
@@ -194,7 +96,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -259,6 +161,144 @@
        "id": 324489486,
        "meals_id": 739965610,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biff stroganoff, potatis, broccoli",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324489493,
+       "meals_id": 739965632,
+       "name": "Selleri"
+      },
+      {
+       "id": 324489494,
+       "meals_id": 739965632,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324489495,
+       "meals_id": 739965632,
+       "name": "Senap"
+      },
+      {
+       "id": 324489496,
+       "meals_id": 739965632,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttfärscrepes, ostsås",
+     "type": "Lunch alt.",
+     "allergens": [
+      {
+       "id": 324489502,
+       "meals_id": 739965638,
+       "name": "Selleri"
+      },
+      {
+       "id": 324489503,
+       "meals_id": 739965638,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489504,
+       "meals_id": 739965638,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489505,
+       "meals_id": 739965638,
+       "name": "Kräftdjur"
+      },
+      {
+       "id": 324489506,
+       "meals_id": 739965638,
+       "name": "Ägg"
+      },
+      {
+       "id": 324489507,
+       "meals_id": 739965638,
+       "name": "Hasselnöt"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jordgubbssoppa",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fläskpannkaka, rårivna morötter",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324489513,
+       "meals_id": 739965652,
+       "name": "Ägg"
+      },
+      {
+       "id": 324489514,
+       "meals_id": 739965652,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489515,
+       "meals_id": 739965652,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489516,
+       "meals_id": 739965652,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar, brunsås och potatismos",
+     "type": "Middag alt.",
+     "allergens": [
+      {
+       "id": 324489522,
+       "meals_id": 739965656,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489523,
+       "meals_id": 739965656,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324489524,
+       "meals_id": 739965656,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489525,
+       "meals_id": 739965656,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324489526,
+       "meals_id": 739965656,
+       "name": "Laktos"
       }
      ],
      "labels": []

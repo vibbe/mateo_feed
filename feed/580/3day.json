@@ -5,37 +5,16 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kökets val",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets val vegetarisk",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -43,6 +22,69 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med skinksås",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324495219,
+       "meals_id": 739971974,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324495220,
+       "meals_id": 739971974,
+       "name": "Senap"
+      },
+      {
+       "id": 324495221,
+       "meals_id": 739971974,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324495222,
+       "meals_id": 739971974,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med het grönsakssås",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324495223,
+       "meals_id": 739971979,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324495224,
+       "meals_id": 739971979,
+       "name": "Senap"
+      },
+      {
+       "id": 324495225,
+       "meals_id": 739971979,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324495226,
+       "meals_id": 739971979,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

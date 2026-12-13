@@ -5,69 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklinglårfilé, currysås, ris, tricoloregrönsaker",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324495951,
-       "meals_id": 739973078,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Drottningkräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kroppkakor, skirat smör, morötter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324495952,
-       "meals_id": 739973089,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324495953,
-       "meals_id": 739973089,
-       "name": "Selleri"
-      },
-      {
-       "id": 324495954,
-       "meals_id": 739973089,
-       "name": "Ägg"
-      },
-      {
-       "id": 324495955,
-       "meals_id": 739973089,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324495956,
-       "meals_id": 739973089,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
@@ -155,7 +96,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -220,6 +161,75 @@
        "id": 324496019,
        "meals_id": 739973161,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biff stroganoff, potatis, broccoli",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324496049,
+       "meals_id": 739973183,
+       "name": "Selleri"
+      },
+      {
+       "id": 324496050,
+       "meals_id": 739973183,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324496051,
+       "meals_id": 739973183,
+       "name": "Senap"
+      },
+      {
+       "id": 324496052,
+       "meals_id": 739973183,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jordgubbssoppa",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fläskpannkaka, rårivna morötter",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324496058,
+       "meals_id": 739973194,
+       "name": "Ägg"
+      },
+      {
+       "id": 324496059,
+       "meals_id": 739973194,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496060,
+       "meals_id": 739973194,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496061,
+       "meals_id": 739973194,
+       "name": "Vete"
       }
      ],
      "labels": []

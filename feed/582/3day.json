@@ -5,100 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnsstekt falukorv med senap och gurka, potatismos",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324496295,
-       "meals_id": 739973481,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324496296,
-       "meals_id": 739973481,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324496297,
-       "meals_id": 739973481,
-       "name": "Senap"
-      },
-      {
-       "id": 324496298,
-       "meals_id": 739973481,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Mintpäron med vispad grädde",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 324496302,
-       "meals_id": 739973487,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324496303,
-       "meals_id": 739973487,
-       "name": "Nötter"
-      },
-      {
-       "id": 324496304,
-       "meals_id": 739973487,
-       "name": "Ägg"
-      },
-      {
-       "id": 324496305,
-       "meals_id": 739973487,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lasagne",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324496306,
-       "meals_id": 739973489,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324496307,
-       "meals_id": 739973489,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324496308,
-       "meals_id": 739973489,
-       "name": "Vete"
-      },
-      {
-       "id": 324496309,
-       "meals_id": 739973489,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
@@ -161,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -226,6 +136,80 @@
        "id": 324496346,
        "meals_id": 739973531,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pölsa med kokt potatis och rödbetor",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324496347,
+       "meals_id": 739973541,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324496348,
+       "meals_id": 739973541,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Äppelkräm med mjölk",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Krämig rotsaksoppa med mjukt bröd och pålägg",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324496350,
+       "meals_id": 739973548,
+       "name": "Selleri"
+      },
+      {
+       "id": 324496351,
+       "meals_id": 739973548,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496352,
+       "meals_id": 739973548,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324496353,
+       "meals_id": 739973548,
+       "name": "Vete"
+      },
+      {
+       "id": 324496354,
+       "meals_id": 739973548,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496355,
+       "meals_id": 739973548,
+       "name": "Råg"
+      },
+      {
+       "id": 324496356,
+       "meals_id": 739973548,
+       "name": "Korn"
       }
      ],
      "labels": []

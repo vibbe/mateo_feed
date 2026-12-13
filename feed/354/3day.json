@@ -5,23 +5,39 @@
  "organization": "Tranås",
  "organizationSlug": "tranas",
  "county": "Jönköpings län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kökets buffé med smått & gott",
+     "name": "Rotfrukt- och grönsakspytt serveras med kokt ägghalva & rödbetor",
      "type": "Lunch 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Kökets buffé med smått & gott",
+     "name": "Pytt i panna på nötkött serveras med kokt ägghalva & rödbetor",
      "type": "Lunch 2",
      "allergens": [],
      "labels": []
@@ -33,22 +49,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

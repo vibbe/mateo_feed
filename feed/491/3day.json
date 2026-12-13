@@ -5,60 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vi firar Lucia",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "köket väljer soppa",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324500632,
-       "meals_id": 739982740,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324500633,
-       "meals_id": 739982740,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt, limpa, skinka, skivad ost",
-     "type": "Extra",
-     "allergens": [
-      {
-       "id": 324500634,
-       "meals_id": 739982742,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -66,6 +22,64 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Bulgur bryani, vitlöksdressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324500635,
+       "meals_id": 739982748,
+       "name": "Vete"
+      },
+      {
+       "id": 324500636,
+       "meals_id": 739982748,
+       "name": "Senap"
+      },
+      {
+       "id": 324500637,
+       "meals_id": 739982748,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324500638,
+       "meals_id": 739982748,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kyckling pytt i panna, vitlöksdressing, rödbetor",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324500639,
+       "meals_id": 739982750,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324500640,
+       "meals_id": 739982750,
+       "name": "Ägg"
+      },
+      {
+       "id": 324500641,
+       "meals_id": 739982750,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

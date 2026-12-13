@@ -5,48 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Linsgryta med havreris",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Chili con carne med havreris",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324498268,
-       "meals_id": 739977759,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324498269,
-       "meals_id": 739977759,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -54,6 +22,44 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisgratäng med linser och ost",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324498270,
+       "meals_id": 739977769,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Tacokryddad potatisgratäng med vegofärs",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324498271,
+       "meals_id": 739977770,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324498272,
+       "meals_id": 739977770,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

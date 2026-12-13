@@ -5,69 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324497496,
-       "meals_id": 739975726,
-       "name": "Vete"
-      },
-      {
-       "id": 324497497,
-       "meals_id": 739975726,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324497498,
-       "meals_id": 739975726,
-       "name": "Råg"
-      },
-      {
-       "id": 324497499,
-       "meals_id": 739975726,
-       "name": "Korn"
-      },
-      {
-       "id": 324497500,
-       "meals_id": 739975726,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324497501,
-       "meals_id": 739975730,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +22,65 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pytt i panna med ärt- och bondböna, vitlöksdressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324497502,
+       "meals_id": 739975754,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324497503,
+       "meals_id": 739975754,
+       "name": "Ägg"
+      },
+      {
+       "id": 324497504,
+       "meals_id": 739975754,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar med lingon",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stekt blodpudding med lingon Extre mat",
+     "type": "Dagens 3",
+     "allergens": [
+      {
+       "id": 324497505,
+       "meals_id": 739975763,
+       "name": "Vete"
+      },
+      {
+       "id": 324497506,
+       "meals_id": 739975763,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324497507,
+       "meals_id": 739975763,
+       "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

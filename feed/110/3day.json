@@ -5,69 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och ostskiva",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324494757,
-       "meals_id": 739971267,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324494758,
-       "meals_id": 739971267,
-       "name": "Vete"
-      },
-      {
-       "id": 324494759,
-       "meals_id": 739971267,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och julskinka",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324494762,
-       "meals_id": 739971270,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324494763,
-       "meals_id": 739971270,
-       "name": "Vete"
-      },
-      {
-       "id": 324494764,
-       "meals_id": 739971270,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +22,55 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar, lingonsylt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding, lingonsylt",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324494771,
+       "meals_id": 739971284,
+       "name": "Vete"
+      },
+      {
+       "id": 324494772,
+       "meals_id": 739971284,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324494773,
+       "meals_id": 739971284,
+       "name": "Råg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Keso",
+     "type": "Extra",
+     "allergens": [
+      {
+       "id": 324494774,
+       "meals_id": 739971288,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

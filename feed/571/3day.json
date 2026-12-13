@@ -5,63 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Spaghetti, köttfärssås",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 324485430,
-       "meals_id": 739961111,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324485431,
-       "meals_id": 739961111,
-       "name": "Senap"
-      },
-      {
-       "id": 324485432,
-       "meals_id": 739961111,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Dillkött, potatis",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 324485442,
-       "meals_id": 739961120,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324485443,
-       "meals_id": 739961120,
-       "name": "Selleri"
-      },
-      {
-       "id": 324485444,
-       "meals_id": 739961120,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
@@ -132,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -195,6 +142,69 @@
        "id": 324485510,
        "meals_id": 739961185,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttsoppa med klimp",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 324485535,
+       "meals_id": 739961214,
+       "name": "Ägg"
+      },
+      {
+       "id": 324485536,
+       "meals_id": 739961214,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485537,
+       "meals_id": 739961214,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485538,
+       "meals_id": 739961214,
+       "name": "Vete"
+      },
+      {
+       "id": 324485539,
+       "meals_id": 739961214,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Plättar, syltgrädde",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 324485542,
+       "meals_id": 739961219,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324485543,
+       "meals_id": 739961219,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324485544,
+       "meals_id": 739961219,
+       "name": "Ägg"
       }
      ],
      "labels": []

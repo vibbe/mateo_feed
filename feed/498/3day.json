@@ -5,99 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tomatsoppa med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324502093,
-       "meals_id": 739984837,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324502094,
-       "meals_id": 739984837,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324502095,
-       "meals_id": 739984837,
-       "name": "Senap"
-      },
-      {
-       "id": 324502096,
-       "meals_id": 739984837,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324502097,
-       "meals_id": 739984837,
-       "name": "Vete"
-      },
-      {
-       "id": 324502098,
-       "meals_id": 739984837,
-       "name": "Råg"
-      },
-      {
-       "id": 324502099,
-       "meals_id": 739984837,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324502100,
-       "meals_id": 739984838,
-       "name": "Vete"
-      },
-      {
-       "id": 324502101,
-       "meals_id": 739984838,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324502102,
-       "meals_id": 739984838,
-       "name": "Råg"
-      },
-      {
-       "id": 324502103,
-       "meals_id": 739984838,
-       "name": "Korn"
-      },
-      {
-       "id": 324502104,
-       "meals_id": 739984838,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -105,6 +22,59 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer vegetariskt",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502105,
+       "meals_id": 739984846,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324502106,
+       "meals_id": 739984846,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502107,
+       "meals_id": 739984846,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Älg & nötfärsbiffar med kokt potatis och brunsås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324502108,
+       "meals_id": 739984847,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324502109,
+       "meals_id": 739984847,
+       "name": "Ägg"
+      },
+      {
+       "id": 324502110,
+       "meals_id": 739984847,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

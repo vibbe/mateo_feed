@@ -5,59 +5,16 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklinglårfilé, currysås, ris",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324493796,
-       "meals_id": 739970055,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk schnitzel, currysås, ris",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 324493797,
-       "meals_id": 739970057,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324493798,
-       "meals_id": 739970057,
-       "name": "Vete"
-      },
-      {
-       "id": 324493799,
-       "meals_id": 739970057,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -65,6 +22,27 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar, keso, lingonsylt",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324493817,
+       "meals_id": 739970081,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

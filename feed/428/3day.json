@@ -5,60 +5,66 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Green nuggets, vitlökssås, salsa och bulgur",
+     "name": "Vegetarisk pytt och vitlökssås",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324498994,
-       "meals_id": 739979490,
-       "name": "Vete"
+       "id": 324499001,
+       "meals_id": 739979501,
+       "name": "Sojabönor"
       },
       {
-       "id": 324498995,
-       "meals_id": 739979490,
-       "name": "Spannmål som innehåller gluten"
+       "id": 324499002,
+       "meals_id": 739979501,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324499003,
+       "meals_id": 739979501,
+       "name": "Ägg"
+      },
+      {
+       "id": 324499004,
+       "meals_id": 739979501,
+       "name": "Senap"
       }
      ],
      "labels": []
     },
     {
-     "name": "Chicken kebab, vitlökssås, salsa och bulgur",
+     "name": "Risgrynsgröt",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324498996,
-       "meals_id": 739979492,
-       "name": "Vete"
-      },
-      {
-       "id": 324498997,
-       "meals_id": 739979492,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324498998,
-       "meals_id": 739979492,
+       "id": 324499005,
+       "meals_id": 739979504,
        "name": "Mjölk"
-      },
-      {
-       "id": 324498999,
-       "meals_id": 739979492,
-       "name": "Ägg"
-      },
-      {
-       "id": 324499000,
-       "meals_id": 739979492,
-       "name": "Senap"
       }
      ],
      "labels": []
@@ -70,22 +76,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,62 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kebabjärpar på kyckling och bulgur",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324507901,
-       "meals_id": 739991464,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324507902,
-       "meals_id": 739991464,
-       "name": "Ägg"
-      },
-      {
-       "id": 324507903,
-       "meals_id": 739991464,
-       "name": "Senap"
-      },
-      {
-       "id": 324507904,
-       "meals_id": 739991464,
-       "name": "Havre"
-      },
-      {
-       "id": 324507905,
-       "meals_id": 739991464,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324507906,
-       "meals_id": 739991464,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -68,6 +22,27 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skinksås och spaghetti",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324507907,
+       "meals_id": 739991466,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

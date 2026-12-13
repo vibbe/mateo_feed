@@ -5,52 +5,16 @@
  "organization": "Flen Utbildning",
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Luciagröt med klassiska tillbehör",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324491345,
-       "meals_id": 739967349,
-       "name": "deleted:Mjölkprotein"
-      },
-      {
-       "id": 324491346,
-       "meals_id": 739967349,
-       "name": "Laktos"
-      },
-      {
-       "id": 324491347,
-       "meals_id": 739967349,
-       "name": "Ägg"
-      },
-      {
-       "id": 324491348,
-       "meals_id": 739967349,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -58,6 +22,48 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv, potatis och kall sås",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324491378,
+       "meals_id": 739967371,
+       "name": "Ägg"
+      },
+      {
+       "id": 324491379,
+       "meals_id": 739967371,
+       "name": "Senap"
+      },
+      {
+       "id": 324491380,
+       "meals_id": 739967371,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324491381,
+       "meals_id": 739967371,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korv, potatis och kall sås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,89 +5,16 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt med tunnbröd och julskinka",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324490940,
-       "meals_id": 739966998,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324490941,
-       "meals_id": 739966998,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324490942,
-       "meals_id": 739966998,
-       "name": "Vete"
-      },
-      {
-       "id": 324490943,
-       "meals_id": 739966998,
-       "name": "Råg"
-      },
-      {
-       "id": 324490944,
-       "meals_id": 739966998,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt med tunnbröd och ost",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 324490948,
-       "meals_id": 739967006,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324490949,
-       "meals_id": 739967006,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324490950,
-       "meals_id": 739967006,
-       "name": "Vete"
-      },
-      {
-       "id": 324490951,
-       "meals_id": 739967006,
-       "name": "Råg"
-      },
-      {
-       "id": 324490952,
-       "meals_id": 739967006,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -95,6 +22,69 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Klassisk köttfärssås med spaghetti",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324490968,
+       "meals_id": 739967033,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324490969,
+       "meals_id": 739967033,
+       "name": "Senap"
+      },
+      {
+       "id": 324490970,
+       "meals_id": 739967033,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Spaghetti med linsbolognese",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324490974,
+       "meals_id": 739967043,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324490975,
+       "meals_id": 739967043,
+       "name": "Senap"
+      },
+      {
+       "id": 324490976,
+       "meals_id": 739967043,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324490977,
+       "meals_id": 739967043,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324490978,
+       "meals_id": 739967043,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

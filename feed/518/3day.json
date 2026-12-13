@@ -5,31 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -37,6 +22,69 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "ChickenStyle Nuggets med ris och vitlöksdressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324506692,
+       "meals_id": 739990354,
+       "name": "Vete"
+      },
+      {
+       "id": 324506693,
+       "meals_id": 739990354,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506694,
+       "meals_id": 739990354,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324506695,
+       "meals_id": 739990354,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "kycklingkebab med vitlöksdressing & ris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506696,
+       "meals_id": 739990355,
+       "name": "Vete"
+      },
+      {
+       "id": 324506697,
+       "meals_id": 739990355,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506698,
+       "meals_id": 739990355,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324506699,
+       "meals_id": 739990355,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

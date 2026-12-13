@@ -5,55 +5,67 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och ostskiva",
+     "name": "Potatisbullar, lingonsylt",
      "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding, lingonsylt",
+     "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324494077,
-       "meals_id": 739970385,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324494078,
-       "meals_id": 739970385,
+       "id": 324494097,
+       "meals_id": 739970411,
        "name": "Vete"
       },
       {
-       "id": 324494079,
-       "meals_id": 739970385,
+       "id": 324494098,
+       "meals_id": 739970411,
        "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324494099,
+       "meals_id": 739970411,
+       "name": "Råg"
       }
      ],
      "labels": []
     },
     {
-     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och julskinka",
-     "type": "Dagens 2",
+     "name": "Keso",
+     "type": "Extra",
      "allergens": [
       {
-       "id": 324494080,
-       "meals_id": 739970389,
+       "id": 324494100,
+       "meals_id": 739970412,
        "name": "Mjölk"
-      },
-      {
-       "id": 324494081,
-       "meals_id": 739970389,
-       "name": "Vete"
-      },
-      {
-       "id": 324494082,
-       "meals_id": 739970389,
-       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
@@ -63,45 +75,19 @@
      "type": "Sallad",
      "allergens": [
       {
-       "id": 324494083,
-       "meals_id": 739970392,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324494084,
-       "meals_id": 739970392,
-       "name": "Vete"
-      },
-      {
-       "id": 324494085,
-       "meals_id": 739970392,
+       "id": 324494101,
+       "meals_id": 739970415,
        "name": "Senap"
       },
       {
-       "id": 324494086,
-       "meals_id": 739970392,
-       "name": "Sojabönor"
+       "id": 324494102,
+       "meals_id": 739970415,
+       "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

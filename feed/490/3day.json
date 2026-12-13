@@ -5,64 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324500540,
-       "meals_id": 739982602,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324500541,
-       "meals_id": 739982602,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324500542,
-       "meals_id": 739982602,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324500543,
-       "meals_id": 739982603,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324500544,
-       "meals_id": 739982603,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +22,89 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Morotsbollar med potatis och brunsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324500545,
+       "meals_id": 739982610,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324500546,
+       "meals_id": 739982610,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324500547,
+       "meals_id": 739982610,
+       "name": "Senap"
+      },
+      {
+       "id": 324500548,
+       "meals_id": 739982610,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324500549,
+       "meals_id": 739982610,
+       "name": "Vete"
+      },
+      {
+       "id": 324500550,
+       "meals_id": 739982610,
+       "name": "Råg"
+      },
+      {
+       "id": 324500551,
+       "meals_id": 739982610,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar med potatis och brunsås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324500552,
+       "meals_id": 739982611,
+       "name": "Vete"
+      },
+      {
+       "id": 324500553,
+       "meals_id": 739982611,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324500554,
+       "meals_id": 739982611,
+       "name": "Råg"
+      },
+      {
+       "id": 324500555,
+       "meals_id": 739982611,
+       "name": "Korn"
+      },
+      {
+       "id": 324500556,
+       "meals_id": 739982611,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

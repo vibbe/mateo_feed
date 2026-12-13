@@ -5,54 +5,52 @@
  "organization": "Åre",
  "organizationSlug": "are",
  "county": "Jämtlands län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttbullar med gräddsås och kokt potatis",
+     "name": "Schnitzel med kryddsmör och klyftpotatis",
+     "type": "L77",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Italiensk fiskgratäng med kokt potatis",
      "type": "L66",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Lapskojs",
+     "name": "Kycklingpaj med honung och vitlöksyoghurt",
      "type": "L66",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Persisk kycklinggryta serveras med ris",
-     "type": "L66",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Minestronesoppa",
-     "type": "L66",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Pastagratäng med ost, spenat och paprika",
+     "name": "Grönkålssoppa",
      "type": "L52",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Luciafika",
-     "type": "L30",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Aprikoshalvor med vispgrädde",
-     "type": "L30",
      "allergens": [],
      "labels": []
     },
@@ -69,22 +67,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

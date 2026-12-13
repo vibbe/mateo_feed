@@ -5,57 +5,16 @@
  "organization": "Flen Utbildning",
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Luciagröt med klassiska tillbehör",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324494968,
-       "meals_id": 739971484,
-       "name": "deleted:Mjölkprotein"
-      },
-      {
-       "id": 324494969,
-       "meals_id": 739971484,
-       "name": "Laktos"
-      },
-      {
-       "id": 324494970,
-       "meals_id": 739971484,
-       "name": "Ägg"
-      },
-      {
-       "id": 324494971,
-       "meals_id": 739971484,
-       "name": "Vete"
-      },
-      {
-       "id": 324494972,
-       "meals_id": 739971484,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -63,6 +22,48 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv, potatis och kall sås",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324494996,
+       "meals_id": 739971496,
+       "name": "Ägg"
+      },
+      {
+       "id": 324494997,
+       "meals_id": 739971496,
+       "name": "Senap"
+      },
+      {
+       "id": 324494998,
+       "meals_id": 739971496,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324494999,
+       "meals_id": 739971496,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegokorv, potatis och kall sås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

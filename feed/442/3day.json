@@ -5,57 +5,16 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt med julskinka och vörtbröd",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324494860,
-       "meals_id": 739971394,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324494861,
-       "meals_id": 739971394,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324494862,
-       "meals_id": 739971394,
-       "name": "Vete"
-      },
-      {
-       "id": 324494863,
-       "meals_id": 739971394,
-       "name": "Råg"
-      },
-      {
-       "id": 324494864,
-       "meals_id": 739971394,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -63,6 +22,42 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med skinksås",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324494867,
+       "meals_id": 739971405,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324494868,
+       "meals_id": 739971405,
+       "name": "Senap"
+      },
+      {
+       "id": 324494869,
+       "meals_id": 739971405,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324494870,
+       "meals_id": 739971405,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

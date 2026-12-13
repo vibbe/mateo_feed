@@ -5,55 +5,55 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och ostskiva",
+     "name": "Potatisbullar, lingonsylt",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324493314,
-       "meals_id": 739969386,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324493315,
-       "meals_id": 739969386,
-       "name": "Vete"
-      },
-      {
-       "id": 324493316,
-       "meals_id": 739969386,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
+     "allergens": [],
      "labels": []
     },
     {
-     "name": "Julig risgrynsgröt med småcitrus, tunnbröd och julskinka",
+     "name": "Blodpudding, lingonsylt",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324493317,
-       "meals_id": 739969388,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324493318,
-       "meals_id": 739969388,
+       "id": 324493330,
+       "meals_id": 739969402,
        "name": "Vete"
       },
       {
-       "id": 324493319,
-       "meals_id": 739969388,
+       "id": 324493331,
+       "meals_id": 739969402,
        "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493332,
+       "meals_id": 739969402,
+       "name": "Råg"
       }
      ],
      "labels": []
@@ -63,45 +63,19 @@
      "type": "Sallad",
      "allergens": [
       {
-       "id": 324493320,
-       "meals_id": 739969392,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324493321,
-       "meals_id": 739969392,
-       "name": "Vete"
-      },
-      {
-       "id": 324493322,
-       "meals_id": 739969392,
+       "id": 324493336,
+       "meals_id": 739969408,
        "name": "Senap"
       },
       {
-       "id": 324493323,
-       "meals_id": 739969392,
-       "name": "Sojabönor"
+       "id": 324493337,
+       "meals_id": 739969408,
+       "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

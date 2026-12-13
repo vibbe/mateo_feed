@@ -5,55 +5,56 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
   {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": "Lucia",
+   "date": "2026-12-12",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
    "meals": [
     {
-     "name": "Frukost ägg",
+     "name": "Frukost yoghurt",
      "type": "Frukost",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Risgrynsgröt, mjukt bröd, julskinka, clementin",
+     "name": "Kikärts curry serveras med nudlar",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 130994850,
-       "meals_id": 739981176,
+       "id": 130994856,
+       "meals_id": 739981192,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
-      },
-      {
-       "id": 130994851,
-       "meals_id": 739981176,
-       "name": "Chark",
-       "color": "deep-orange",
-       "icon": null
       }
      ]
     },
     {
-     "name": "Kökets val av vegetarisk",
+     "name": "Rotfruktsgratäng med svamp och linser",
      "type": "Lunch 2",
      "allergens": [],
-     "labels": [
-      {
-       "id": 130994852,
-       "meals_id": 739981179,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
+     "labels": []
     },
     {
      "name": "Salladsbuffé",
@@ -61,8 +62,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 130994853,
-       "meals_id": 739981181,
+       "id": 130994858,
+       "meals_id": 739981196,
        "name": "Tillbehör",
        "color": "light-green",
        "icon": null
@@ -76,22 +77,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

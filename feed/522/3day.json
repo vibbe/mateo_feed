@@ -5,74 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Hamburgare Veg, klyftpotatis och hamburgedressing med tillbehör",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324507608,
-       "meals_id": 739991174,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324507609,
-       "meals_id": 739991174,
-       "name": "Senap"
-      },
-      {
-       "id": 324507610,
-       "meals_id": 739991174,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Hamburgare 50/50, klyftpotatis och hamburgedressing med tillbehör",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324507611,
-       "meals_id": 739991176,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324507612,
-       "meals_id": 739991176,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324507613,
-       "meals_id": 739991176,
-       "name": "Senap"
-      },
-      {
-       "id": 324507614,
-       "meals_id": 739991176,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +22,47 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324507615,
+       "meals_id": 739991179,
+       "name": "Vete"
+      },
+      {
+       "id": 324507616,
+       "meals_id": 739991179,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324507617,
+       "meals_id": 739991179,
+       "name": "Råg"
+      },
+      {
+       "id": 324507618,
+       "meals_id": 739991179,
+       "name": "Korn"
+      },
+      {
+       "id": 324507619,
+       "meals_id": 739991179,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

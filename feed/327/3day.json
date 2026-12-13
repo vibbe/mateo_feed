@@ -5,52 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-12",
- "built": "2026-12-12T08:47:59+00:00",
+ "today": "2026-12-13",
+ "built": "2026-12-13T09:58:05+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "pytt i panna med rödbetor",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324489300,
-       "meals_id": 739965465,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130990631,
-       "meals_id": 739965465,
-       "name": "Potatis",
-       "color": "yellow",
-       "icon": null
-      },
-      {
-       "id": 130990632,
-       "meals_id": 739965465,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-12",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -58,6 +22,67 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt serveras med vörtbröd och skinka",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324489307,
+       "meals_id": 739965473,
+       "name": "Vete"
+      },
+      {
+       "id": 324489308,
+       "meals_id": 739965473,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489309,
+       "meals_id": 739965473,
+       "name": "Havre"
+      },
+      {
+       "id": 324489310,
+       "meals_id": 739965473,
+       "name": "Selleri"
+      },
+      {
+       "id": 324489311,
+       "meals_id": 739965473,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324489312,
+       "meals_id": 739965473,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130990634,
+       "meals_id": 739965473,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130990635,
+       "meals_id": 739965473,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }
