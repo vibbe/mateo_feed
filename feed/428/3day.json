@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -64,6 +56,70 @@
       {
        "id": 324499005,
        "meals_id": 739979504,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Specialkost",
+     "type": "Egen meny",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tomatsoppa",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324499006,
+       "meals_id": 739979513,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttsoppa",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324499007,
+       "meals_id": 739979516,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324499008,
+       "meals_id": 739979516,
+       "name": "Vete"
+      },
+      {
+       "id": 324499009,
+       "meals_id": 739979516,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324499010,
+       "meals_id": 739979516,
+       "name": "Råg"
+      },
+      {
+       "id": 324499011,
+       "meals_id": 739979516,
+       "name": "Korn"
+      },
+      {
+       "id": 324499012,
+       "meals_id": 739979516,
        "name": "Mjölk"
       }
      ],

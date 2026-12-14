@@ -5,61 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttgryta med rotfrukter, kokt potatis och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997281,
-       "meals_id": 739997657,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Hallonmousse",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997282,
-       "meals_id": 739997667,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Pastagratäng med kyckling och grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997285,
-       "meals_id": 739997669,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
@@ -115,7 +64,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -162,6 +111,57 @@
        "name": "Äggrätter",
        "color": "yellow",
        "icon": "egg"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fläsk med löksås, kokt potatis och grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997309,
+       "meals_id": 739997767,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Fruktsoppa",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997310,
+       "meals_id": 739997772,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Pasta med lax och spenatsås, grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997312,
+       "meals_id": 739997775,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
       }
      ]
     }

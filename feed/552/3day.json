@@ -5,83 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Biff Lindström med gräddsås & potatis",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 324484128,
-       "meals_id": 739958884,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324484129,
-       "meals_id": 739958884,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324484130,
-       "meals_id": 739958884,
-       "name": "Laktos"
-      },
-      {
-       "id": 324484131,
-       "meals_id": 739958884,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Janssons frestelse med ägghalva",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 324484132,
-       "meals_id": 739958889,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324484133,
-       "meals_id": 739958889,
-       "name": "Fisk"
-      },
-      {
-       "id": 324484134,
-       "meals_id": 739958889,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324484135,
-       "meals_id": 739958889,
-       "name": "Vete"
-      },
-      {
-       "id": 324484136,
-       "meals_id": 739958889,
-       "name": "Råg"
-      },
-      {
-       "id": 324484137,
-       "meals_id": 739958889,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
@@ -142,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -195,6 +122,84 @@
        "id": 324484165,
        "meals_id": 739958934,
        "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lutfisk med senapssås och potatis",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 324484181,
+       "meals_id": 739958947,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484182,
+       "meals_id": 739958947,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484183,
+       "meals_id": 739958947,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484184,
+       "meals_id": 739958947,
+       "name": "Senap"
+      },
+      {
+       "id": 324484185,
+       "meals_id": 739958947,
+       "name": "Fisk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Paj -Ost och grönsak med sås",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 324484194,
+       "meals_id": 739958951,
+       "name": "Vete"
+      },
+      {
+       "id": 324484195,
+       "meals_id": 739958951,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484196,
+       "meals_id": 739958951,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484197,
+       "meals_id": 739958951,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484198,
+       "meals_id": 739958951,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484199,
+       "meals_id": 739958951,
+       "name": "Senap"
       }
      ],
      "labels": []

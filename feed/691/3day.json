@@ -5,103 +5,10 @@
  "organization": "Mölndal - vård och omsorg\n",
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ost och mandelbakad kolja",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130992197,
-       "meals_id": 739971961,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Potatis kokt",
-     "type": "Tillbehör lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130992198,
-       "meals_id": 739971964,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Varma grönsaker",
-     "type": "Varma grönsaker",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130992199,
-       "meals_id": 739971968,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Bärkompott toppad med citron och saffranscréme",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130992201,
-       "meals_id": 739971970,
-       "name": "Dessert",
-       "color": "yellow",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Crepes med räkor och blandsallad",
-     "type": "Kvällsmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130992202,
-       "meals_id": 739971973,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Kycklingpytt med currydressing",
-     "type": "Veckans kvällsalternativ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130992203,
-       "meals_id": 739971978,
-       "name": "Fågel",
-       "color": "amber",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
@@ -192,7 +99,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -312,6 +219,148 @@
       {
        "id": 130992222,
        "meals_id": 739972056,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Thaigryta med kyckling och kokosmjölk",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992225,
+       "meals_id": 739972071,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Ris kokt",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992227,
+       "meals_id": 739972082,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Dragonfisk",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992228,
+       "meals_id": 739972085,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      },
+      {
+       "id": 130992229,
+       "meals_id": 739972085,
+       "name": "Gratäng",
+       "color": "amber",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Potatismos",
+     "type": "Tillbehör lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992230,
+       "meals_id": 739972090,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Råkost",
+     "type": "Råkost/sallad",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992232,
+       "meals_id": 739972097,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Varma grönsaker",
+     "type": "Varma grönsaker",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992233,
+       "meals_id": 739972101,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Äppelkräm",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992234,
+       "meals_id": 739972107,
+       "name": "Dessert",
+       "color": "yellow",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Broccoligratäng med stekt prinskorv",
+     "type": "Kvällsmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992235,
+       "meals_id": 739972111,
+       "name": "Gratäng",
+       "color": "amber",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Blodpudding med tärnat bacon",
+     "type": "Veckans kvällsalternativ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130992236,
+       "meals_id": 739972113,
        "name": "Gris",
        "color": "pink",
        "icon": "pork"

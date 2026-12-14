@@ -5,75 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ostpanerad kycklingschnitzel med champinjonsås och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324496319,
-       "meals_id": 739973499,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324496320,
-       "meals_id": 739973499,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324496321,
-       "meals_id": 739973499,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324496322,
-       "meals_id": 739973499,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Bärmousse med yoghurt",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 324496332,
-       "meals_id": 739973507,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Skink- och rotfruktsgratäng",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324496333,
-       "meals_id": 739973509,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324496334,
-       "meals_id": 739973509,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
@@ -141,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -210,6 +145,86 @@
        "id": 324496356,
        "meals_id": 739973548,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kokt fisk med ägg och persiljesås och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324496363,
+       "meals_id": 739973566,
+       "name": "Fisk"
+      },
+      {
+       "id": 324496364,
+       "meals_id": 739973566,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324496365,
+       "meals_id": 739973566,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496366,
+       "meals_id": 739973566,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Citronfromage",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 324496368,
+       "meals_id": 739973574,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496369,
+       "meals_id": 739973574,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och kycklingsås",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324496371,
+       "meals_id": 739973580,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496372,
+       "meals_id": 739973580,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496373,
+       "meals_id": 739973580,
+       "name": "Senap"
+      },
+      {
+       "id": 324496374,
+       "meals_id": 739973580,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

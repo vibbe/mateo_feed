@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +62,79 @@
        "id": 324502110,
        "meals_id": 739984847,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Green nuggets med stekt potatis och bearnaisesås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502111,
+       "meals_id": 739984856,
+       "name": "Vete"
+      },
+      {
+       "id": 324502112,
+       "meals_id": 739984856,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324502113,
+       "meals_id": 739984856,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324502114,
+       "meals_id": 739984856,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502115,
+       "meals_id": 739984856,
+       "name": "Ägg"
+      },
+      {
+       "id": 324502116,
+       "meals_id": 739984856,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklingpannbiff med stekt potatis och bearnaisesås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324502117,
+       "meals_id": 739984859,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324502118,
+       "meals_id": 739984859,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502119,
+       "meals_id": 739984859,
+       "name": "Ägg"
+      },
+      {
+       "id": 324502120,
+       "meals_id": 739984859,
+       "name": "Senap"
       }
      ],
      "labels": []

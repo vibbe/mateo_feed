@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt fisk med sandefjordsås och potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002932,
-       "meals_id": 740018739,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Kokos och hallonstubbe",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002933,
-       "meals_id": 740018740,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Mosrosor med baconröra",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002934,
-       "meals_id": 740018741,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
@@ -108,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -169,6 +118,71 @@
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tomatsoppa med topping och bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002942,
+       "meals_id": 740018763,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Skinksås med potatis och grönsaker",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002943,
+       "meals_id": 740018765,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Vad köket erbjuder",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002944,
+       "meals_id": 740018767,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Pytt i panna med stekt ägg och rödbetor",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002945,
+       "meals_id": 740018768,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
     }

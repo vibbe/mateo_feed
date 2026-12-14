@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -65,6 +57,49 @@
        "id": 324501579,
        "meals_id": 739983963,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rotfruktsmedaljong med lingon",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324501580,
+       "meals_id": 739983967,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding med lingon",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324501581,
+       "meals_id": 739983969,
+       "name": "Vete"
+      },
+      {
+       "id": 324501582,
+       "meals_id": 739983969,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324501583,
+       "meals_id": 739983969,
+       "name": "Råg"
       }
      ],
      "labels": []

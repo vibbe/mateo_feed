@@ -5,24 +5,16 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -38,6 +30,94 @@
        "id": 324488115,
        "meals_id": 739963961,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324488122,
+       "meals_id": 739963968,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488123,
+       "meals_id": 739963968,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324488124,
+       "meals_id": 739963968,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488125,
+       "meals_id": 739963968,
+       "name": "Senap"
+      },
+      {
+       "id": 324488126,
+       "meals_id": 739963968,
+       "name": "Ägg"
+      },
+      {
+       "id": 324488127,
+       "meals_id": 739963968,
+       "name": "Fisk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegetariskt julbord",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324488132,
+       "meals_id": 739963971,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488133,
+       "meals_id": 739963971,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324488134,
+       "meals_id": 739963971,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488135,
+       "meals_id": 739963971,
+       "name": "Senap"
+      },
+      {
+       "id": 324488136,
+       "meals_id": 739963971,
+       "name": "Ägg"
+      },
+      {
+       "id": 324488137,
+       "meals_id": 739963971,
+       "name": "Fisk"
+      },
+      {
+       "id": 324488138,
+       "meals_id": 739963971,
+       "name": "Selleri"
       }
      ],
      "labels": []

@@ -5,24 +5,16 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +72,84 @@
        "id": 324494300,
        "meals_id": 739970670,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pocherad fisk, dragonsås, potatis",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324494332,
+       "meals_id": 739970688,
+       "name": "Fisk"
+      },
+      {
+       "id": 324494333,
+       "meals_id": 739970688,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kikärtsbiff med dressing och havreris",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324494342,
+       "meals_id": 739970693,
+       "name": "Senap"
+      },
+      {
+       "id": 324494343,
+       "meals_id": 739970693,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324494344,
+       "meals_id": 739970693,
+       "name": "Ägg"
+      },
+      {
+       "id": 324494345,
+       "meals_id": 739970693,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324494346,
+       "meals_id": 739970693,
+       "name": "Vete"
+      },
+      {
+       "id": 324494347,
+       "meals_id": 739970693,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324494348,
+       "meals_id": 739970693,
+       "name": "Råg"
+      },
+      {
+       "id": 324494349,
+       "meals_id": 739970693,
+       "name": "Korn"
+      },
+      {
+       "id": 324494350,
+       "meals_id": 739970693,
+       "name": "Havre"
       }
      ],
      "labels": []

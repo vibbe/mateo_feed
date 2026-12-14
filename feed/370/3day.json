@@ -5,24 +5,16 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -101,6 +93,70 @@
       }
      ],
      "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk pytt i panna med kokt ägg, skivade rödbetor",
+     "type": "Alt1",
+     "allergens": [
+      {
+       "id": 324488900,
+       "meals_id": 739964834,
+       "name": "Ägg"
+      },
+      {
+       "id": 324488901,
+       "meals_id": 739964834,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": [
+      {
+       "id": 130990483,
+       "meals_id": 739964834,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Fiskgratäng med dillsås, kokt potatis",
+     "type": "Alt2",
+     "allergens": [
+      {
+       "id": 324488910,
+       "meals_id": 739964849,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488911,
+       "meals_id": 739964849,
+       "name": "Fisk"
+      },
+      {
+       "id": 324488912,
+       "meals_id": 739964849,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130990485,
+       "meals_id": 739964849,
+       "name": "Fisk",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
     }
    ],
    "relative": "tomorrow",

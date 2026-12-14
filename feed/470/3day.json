@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -54,6 +46,89 @@
        "id": 324503748,
        "meals_id": 739987290,
        "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Svartrotssoppa med mjukt bröd och pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503749,
+       "meals_id": 739987294,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503750,
+       "meals_id": 739987294,
+       "name": "Vete"
+      },
+      {
+       "id": 324503751,
+       "meals_id": 739987294,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324503752,
+       "meals_id": 739987294,
+       "name": "Råg"
+      },
+      {
+       "id": 324503753,
+       "meals_id": 739987294,
+       "name": "Korn"
+      },
+      {
+       "id": 324503754,
+       "meals_id": 739987294,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Svartrotssoppa med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503755,
+       "meals_id": 739987295,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503756,
+       "meals_id": 739987295,
+       "name": "Vete"
+      },
+      {
+       "id": 324503757,
+       "meals_id": 739987295,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324503758,
+       "meals_id": 739987295,
+       "name": "Råg"
+      },
+      {
+       "id": 324503759,
+       "meals_id": 739987295,
+       "name": "Korn"
+      },
+      {
+       "id": 324503760,
+       "meals_id": 739987295,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

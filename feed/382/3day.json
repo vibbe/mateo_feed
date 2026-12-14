@@ -5,100 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lutfisk, vitsås, potatis, ärter",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 324491870,
-       "meals_id": 739967805,
-       "name": "Fisk"
-      },
-      {
-       "id": 324491871,
-       "meals_id": 739967805,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Grekisk biff, brunsås, potatis, tricoloregrönsaker",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 324491879,
-       "meals_id": 739967809,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324491880,
-       "meals_id": 739967809,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324491881,
-       "meals_id": 739967809,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324491882,
-       "meals_id": 739967809,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Hallonmousse",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [
-      {
-       "id": 324491887,
-       "meals_id": 739967818,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324491888,
-       "meals_id": 739967818,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324491889,
-       "meals_id": 739967818,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324491890,
-       "meals_id": 739967818,
-       "name": "Mandel"
-      },
-      {
-       "id": 324491891,
-       "meals_id": 739967818,
-       "name": "Ägg"
-      },
-      {
-       "id": 324491892,
-       "meals_id": 739967818,
-       "name": "Hasselnöt"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
@@ -166,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -230,6 +140,70 @@
     },
     {
      "name": "Jordgubbssoppa",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lättpanerad fisk, kall sås med dill och gurka, potatis, ärter och morötter",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 324491965,
+       "meals_id": 739967895,
+       "name": "Senap"
+      },
+      {
+       "id": 324491966,
+       "meals_id": 739967895,
+       "name": "Ägg"
+      },
+      {
+       "id": 324491967,
+       "meals_id": 739967895,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324491968,
+       "meals_id": 739967895,
+       "name": "Fisk"
+      },
+      {
+       "id": 324491969,
+       "meals_id": 739967895,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324491970,
+       "meals_id": 739967895,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Broccoligratäng med skinka, potatis",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 324491984,
+       "meals_id": 739967900,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Tropisk kräm",
      "type": "Måltid 3 efterrätt",
      "allergens": [],
      "labels": []

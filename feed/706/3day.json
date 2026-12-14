@@ -5,24 +5,16 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +72,79 @@
        "id": 324488632,
        "meals_id": 739964527,
        "name": "Selleri"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sprödbakad sej med green & garlic och kokt potatis",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324488649,
+       "meals_id": 739964546,
+       "name": "Senap"
+      },
+      {
+       "id": 324488650,
+       "meals_id": 739964546,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488651,
+       "meals_id": 739964546,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488652,
+       "meals_id": 739964546,
+       "name": "Fisk"
+      },
+      {
+       "id": 324488653,
+       "meals_id": 739964546,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kikärtsbiffar med green & garlic och kokt potatis",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324488658,
+       "meals_id": 739964554,
+       "name": "Senap"
+      },
+      {
+       "id": 324488659,
+       "meals_id": 739964554,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488660,
+       "meals_id": 739964554,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488661,
+       "meals_id": 739964554,
+       "name": "Fisk"
+      },
+      {
+       "id": 324488662,
+       "meals_id": 739964554,
+       "name": "Vete"
       }
      ],
      "labels": []

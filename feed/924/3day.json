@@ -5,24 +5,16 @@
  "organization": "Kävlinge Utbildning",
  "organizationSlug": "kavlinge-utbildning",
  "county": "Skåne län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -38,6 +30,27 @@
     },
     {
      "name": "Ostsås med broccoli och bönor serveras med pasta",
+     "type": "Meny 2",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ljungens krispiga fisk serveras med potatis & kall sås",
+     "type": "Meny 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ugnsbakad potatis med krämig grönsaksröra",
      "type": "Meny 2",
      "allergens": [],
      "labels": []

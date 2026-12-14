@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -40,6 +32,59 @@
      "name": "Potatisbullar med tillbehör",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502621,
+       "meals_id": 739985881,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502622,
+       "meals_id": 739985881,
+       "name": "Ägg"
+      },
+      {
+       "id": 324502623,
+       "meals_id": 739985881,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324502624,
+       "meals_id": 739985883,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502625,
+       "meals_id": 739985883,
+       "name": "Ägg"
+      },
+      {
+       "id": 324502626,
+       "meals_id": 739985883,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     }
    ],

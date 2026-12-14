@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -100,6 +92,58 @@
        "id": 324499985,
        "meals_id": 739981878,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar med lingon",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding serveras med lingon",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324499986,
+       "meals_id": 739981887,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324499987,
+       "meals_id": 739981887,
+       "name": "Ägg"
+      },
+      {
+       "id": 324499988,
+       "meals_id": 739981887,
+       "name": "Senap"
+      },
+      {
+       "id": 324499989,
+       "meals_id": 739981887,
+       "name": "Vete"
+      },
+      {
+       "id": 324499990,
+       "meals_id": 739981887,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324499991,
+       "meals_id": 739981887,
+       "name": "Råg"
       }
      ],
      "labels": []

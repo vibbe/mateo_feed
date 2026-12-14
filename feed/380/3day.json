@@ -5,100 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lutfisk, vitsås, potatis, ärter",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324489439,
-       "meals_id": 739965567,
-       "name": "Fisk"
-      },
-      {
-       "id": 324489440,
-       "meals_id": 739965567,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Hallonmousse",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 324489443,
-       "meals_id": 739965575,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324489444,
-       "meals_id": 739965575,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324489445,
-       "meals_id": 739965575,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324489446,
-       "meals_id": 739965575,
-       "name": "Mandel"
-      },
-      {
-       "id": 324489447,
-       "meals_id": 739965575,
-       "name": "Ägg"
-      },
-      {
-       "id": 324489448,
-       "meals_id": 739965575,
-       "name": "Hasselnöt"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Grekisk biff, brunsås, potatis, tricoloregrönsaker",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324489450,
-       "meals_id": 739965579,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324489451,
-       "meals_id": 739965579,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324489452,
-       "meals_id": 739965579,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324489453,
-       "meals_id": 739965579,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
@@ -166,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -299,6 +209,104 @@
        "id": 324489526,
        "meals_id": 739965656,
        "name": "Laktos"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lättpanerad fisk, kall sås med dill och gurka, potatis, ärter och morötter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324489528,
+       "meals_id": 739965675,
+       "name": "Senap"
+      },
+      {
+       "id": 324489529,
+       "meals_id": 739965675,
+       "name": "Ägg"
+      },
+      {
+       "id": 324489530,
+       "meals_id": 739965675,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489531,
+       "meals_id": 739965675,
+       "name": "Fisk"
+      },
+      {
+       "id": 324489532,
+       "meals_id": 739965675,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324489533,
+       "meals_id": 739965675,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pannbiff, potatis, brunsås",
+     "type": "Lunch alt.",
+     "allergens": [
+      {
+       "id": 324489540,
+       "meals_id": 739965680,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489541,
+       "meals_id": 739965680,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324489542,
+       "meals_id": 739965680,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Tropisk kräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Broccoligratäng med skinka, potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324489547,
+       "meals_id": 739965689,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Grönsaksbiff, fetaoströra, potatis",
+     "type": "Middag alt.",
+     "allergens": [
+      {
+       "id": 324489554,
+       "meals_id": 739965694,
+       "name": "Mjölk"
       }
      ],
      "labels": []

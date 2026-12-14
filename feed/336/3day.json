@@ -5,24 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -88,6 +80,100 @@
       }
      ],
      "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Laxpanett serveras med kokt potatis och kall dillsås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324492723,
+       "meals_id": 739968560,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324492724,
+       "meals_id": 739968560,
+       "name": "Senap"
+      },
+      {
+       "id": 324492725,
+       "meals_id": 739968560,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324492726,
+       "meals_id": 739968560,
+       "name": "Vete"
+      },
+      {
+       "id": 324492727,
+       "meals_id": 739968560,
+       "name": "Fisk"
+      },
+      {
+       "id": 324492728,
+       "meals_id": 739968560,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991418,
+       "meals_id": 739968560,
+       "name": "Fisk",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Mjölk med smörgås och pålägg",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324492732,
+       "meals_id": 739968569,
+       "name": "Vete"
+      },
+      {
+       "id": 324492733,
+       "meals_id": 739968569,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324492734,
+       "meals_id": 739968569,
+       "name": "Havre"
+      },
+      {
+       "id": 324492735,
+       "meals_id": 739968569,
+       "name": "Råg"
+      },
+      {
+       "id": 324492736,
+       "meals_id": 739968569,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991419,
+       "meals_id": 739968569,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
     }
    ],
    "relative": "tomorrow",

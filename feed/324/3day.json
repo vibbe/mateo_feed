@@ -5,24 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-13",
- "built": "2026-12-13T09:58:05+00:00",
+ "today": "2026-12-14",
+ "built": "2026-12-14T10:39:09+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-13",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -81,6 +73,105 @@
       {
        "id": 130990264,
        "meals_id": 739964165,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Panerad fisk serveras med kokt potatis och remouladsås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324488370,
+       "meals_id": 739964196,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488371,
+       "meals_id": 739964196,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488372,
+       "meals_id": 739964196,
+       "name": "Senap"
+      },
+      {
+       "id": 324488373,
+       "meals_id": 739964196,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488374,
+       "meals_id": 739964196,
+       "name": "Fisk"
+      },
+      {
+       "id": 324488375,
+       "meals_id": 739964196,
+       "name": "Vete"
+      },
+      {
+       "id": 324488376,
+       "meals_id": 739964196,
+       "name": "Ägg"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130990271,
+       "meals_id": 739964196,
+       "name": "Fisk",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Mjölk med smörgås och pålägg",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324488379,
+       "meals_id": 739964209,
+       "name": "Vete"
+      },
+      {
+       "id": 324488380,
+       "meals_id": 739964209,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488381,
+       "meals_id": 739964209,
+       "name": "Havre"
+      },
+      {
+       "id": 324488382,
+       "meals_id": 739964209,
+       "name": "Råg"
+      },
+      {
+       "id": 324488383,
+       "meals_id": 739964209,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130990276,
+       "meals_id": 739964209,
        "name": "Mellanmål",
        "color": "green",
        "icon": null
