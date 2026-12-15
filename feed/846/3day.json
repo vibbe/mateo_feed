@@ -5,47 +5,10 @@
  "organization": "Mölndal - vård och omsorg\n",
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": "Lucia",
-   "meals": [
-    {
-     "name": "Skinkstek med gräddsås",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130993819,
-       "meals_id": 739978498,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Potatis kokt",
-     "type": "Tillbehör lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130993820,
-       "meals_id": 739978500,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -108,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -173,6 +136,63 @@
       {
        "id": 130993840,
        "meals_id": 739978538,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fisk med stuvad spenat",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Potatis kokt",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130993841,
+       "meals_id": 739978545,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Fläskgryta Rosmarie",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130993843,
+       "meals_id": 739978548,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Ris kokt",
+     "type": "Tillbehör lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130993845,
+       "meals_id": 739978550,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null

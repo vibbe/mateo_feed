@@ -5,18 +5,10 @@
  "organization": "Sundsvall",
  "organizationSlug": "sundsvall",
  "county": "Västernorrlands län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -29,7 +21,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -39,6 +31,21 @@
    "meals": [
     {
      "name": "Ugnsbakad fisk med ärtpesto och kokt potatis",
+     "type": "Dagens lunch ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Crispy schnitzel med ugnsrostad potatis och vitlöksyoghurt",
      "type": "Dagens lunch ",
      "allergens": [],
      "labels": []

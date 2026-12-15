@@ -5,80 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnsstekt laxfilé med hollandaiesås och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324495491,
-       "meals_id": 739972268,
-       "name": "Ägg"
-      },
-      {
-       "id": 324495492,
-       "meals_id": 739972268,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324495493,
-       "meals_id": 739972268,
-       "name": "Fisk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Saftig mjuk pepparkaka",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 324495497,
-       "meals_id": 739972273,
-       "name": "Ägg"
-      },
-      {
-       "id": 324495498,
-       "meals_id": 739972273,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324495499,
-       "meals_id": 739972273,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kalops med kokt potatis och rödbetor",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324495500,
-       "meals_id": 739972278,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324495501,
-       "meals_id": 739972278,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -150,7 +80,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -225,6 +155,60 @@
        "id": 324495538,
        "meals_id": 739972341,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fläskgryta med vitkål och morot serverad med kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324495543,
+       "meals_id": 739972363,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324495544,
+       "meals_id": 739972363,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Körsbärssoppa",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding med bacon och lingonsylt",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324495549,
+       "meals_id": 739972379,
+       "name": "Vete"
+      },
+      {
+       "id": 324495550,
+       "meals_id": 739972379,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324495551,
+       "meals_id": 739972379,
+       "name": "Råg"
       }
      ],
      "labels": []

@@ -5,80 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Plommonspäckad karré med äpple och rotsaker, gräddsås, potatis",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 324493114,
-       "meals_id": 739969136,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324493115,
-       "meals_id": 739969136,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324493116,
-       "meals_id": 739969136,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Stekt korv, blomkålsgratäng, potatis",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 324493117,
-       "meals_id": 739969143,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Mjuk pepparkaka med lingonfrosting",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [
-      {
-       "id": 324493118,
-       "meals_id": 739969149,
-       "name": "Ägg"
-      },
-      {
-       "id": 324493119,
-       "meals_id": 739969149,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324493120,
-       "meals_id": 739969149,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324493121,
-       "meals_id": 739969149,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -145,7 +75,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -204,6 +134,80 @@
     },
     {
      "name": "Tropisk kräm",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lasagne, pizzasallad",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 324493180,
+       "meals_id": 739969256,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493181,
+       "meals_id": 739969256,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324493182,
+       "meals_id": 739969256,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324493183,
+       "meals_id": 739969256,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493184,
+       "meals_id": 739969256,
+       "name": "Senap"
+      },
+      {
+       "id": 324493185,
+       "meals_id": 739969256,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korvgryta med potatis",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 324493195,
+       "meals_id": 739969263,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493196,
+       "meals_id": 739969263,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493197,
+       "meals_id": 739969263,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mangosoppa",
      "type": "Måltid 3 efterrätt",
      "allergens": [],
      "labels": []

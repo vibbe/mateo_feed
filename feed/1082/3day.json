@@ -5,47 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Plommonspäckad fläskkarré serveras med gräddsås och kokt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130999556,
-       "meals_id": 740007106,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Köttfärspaj med grönsallad",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130999557,
-       "meals_id": 740007111,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -80,7 +43,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -105,6 +68,43 @@
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Örtbakad fisk serveras med vitvinssås och kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130999571,
+       "meals_id": 740007167,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Pytt i panna med stekt ägg",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130999573,
+       "meals_id": 740007174,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
     }

@@ -5,18 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -68,7 +60,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -162,6 +154,85 @@
       {
        "id": 130991104,
        "meals_id": 739967485,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sprödbakad guldlax serveras med remouladsås och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324491517,
+       "meals_id": 739967503,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324491518,
+       "meals_id": 739967503,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324491519,
+       "meals_id": 739967503,
+       "name": "Senap"
+      },
+      {
+       "id": 324491520,
+       "meals_id": 739967503,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324491521,
+       "meals_id": 739967503,
+       "name": "Fisk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991110,
+       "meals_id": 739967503,
+       "name": "Fisk",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Smoothie med knäckebröd",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324491528,
+       "meals_id": 739967506,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324491529,
+       "meals_id": 739967506,
+       "name": "Råg"
+      },
+      {
+       "id": 324491530,
+       "meals_id": 739967506,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991113,
+       "meals_id": 739967506,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

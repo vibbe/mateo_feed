@@ -5,58 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fläskfile pepparsås potatisgratäng",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 324488097,
-       "meals_id": 739963949,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488098,
-       "meals_id": 739963949,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324488099,
-       "meals_id": 739963949,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488100,
-       "meals_id": 739963949,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Sjömansbiff",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 324488110,
-       "meals_id": 739963955,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -122,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -190,6 +142,74 @@
        "id": 324488213,
        "meals_id": 739964013,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skinksås, pasta",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 324488236,
+       "meals_id": 739964038,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488237,
+       "meals_id": 739964038,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488238,
+       "meals_id": 739964038,
+       "name": "Senap"
+      },
+      {
+       "id": 324488239,
+       "meals_id": 739964038,
+       "name": "Vete"
+      },
+      {
+       "id": 324488240,
+       "meals_id": 739964038,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Varmkorv med mos, gurksallad",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 324488255,
+       "meals_id": 739964043,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488256,
+       "meals_id": 739964043,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488257,
+       "meals_id": 739964043,
+       "name": "Senap"
+      },
+      {
+       "id": 324488258,
+       "meals_id": 739964043,
+       "name": "Ägg"
       }
      ],
      "labels": []

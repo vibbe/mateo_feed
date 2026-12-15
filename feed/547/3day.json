@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -35,7 +27,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -83,6 +75,94 @@
        "id": 324501193,
        "meals_id": 739983486,
        "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324501194,
+       "meals_id": 739983495,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324501195,
+       "meals_id": 739983495,
+       "name": "Selleri"
+      },
+      {
+       "id": 324501196,
+       "meals_id": 739983495,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324501197,
+       "meals_id": 739983495,
+       "name": "Vete"
+      },
+      {
+       "id": 324501198,
+       "meals_id": 739983495,
+       "name": "Senap"
+      },
+      {
+       "id": 324501199,
+       "meals_id": 739983495,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324501200,
+       "meals_id": 739983495,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jullunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324501201,
+       "meals_id": 739983497,
+       "name": "Fisk"
+      },
+      {
+       "id": 324501202,
+       "meals_id": 739983497,
+       "name": "Senap"
+      },
+      {
+       "id": 324501203,
+       "meals_id": 739983497,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324501204,
+       "meals_id": 739983497,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324501205,
+       "meals_id": 739983497,
+       "name": "Ägg"
+      },
+      {
+       "id": 324501206,
+       "meals_id": 739983497,
+       "name": "Vete"
       }
      ],
      "labels": []

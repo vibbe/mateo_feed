@@ -5,60 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lutfisk, vitsås, kokt potatis, gröna ärtor",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324496982,
-       "meals_id": 739974419,
-       "name": "Fisk"
-      },
-      {
-       "id": 324496983,
-       "meals_id": 739974419,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ris a´la malta med saftsås",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 324496984,
-       "meals_id": 739974422,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Skinkfrestelse med grönsallad",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324496999,
-       "meals_id": 739974429,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -120,7 +70,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -185,6 +135,101 @@
        "id": 324497051,
        "meals_id": 739974477,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt strömming, potatismos, skirat smör, ärter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324497064,
+       "meals_id": 739974497,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324497065,
+       "meals_id": 739974497,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324497066,
+       "meals_id": 739974497,
+       "name": "Fisk"
+      },
+      {
+       "id": 324497067,
+       "meals_id": 739974497,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324497068,
+       "meals_id": 739974497,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kanelstekta äpplen med glass",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 324497071,
+       "meals_id": 739974502,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324497072,
+       "meals_id": 739974502,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Gräddstuvad pytt i panna med stekt ägg och rödbetor",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324497073,
+       "meals_id": 739974510,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324497074,
+       "meals_id": 739974510,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324497075,
+       "meals_id": 739974510,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324497076,
+       "meals_id": 739974510,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324497077,
+       "meals_id": 739974510,
+       "name": "Ägg"
+      },
+      {
+       "id": 324497078,
+       "meals_id": 739974510,
+       "name": "Senap"
       }
      ],
      "labels": []

@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -29,7 +21,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -55,6 +47,57 @@
        "id": 324502747,
        "meals_id": 739986099,
        "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "fiskbullar i dillsås och potatis",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502748,
+       "meals_id": 739986109,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324502749,
+       "meals_id": 739986109,
+       "name": "Selleri"
+      },
+      {
+       "id": 324502750,
+       "meals_id": 739986109,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502751,
+       "meals_id": 739986109,
+       "name": "Vete"
+      },
+      {
+       "id": 324502752,
+       "meals_id": 739986109,
+       "name": "Senap"
+      },
+      {
+       "id": 324502753,
+       "meals_id": 739986109,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324502754,
+       "meals_id": 739986109,
+       "name": "Ägg"
       }
      ],
      "labels": []

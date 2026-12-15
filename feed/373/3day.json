@@ -5,18 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -77,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -145,6 +137,104 @@
        "id": 324492382,
        "meals_id": 739968292,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Litet julbord",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324492397,
+       "meals_id": 739968309,
+       "name": "Senap"
+      },
+      {
+       "id": 324492398,
+       "meals_id": 739968309,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324492399,
+       "meals_id": 739968309,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324492400,
+       "meals_id": 739968309,
+       "name": "Vete"
+      },
+      {
+       "id": 324492401,
+       "meals_id": 739968309,
+       "name": "Råg"
+      },
+      {
+       "id": 324492402,
+       "meals_id": 739968309,
+       "name": "Korn"
+      },
+      {
+       "id": 324492403,
+       "meals_id": 739968309,
+       "name": "Fisk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Litet vegetariskt julbord",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324492414,
+       "meals_id": 739968316,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324492415,
+       "meals_id": 739968316,
+       "name": "Senap"
+      },
+      {
+       "id": 324492416,
+       "meals_id": 739968316,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324492417,
+       "meals_id": 739968316,
+       "name": "Vete"
+      },
+      {
+       "id": 324492418,
+       "meals_id": 739968316,
+       "name": "Råg"
+      },
+      {
+       "id": 324492419,
+       "meals_id": 739968316,
+       "name": "Korn"
+      },
+      {
+       "id": 324492420,
+       "meals_id": 739968316,
+       "name": "Fisk"
+      },
+      {
+       "id": 324492421,
+       "meals_id": 739968316,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

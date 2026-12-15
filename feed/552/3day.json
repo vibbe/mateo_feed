@@ -5,73 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kalkon med sås & rödkål samt potatis",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 324484150,
-       "meals_id": 739958909,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324484151,
-       "meals_id": 739958909,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324484152,
-       "meals_id": 739958909,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Julskinka med brunkål & vörtbröd",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 324484154,
-       "meals_id": 739958916,
-       "name": "Vete"
-      },
-      {
-       "id": 324484155,
-       "meals_id": 739958916,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324484156,
-       "meals_id": 739958916,
-       "name": "Korn"
-      },
-      {
-       "id": 324484157,
-       "meals_id": 739958916,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324484158,
-       "meals_id": 739958916,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -127,7 +64,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -200,6 +137,74 @@
        "id": 324484199,
        "meals_id": 739958951,
        "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv med stekt potatis & sås",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 324484200,
+       "meals_id": 739958966,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484201,
+       "meals_id": 739958966,
+       "name": "Senap"
+      },
+      {
+       "id": 324484202,
+       "meals_id": 739958966,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Varm smörgås",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 324484208,
+       "meals_id": 739958969,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484209,
+       "meals_id": 739958969,
+       "name": "Vete"
+      },
+      {
+       "id": 324484210,
+       "meals_id": 739958969,
+       "name": "Korn"
+      },
+      {
+       "id": 324484211,
+       "meals_id": 739958969,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324484212,
+       "meals_id": 739958969,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484213,
+       "meals_id": 739958969,
+       "name": "Laktos"
       }
      ],
      "labels": []

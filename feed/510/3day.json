@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -51,7 +43,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -134,6 +126,79 @@
        "id": 324505786,
        "meals_id": 739989371,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pastagratäng vegitarisk",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324505787,
+       "meals_id": 739989378,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324505788,
+       "meals_id": 739989378,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324505789,
+       "meals_id": 739989378,
+       "name": "Vete"
+      },
+      {
+       "id": 324505790,
+       "meals_id": 739989378,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324505791,
+       "meals_id": 739989378,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324505792,
+       "meals_id": 739989380,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324505793,
+       "meals_id": 739989380,
+       "name": "Vete"
+      },
+      {
+       "id": 324505794,
+       "meals_id": 739989380,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324505795,
+       "meals_id": 739989380,
+       "name": "Senap"
+      },
+      {
+       "id": 324505796,
+       "meals_id": 739989380,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -51,7 +43,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -134,6 +126,79 @@
        "id": 324501430,
        "meals_id": 739983774,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324501431,
+       "meals_id": 739983779,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324501432,
+       "meals_id": 739983779,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324501433,
+       "meals_id": 739983779,
+       "name": "Senap"
+      },
+      {
+       "id": 324501434,
+       "meals_id": 739983779,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324501435,
+       "meals_id": 739983779,
+       "name": "Vete"
+      },
+      {
+       "id": 324501436,
+       "meals_id": 739983779,
+       "name": "Råg"
+      },
+      {
+       "id": 324501437,
+       "meals_id": 739983779,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskgratäng med dill o citron samt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324501438,
+       "meals_id": 739983780,
+       "name": "Fisk"
+      },
+      {
+       "id": 324501439,
+       "meals_id": 739983780,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324501440,
+       "meals_id": 739983780,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

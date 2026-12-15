@@ -5,68 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lutfisk med vitsås, kokt potatis och ärtor",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997290,
-       "meals_id": 739997704,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Saffransruta",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997292,
-       "meals_id": 739997706,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Risgrynsgröt och skinksmörgås",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997296,
-       "meals_id": 739997716,
-       "name": "Vegetarisk",
-       "color": "teal",
-       "icon": "vegetarian"
-      },
-      {
-       "id": 130997297,
-       "meals_id": 739997716,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -115,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -162,6 +104,64 @@
        "name": "Fisk & skaldjur",
        "color": "light-blue",
        "icon": "fish"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kokt köttkorv med senapskräm, kokt potatis och buljongkokta rotfrukter",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997318,
+       "meals_id": 739997790,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
+      },
+      {
+       "id": 130997319,
+       "meals_id": 739997790,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Fruktkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997321,
+       "meals_id": 739997799,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Kycklingpytt med kall currysås och grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997324,
+       "meals_id": 739997806,
+       "name": "Kyckling",
+       "color": "yellow",
+       "icon": "chicken"
       }
      ]
     }

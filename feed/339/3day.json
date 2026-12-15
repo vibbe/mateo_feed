@@ -5,24 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -30,6 +22,89 @@
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Liten julbuffe",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493450,
+       "meals_id": 739969522,
+       "name": "Vete"
+      },
+      {
+       "id": 324493451,
+       "meals_id": 739969522,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324493452,
+       "meals_id": 739969522,
+       "name": "Havre"
+      },
+      {
+       "id": 324493453,
+       "meals_id": 739969522,
+       "name": "Selleri"
+      },
+      {
+       "id": 324493454,
+       "meals_id": 739969522,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493455,
+       "meals_id": 739969522,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991663,
+       "meals_id": 739969522,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991664,
+       "meals_id": 739969522,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324493459,
+       "meals_id": 739969527,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324493460,
+       "meals_id": 739969527,
+       "name": "Fisk"
+      },
+      {
+       "id": 324493461,
+       "meals_id": 739969527,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

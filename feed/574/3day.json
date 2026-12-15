@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -55,7 +47,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -81,6 +73,37 @@
        "id": 324507866,
        "meals_id": 739991418,
        "name": "Selleri"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fisk, kok potatis, fisk dressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324507867,
+       "meals_id": 739991421,
+       "name": "Fisk"
+      },
+      {
+       "id": 324507868,
+       "meals_id": 739991421,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324507869,
+       "meals_id": 739991421,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

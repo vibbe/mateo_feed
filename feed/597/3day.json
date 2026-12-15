@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-14",
- "built": "2026-12-14T10:39:09+00:00",
+ "today": "2026-12-15",
+ "built": "2026-12-15T16:41:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-14",
    "weekday": "Måndag",
@@ -52,7 +44,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -85,6 +77,79 @@
        "id": 324508208,
        "meals_id": 739991577,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch (veg)",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324508209,
+       "meals_id": 739991578,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324508210,
+       "meals_id": 739991578,
+       "name": "Selleri"
+      },
+      {
+       "id": 324508211,
+       "meals_id": 739991578,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324508212,
+       "meals_id": 739991578,
+       "name": "Vete"
+      },
+      {
+       "id": 324508213,
+       "meals_id": 739991578,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jullunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324508214,
+       "meals_id": 739991579,
+       "name": "Fisk"
+      },
+      {
+       "id": 324508215,
+       "meals_id": 739991579,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324508216,
+       "meals_id": 739991579,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324508217,
+       "meals_id": 739991579,
+       "name": "Vete"
+      },
+      {
+       "id": 324508218,
+       "meals_id": 739991579,
+       "name": "Senap"
       }
      ],
      "labels": []
