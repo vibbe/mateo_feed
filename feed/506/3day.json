@@ -5,68 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sojastroganoff med Havreris",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324505239,
-       "meals_id": 739988816,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Korvstroganoff med havreris",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324505240,
-       "meals_id": 739988818,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324505241,
-       "meals_id": 739988818,
-       "name": "Vete"
-      },
-      {
-       "id": 324505242,
-       "meals_id": 739988818,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324505243,
-       "meals_id": 739988818,
-       "name": "Havre"
-      },
-      {
-       "id": 324505244,
-       "meals_id": 739988818,
-       "name": "Råg"
-      },
-      {
-       "id": 324505245,
-       "meals_id": 739988818,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -147,7 +89,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -215,6 +157,59 @@
        "id": 324505267,
        "meals_id": 739988828,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Panerad vegetarisk schnitzel med örtsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324505268,
+       "meals_id": 739988830,
+       "name": "Vete"
+      },
+      {
+       "id": 324505269,
+       "meals_id": 739988830,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskpanetter med kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324505270,
+       "meals_id": 739988831,
+       "name": "Vete"
+      },
+      {
+       "id": 324505271,
+       "meals_id": 739988831,
+       "name": "Fisk"
+      },
+      {
+       "id": 324505272,
+       "meals_id": 739988831,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324505273,
+       "meals_id": 739988831,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

@@ -5,47 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt falukorv och pasta alt bulgur",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130996355,
-       "meals_id": 739992825,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Stekt sojakorv med pasta alt bulgur",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130996357,
-       "meals_id": 739992831,
-       "name": "Grönsaksrätt",
-       "color": "lime",
-       "icon": "climate"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -87,7 +50,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -117,6 +80,50 @@
       {
        "id": 130996369,
        "meals_id": 739992899,
+       "name": "Vegetarisk",
+       "color": "teal",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar, prinskorv, julskinka, rödbetssallad och kokt potatis",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130996371,
+       "meals_id": 739992928,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      },
+      {
+       "id": 130996372,
+       "meals_id": 739992928,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Vegobullar, vegokorv, vegetarisk julskinka, rödbetssallad och kokt potatis",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130996373,
+       "meals_id": 739992934,
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"

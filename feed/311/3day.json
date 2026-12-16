@@ -5,33 +5,10 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Chili con pollo serveras med bulgur",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995496,
-       "meals_id": 739983187,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -44,7 +21,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -63,6 +40,36 @@
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tomatsoppa serveras med mjukt bröd och färskost",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995498,
+       "meals_id": 739983208,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      },
+      {
+       "id": 130995499,
+       "meals_id": 739983208,
+       "name": "Soppa",
+       "color": "amber",
+       "icon": "soup"
       }
      ]
     }

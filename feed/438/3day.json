@@ -5,73 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med skinksås",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324490721,
-       "meals_id": 739966845,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324490722,
-       "meals_id": 739966845,
-       "name": "Senap"
-      },
-      {
-       "id": 324490723,
-       "meals_id": 739966845,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324490724,
-       "meals_id": 739966845,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pasta med het grönsakssås",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 324490738,
-       "meals_id": 739966857,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324490739,
-       "meals_id": 739966857,
-       "name": "Senap"
-      },
-      {
-       "id": 324490740,
-       "meals_id": 739966857,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324490741,
-       "meals_id": 739966857,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -147,7 +84,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -190,6 +127,74 @@
        "id": 324490834,
        "meals_id": 739966916,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegoschnitzel, sötsur sås, ris",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324490860,
+       "meals_id": 739966936,
+       "name": "Senap"
+      },
+      {
+       "id": 324490861,
+       "meals_id": 739966936,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324490862,
+       "meals_id": 739966936,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324490863,
+       "meals_id": 739966936,
+       "name": "Vete"
+      },
+      {
+       "id": 324490864,
+       "meals_id": 739966936,
+       "name": "Ärta"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegotacopaj",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324490875,
+       "meals_id": 739966942,
+       "name": "Vete"
+      },
+      {
+       "id": 324490876,
+       "meals_id": 739966942,
+       "name": "Havre"
+      },
+      {
+       "id": 324490877,
+       "meals_id": 739966942,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324490878,
+       "meals_id": 739966942,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,137 +5,10 @@
  "organization": "Mölndal - vård och omsorg\n",
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kassler med champinjonsås",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130991577,
-       "meals_id": 739969314,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Stekt potatis",
-     "type": "Tillbehör lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130991578,
-       "meals_id": 739969320,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Nachogratinerad fisk med tacosmak",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130991579,
-       "meals_id": 739969322,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Potatismos",
-     "type": "Tillbehör lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130991580,
-       "meals_id": 739969325,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Råkost",
-     "type": "Råkost/sallad",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130991582,
-       "meals_id": 739969329,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Varma grönsaker",
-     "type": "Varma grönsaker",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130991583,
-       "meals_id": 739969335,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Nyponsoppa med mandelsmaksatt grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Stekt ris med kyckling, paprika, majs och ärtor med Aioli",
-     "type": "Kvällsmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130991587,
-       "meals_id": 739969340,
-       "name": "Fågel",
-       "color": "amber",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Blodpudding med tärnat bacon",
-     "type": "Veckans kvällsalternativ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130991588,
-       "meals_id": 739969344,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -275,7 +148,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -395,6 +268,99 @@
       {
        "id": 130991627,
        "meals_id": 739969446,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kålsoppa med köttkorv, bröd",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130991631,
+       "meals_id": 739969456,
+       "name": "Soppa",
+       "color": "brown",
+       "icon": "soup"
+      },
+      {
+       "id": 130991632,
+       "meals_id": 739969456,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Fransk fisksoppa med saffran och aioli, bröd",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130991635,
+       "meals_id": 739969460,
+       "name": "Soppa",
+       "color": "brown",
+       "icon": "soup"
+      },
+      {
+       "id": 130991636,
+       "meals_id": 739969460,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Hemmagjord Risifrutti med sylt",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130991637,
+       "meals_id": 739969462,
+       "name": "Dessert",
+       "color": "yellow",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Kebabpytt med dressing",
+     "type": "Kvällsmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130991638,
+       "meals_id": 739969466,
+       "name": "nötkött",
+       "color": "deep-orange",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Blodpudding med tärnat bacon",
+     "type": "Veckans kvällsalternativ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130991640,
+       "meals_id": 739969468,
        "name": "Gris",
        "color": "pink",
        "icon": "pork"

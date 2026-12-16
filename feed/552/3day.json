@@ -5,68 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärssås med spaghetti",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 324484159,
-       "meals_id": 739958927,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324484160,
-       "meals_id": 739958927,
-       "name": "Senap"
-      },
-      {
-       "id": 324484161,
-       "meals_id": 739958927,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324484162,
-       "meals_id": 739958927,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "skogssvampsoppa med parmesansticks",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 324484163,
-       "meals_id": 739958934,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324484164,
-       "meals_id": 739958934,
-       "name": "Ägg"
-      },
-      {
-       "id": 324484165,
-       "meals_id": 739958934,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -142,7 +84,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -204,6 +146,64 @@
       {
        "id": 324484213,
        "meals_id": 739958969,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tomatsoppa med hembaktbröd",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 324484220,
+       "meals_id": 739958989,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324484221,
+       "meals_id": 739958989,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484222,
+       "meals_id": 739958989,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484223,
+       "meals_id": 739958989,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484224,
+       "meals_id": 739958989,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Färsbiff-låda med potatismos och sås",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 324484225,
+       "meals_id": 739958991,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484226,
+       "meals_id": 739958991,
        "name": "Laktos"
       }
      ],

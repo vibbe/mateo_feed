@@ -5,78 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklingsoppa, mjukt bröd",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 324488146,
-       "meals_id": 739963978,
-       "name": "Selleri"
-      },
-      {
-       "id": 324488147,
-       "meals_id": 739963978,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488148,
-       "meals_id": 739963978,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488149,
-       "meals_id": 739963978,
-       "name": "Vete"
-      },
-      {
-       "id": 324488150,
-       "meals_id": 739963978,
-       "name": "Råg"
-      },
-      {
-       "id": 324488151,
-       "meals_id": 739963978,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Plättar, syltgrädde",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 324488154,
-       "meals_id": 739963986,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488155,
-       "meals_id": 739963986,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488156,
-       "meals_id": 739963986,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -147,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -210,6 +142,63 @@
        "id": 324488258,
        "meals_id": 739964043,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Panerad fisk, kallsås, potatis",
+     "type": "Lunch ML",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Hamburgare, bröd, dressing och mos",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 324488269,
+       "meals_id": 739964068,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488270,
+       "meals_id": 739964068,
+       "name": "Vete"
+      },
+      {
+       "id": 324488271,
+       "meals_id": 739964068,
+       "name": "Sesamfrön"
+      },
+      {
+       "id": 324488272,
+       "meals_id": 739964068,
+       "name": "Senap"
+      },
+      {
+       "id": 324488273,
+       "meals_id": 739964068,
+       "name": "Ägg"
+      },
+      {
+       "id": 324488274,
+       "meals_id": 739964068,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488275,
+       "meals_id": 739964068,
+       "name": "Mjölk"
       }
      ],
      "labels": []

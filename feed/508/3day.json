@@ -5,58 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Currygryta med stekt potatis",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324505586,
-       "meals_id": 739989146,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324505587,
-       "meals_id": 739989146,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324505588,
-       "meals_id": 739989146,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Citronkyckling med stekt potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324505589,
-       "meals_id": 739989147,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324505590,
-       "meals_id": 739989147,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -95,7 +47,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -107,6 +59,94 @@
      "name": "Potatisbullar med lingon",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324505596,
+       "meals_id": 739989159,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324505597,
+       "meals_id": 739989159,
+       "name": "Selleri"
+      },
+      {
+       "id": 324505598,
+       "meals_id": 739989159,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324505599,
+       "meals_id": 739989159,
+       "name": "Vete"
+      },
+      {
+       "id": 324505600,
+       "meals_id": 739989159,
+       "name": "Senap"
+      },
+      {
+       "id": 324505601,
+       "meals_id": 739989159,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324505602,
+       "meals_id": 739989159,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Jullunch",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324505603,
+       "meals_id": 739989160,
+       "name": "Fisk"
+      },
+      {
+       "id": 324505604,
+       "meals_id": 739989160,
+       "name": "Senap"
+      },
+      {
+       "id": 324505605,
+       "meals_id": 739989160,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324505606,
+       "meals_id": 739989160,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324505607,
+       "meals_id": 739989160,
+       "name": "Ägg"
+      },
+      {
+       "id": 324505608,
+       "meals_id": 739989160,
+       "name": "Vete"
+      }
+     ],
      "labels": []
     }
    ],

@@ -5,36 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ravioli tomatsås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324504733,
-       "meals_id": 739988209,
-       "name": "Vete"
-      },
-      {
-       "id": 324504734,
-       "meals_id": 739988209,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -63,7 +37,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +49,59 @@
      "name": "JUL LUNCH",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk LASAGNE",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324504738,
+       "meals_id": 739988223,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324504739,
+       "meals_id": 739988223,
+       "name": "Vete"
+      },
+      {
+       "id": 324504740,
+       "meals_id": 739988223,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324504741,
+       "meals_id": 739988223,
+       "name": "Senap"
+      },
+      {
+       "id": 324504742,
+       "meals_id": 739988223,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "LASAGNE",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324504743,
+       "meals_id": 739988224,
+       "name": "Selleri"
+      }
+     ],
      "labels": []
     }
    ],

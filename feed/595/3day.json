@@ -5,74 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Chili con carne, ris och smörslungad majs",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Fruktsoppa, vaniljgrädde",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 324496349,
-       "meals_id": 739973543,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Makaronipudding med lingonsylt och rårivna morötter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324496357,
-       "meals_id": 739973550,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324496358,
-       "meals_id": 739973550,
-       "name": "Senap"
-      },
-      {
-       "id": 324496359,
-       "meals_id": 739973550,
-       "name": "Vete"
-      },
-      {
-       "id": 324496360,
-       "meals_id": 739973550,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324496361,
-       "meals_id": 739973550,
-       "name": "Ägg"
-      },
-      {
-       "id": 324496362,
-       "meals_id": 739973550,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -140,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -229,6 +165,96 @@
       {
        "id": 324496417,
        "meals_id": 739973623,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ärtsoppa med hembakt mjukt bröd och ost",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324496435,
+       "meals_id": 739973648,
+       "name": "Laktos"
+      },
+      {
+       "id": 324496436,
+       "meals_id": 739973648,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496437,
+       "meals_id": 739973648,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496438,
+       "meals_id": 739973648,
+       "name": "Havre"
+      },
+      {
+       "id": 324496439,
+       "meals_id": 739973648,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pannkaka med vispad grädde och sylt",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 324496442,
+       "meals_id": 739973650,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496443,
+       "meals_id": 739973650,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496444,
+       "meals_id": 739973650,
+       "name": "Vete"
+      },
+      {
+       "id": 324496445,
+       "meals_id": 739973650,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lunchkorv, senapssås, potatis, morötter",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324496448,
+       "meals_id": 739973660,
+       "name": "Selleri"
+      },
+      {
+       "id": 324496449,
+       "meals_id": 739973660,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496450,
+       "meals_id": 739973660,
        "name": "Senap"
       }
      ],

@@ -5,79 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pytt i panna med gräddsås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324497104,
-       "meals_id": 739974550,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Äppelkräm med mjölk",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Krämig rotsaksoppa med mjukt bröd och pålägg",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324497105,
-       "meals_id": 739974559,
-       "name": "Selleri"
-      },
-      {
-       "id": 324497106,
-       "meals_id": 739974559,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324497107,
-       "meals_id": 739974559,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324497108,
-       "meals_id": 739974559,
-       "name": "Vete"
-      },
-      {
-       "id": 324497109,
-       "meals_id": 739974559,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324497110,
-       "meals_id": 739974559,
-       "name": "Råg"
-      },
-      {
-       "id": 324497111,
-       "meals_id": 739974559,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -160,7 +91,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -209,6 +140,65 @@
        "id": 324497161,
        "meals_id": 739974626,
        "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ärtsoppa med fläsk",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ugnspannkaka dessert",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 324497162,
+       "meals_id": 739974658,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324497163,
+       "meals_id": 739974658,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324497164,
+       "meals_id": 739974658,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blomkåls- och korvgratäng med kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324497165,
+       "meals_id": 739974664,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324497166,
+       "meals_id": 739974664,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324497167,
+       "meals_id": 739974664,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

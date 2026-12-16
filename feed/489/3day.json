@@ -5,47 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pytt i panna med ärt- och bondböna, vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324500431,
-       "meals_id": 739982452,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324500432,
-       "meals_id": 739982452,
-       "name": "Ägg"
-      },
-      {
-       "id": 324500433,
-       "meals_id": 739982452,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklingpytt i panna",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -126,7 +89,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -209,6 +172,79 @@
        "id": 324500458,
        "meals_id": 739982474,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med pastasås vegonara",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324500459,
+       "meals_id": 739982480,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324500460,
+       "meals_id": 739982480,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324500461,
+       "meals_id": 739982480,
+       "name": "Vete"
+      },
+      {
+       "id": 324500462,
+       "meals_id": 739982480,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324500463,
+       "meals_id": 739982480,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med skinka",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324500464,
+       "meals_id": 739982484,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324500465,
+       "meals_id": 739982484,
+       "name": "Senap"
+      },
+      {
+       "id": 324500466,
+       "meals_id": 739982484,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324500467,
+       "meals_id": 739982484,
+       "name": "Selleri"
+      },
+      {
+       "id": 324500468,
+       "meals_id": 739982484,
+       "name": "Mjölk"
       }
      ],
      "labels": []

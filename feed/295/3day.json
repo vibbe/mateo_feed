@@ -5,65 +5,10 @@
  "organization": "Mölndal - Skola och förskola",
  "organizationSlug": "molndal",
  "county": "Västra Götalands län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Frukost yoghurt",
-     "type": "Frukost",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kikärts curry serveras med nudlar",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130994856,
-       "meals_id": 739981192,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Rotfruktsgratäng med svamp och linser",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Salladsbuffé",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130994858,
-       "meals_id": 739981196,
-       "name": "Tillbehör",
-       "color": "light-green",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Mellanmål",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -124,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -152,6 +97,61 @@
       {
        "id": 130994866,
        "meals_id": 739981224,
+       "name": "Tillbehör",
+       "color": "light-green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Frukost grahamsgröt",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets val",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets val av vegetarisk",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130994869,
+       "meals_id": 739981236,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Salladsbuffé, Soppa",
+     "type": "Salladsbuffé",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130994871,
+       "meals_id": 739981238,
        "name": "Tillbehör",
        "color": "light-green",
        "icon": null

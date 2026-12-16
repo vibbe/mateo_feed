@@ -5,68 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Bulgur bryani, vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324500635,
-       "meals_id": 739982748,
-       "name": "Vete"
-      },
-      {
-       "id": 324500636,
-       "meals_id": 739982748,
-       "name": "Senap"
-      },
-      {
-       "id": 324500637,
-       "meals_id": 739982748,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324500638,
-       "meals_id": 739982748,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kyckling pytt i panna, vitlöksdressing, rödbetor",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324500639,
-       "meals_id": 739982750,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324500640,
-       "meals_id": 739982750,
-       "name": "Ägg"
-      },
-      {
-       "id": 324500641,
-       "meals_id": 739982750,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -85,7 +27,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -165,6 +107,53 @@
        "name": "Mjölk"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tacosoppa, mjuktbröd, röror",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324500655,
+       "meals_id": 739982778,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324500656,
+       "meals_id": 739982778,
+       "name": "Vete"
+      },
+      {
+       "id": 324500657,
+       "meals_id": 739982778,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324500658,
+       "meals_id": 739982778,
+       "name": "Råg"
+      },
+      {
+       "id": 324500659,
+       "meals_id": 739982778,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 2",
+     "allergens": [],
      "labels": []
     }
    ],

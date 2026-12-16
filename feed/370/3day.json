@@ -5,91 +5,10 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ostgratinerad tacogratäng",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 324488871,
-       "meals_id": 739964807,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488872,
-       "meals_id": 739964807,
-       "name": "Ägg"
-      },
-      {
-       "id": 324488873,
-       "meals_id": 739964807,
-       "name": "Laktos"
-      },
-      {
-       "id": 324488874,
-       "meals_id": 739964807,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": [
-      {
-       "id": 130990471,
-       "meals_id": 739964807,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Risgrynsgröt med tillbehör",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 324488890,
-       "meals_id": 739964819,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488891,
-       "meals_id": 739964819,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488892,
-       "meals_id": 739964819,
-       "name": "Vete"
-      },
-      {
-       "id": 324488893,
-       "meals_id": 739964819,
-       "name": "Sesamfrön"
-      },
-      {
-       "id": 324488894,
-       "meals_id": 739964819,
-       "name": "Senap"
-      },
-      {
-       "id": 324488895,
-       "meals_id": 739964819,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -151,7 +70,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -206,6 +125,152 @@
        "name": "Kyckling ",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch Vegetarisk Skola/Förskola",
+     "type": "Alt1",
+     "allergens": [
+      {
+       "id": 324488946,
+       "meals_id": 739964904,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488947,
+       "meals_id": 739964904,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324488948,
+       "meals_id": 739964904,
+       "name": "Ägg"
+      },
+      {
+       "id": 324488949,
+       "meals_id": 739964904,
+       "name": "Senap"
+      },
+      {
+       "id": 324488950,
+       "meals_id": 739964904,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488951,
+       "meals_id": 739964904,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488952,
+       "meals_id": 739964904,
+       "name": "Vete"
+      },
+      {
+       "id": 324488953,
+       "meals_id": 739964904,
+       "name": "Sesamfrön"
+      },
+      {
+       "id": 324488954,
+       "meals_id": 739964904,
+       "name": "Selleri"
+      },
+      {
+       "id": 324488955,
+       "meals_id": 739964904,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130990504,
+       "meals_id": 739964904,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Jullunch Skola/Förskola",
+     "type": "Alt2",
+     "allergens": [
+      {
+       "id": 324488960,
+       "meals_id": 739964918,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488961,
+       "meals_id": 739964918,
+       "name": "Fisk"
+      },
+      {
+       "id": 324488962,
+       "meals_id": 739964918,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488963,
+       "meals_id": 739964918,
+       "name": "Laktos"
+      },
+      {
+       "id": 324488964,
+       "meals_id": 739964918,
+       "name": "Vete"
+      },
+      {
+       "id": 324488965,
+       "meals_id": 739964918,
+       "name": "Ägg"
+      },
+      {
+       "id": 324488966,
+       "meals_id": 739964918,
+       "name": "Senap"
+      },
+      {
+       "id": 324488967,
+       "meals_id": 739964918,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488968,
+       "meals_id": 739964918,
+       "name": "Sesamfrön"
+      },
+      {
+       "id": 324488969,
+       "meals_id": 739964918,
+       "name": "Selleri"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130990507,
+       "meals_id": 739964918,
+       "name": "Fläskkött",
+       "color": "green",
+       "icon": "pork"
+      },
+      {
+       "id": 130990508,
+       "meals_id": 739964918,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     }

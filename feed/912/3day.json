@@ -5,75 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Yoghurt, flingor, bröd , smör & pålägg",
-     "type": "Frukost ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995898,
-       "meals_id": 739984910,
-       "name": "Frukost",
-       "color": "blue",
-       "icon": "coffee"
-      }
-     ]
-    },
-    {
-     "name": "Kyckling i currysås & gryn",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995899,
-       "meals_id": 739984911,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Kockens vegetariska val",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995900,
-       "meals_id": 739984913,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Ägg, bröd, smör & pålägg",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995901,
-       "meals_id": 739984914,
-       "name": "Mellanmål",
-       "color": "deep-orange",
-       "icon": "bread"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -128,7 +63,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -178,6 +113,63 @@
       {
        "id": 130995907,
        "meals_id": 739984935,
+       "name": "Mellanmål",
+       "color": "deep-orange",
+       "icon": "bread"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Gröt, äppelmos, kanel, bröd, smör & pålägg",
+     "type": "Frukost ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995908,
+       "meals_id": 739984939,
+       "name": "Frukost",
+       "color": "blue",
+       "icon": "coffee"
+      }
+     ]
+    },
+    {
+     "name": "Andra chansen",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Andra chansen",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995909,
+       "meals_id": 739984944,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Bröd, smör, pålägg, yoghurt, flingor, äppelmos & kanel",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995910,
+       "meals_id": 739984946,
        "name": "Mellanmål",
        "color": "deep-orange",
        "icon": "bread"

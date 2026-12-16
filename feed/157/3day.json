@@ -5,52 +5,10 @@
  "organization": "Flen Utbildning",
  "organizationSlug": "flen-utbildning",
  "county": "Södermanlands län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korv, potatis och kall sås",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324495947,
-       "meals_id": 739973074,
-       "name": "Ägg"
-      },
-      {
-       "id": 324495948,
-       "meals_id": 739973074,
-       "name": "Senap"
-      },
-      {
-       "id": 324495949,
-       "meals_id": 739973074,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324495950,
-       "meals_id": 739973074,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vegokorv, potatis och kall sås",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -146,7 +104,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -194,6 +152,44 @@
        "id": 324495989,
        "meals_id": 739973125,
        "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Broccolisoppa, hembakt bröd och pålägg",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324496000,
+       "meals_id": 739973138,
+       "name": "deleted:Mjölkprotein"
+      },
+      {
+       "id": 324496001,
+       "meals_id": 739973138,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Morot & pumpasoppa, hembakt bröd och pålägg",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324496002,
+       "meals_id": 739973142,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

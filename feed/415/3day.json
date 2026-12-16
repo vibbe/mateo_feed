@@ -5,64 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar, lingonsylt",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding, lingonsylt",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324492565,
-       "meals_id": 739968444,
-       "name": "Vete"
-      },
-      {
-       "id": 324492566,
-       "meals_id": 739968444,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324492567,
-       "meals_id": 739968444,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [
-      {
-       "id": 324492575,
-       "meals_id": 739968450,
-       "name": "Senap"
-      },
-      {
-       "id": 324492576,
-       "meals_id": 739968450,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -103,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -188,6 +134,86 @@
        "id": 324492625,
        "meals_id": 739968491,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatis- och purjolökssoppa med hembakat bröd och tzatzikispread",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324492646,
+       "meals_id": 739968502,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324492647,
+       "meals_id": 739968502,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324492648,
+       "meals_id": 739968502,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatis- och purjolökssoppa med hembakat bröd och tzatzikispread",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324492649,
+       "meals_id": 739968504,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324492650,
+       "meals_id": 739968504,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324492651,
+       "meals_id": 739968504,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Sallad",
+     "allergens": [
+      {
+       "id": 324492659,
+       "meals_id": 739968508,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324492660,
+       "meals_id": 739968508,
+       "name": "Vete"
+      },
+      {
+       "id": 324492661,
+       "meals_id": 739968508,
+       "name": "Senap"
+      },
+      {
+       "id": 324492662,
+       "meals_id": 739968508,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

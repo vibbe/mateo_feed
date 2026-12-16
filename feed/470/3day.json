@@ -5,47 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar med tillbehör",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding, Lingonberedning",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324503746,
-       "meals_id": 739987290,
-       "name": "Vete"
-      },
-      {
-       "id": 324503747,
-       "meals_id": 739987290,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324503748,
-       "meals_id": 739987290,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -126,7 +89,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -209,6 +172,59 @@
        "id": 324503773,
        "meals_id": 739987302,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503774,
+       "meals_id": 739987306,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503775,
+       "meals_id": 739987306,
+       "name": "Ägg"
+      },
+      {
+       "id": 324503776,
+       "meals_id": 739987306,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnspannkaka med tillbehör",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503777,
+       "meals_id": 739987309,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503778,
+       "meals_id": 739987309,
+       "name": "Ägg"
+      },
+      {
+       "id": 324503779,
+       "meals_id": 739987309,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

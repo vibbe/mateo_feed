@@ -5,31 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar med tillbehör",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar med tillbehör",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -80,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -98,6 +77,89 @@
      "name": "Köket väljer",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Svartrotssoppa med mjukt bröd och pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324503023,
+       "meals_id": 739986484,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503024,
+       "meals_id": 739986484,
+       "name": "Vete"
+      },
+      {
+       "id": 324503025,
+       "meals_id": 739986484,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324503026,
+       "meals_id": 739986484,
+       "name": "Råg"
+      },
+      {
+       "id": 324503027,
+       "meals_id": 739986484,
+       "name": "Korn"
+      },
+      {
+       "id": 324503028,
+       "meals_id": 739986484,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Svartrotssoppa med mjukt bröd och pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324503029,
+       "meals_id": 739986486,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324503030,
+       "meals_id": 739986486,
+       "name": "Vete"
+      },
+      {
+       "id": 324503031,
+       "meals_id": 739986486,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324503032,
+       "meals_id": 739986486,
+       "name": "Råg"
+      },
+      {
+       "id": 324503033,
+       "meals_id": 739986486,
+       "name": "Korn"
+      },
+      {
+       "id": 324503034,
+       "meals_id": 739986486,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
      "labels": []
     }
    ],

@@ -5,98 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Broccolisoppa med tillbehör",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324500863,
-       "meals_id": 739983111,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324500864,
-       "meals_id": 739983111,
-       "name": "Vete"
-      },
-      {
-       "id": 324500865,
-       "meals_id": 739983111,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324500866,
-       "meals_id": 739983111,
-       "name": "Råg"
-      },
-      {
-       "id": 324500867,
-       "meals_id": 739983111,
-       "name": "Korn"
-      },
-      {
-       "id": 324500868,
-       "meals_id": 739983111,
-       "name": "Senap"
-      },
-      {
-       "id": 324500869,
-       "meals_id": 739983111,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324500870,
-       "meals_id": 739983111,
-       "name": "Selleri"
-      },
-      {
-       "id": 324500871,
-       "meals_id": 739983111,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köttsoppa med tillbehör",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324500872,
-       "meals_id": 739983112,
-       "name": "Selleri"
-      },
-      {
-       "id": 324500873,
-       "meals_id": 739983112,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324500874,
-       "meals_id": 739983112,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324500875,
-       "meals_id": 739983112,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -182,7 +94,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -206,6 +118,38 @@
        "name": "Spannmål som innehåller gluten"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pastagratäng med vegetarisk färs",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324500890,
+       "meals_id": 739983131,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324500891,
+       "meals_id": 739983131,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 2",
+     "allergens": [],
      "labels": []
     }
    ],

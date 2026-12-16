@@ -5,78 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Basilika- och parmesansås serveras med pasta",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324492702,
-       "meals_id": 739968535,
-       "name": "Vete"
-      },
-      {
-       "id": 324492703,
-       "meals_id": 739968535,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324492704,
-       "meals_id": 739968535,
-       "name": "Ägg"
-      },
-      {
-       "id": 324492705,
-       "meals_id": 739968535,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130991412,
-       "meals_id": 739968535,
-       "name": "Pastasås/rätt",
-       "color": "deep-purple",
-       "icon": null
-      },
-      {
-       "id": 130991413,
-       "meals_id": 739968535,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Risgrynsgröt med kanel och mjölk",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 324492706,
-       "meals_id": 739968539,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324492707,
-       "meals_id": 739968539,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -168,7 +100,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -239,6 +171,97 @@
       {
        "id": 130991424,
        "meals_id": 739968596,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig rotfruktssoppa serveras med nybakat bröd",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324492797,
+       "meals_id": 739968622,
+       "name": "Vete"
+      },
+      {
+       "id": 324492798,
+       "meals_id": 739968622,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324492799,
+       "meals_id": 739968622,
+       "name": "Havre"
+      },
+      {
+       "id": 324492800,
+       "meals_id": 739968622,
+       "name": "Selleri"
+      },
+      {
+       "id": 324492801,
+       "meals_id": 739968622,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324492802,
+       "meals_id": 739968622,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991427,
+       "meals_id": 739968622,
+       "name": "Soppa",
+       "color": "red",
+       "icon": "soup"
+      },
+      {
+       "id": 130991428,
+       "meals_id": 739968622,
+       "name": "Vegetarisk",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Havregrynsgröt serveras med äppelmos och mjölk",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 324492815,
+       "meals_id": 739968629,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324492816,
+       "meals_id": 739968629,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324492817,
+       "meals_id": 739968629,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130991430,
+       "meals_id": 739968629,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

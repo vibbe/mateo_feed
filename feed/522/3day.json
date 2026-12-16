@@ -5,51 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324507615,
-       "meals_id": 739991179,
-       "name": "Vete"
-      },
-      {
-       "id": 324507616,
-       "meals_id": 739991179,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324507617,
-       "meals_id": 739991179,
-       "name": "Råg"
-      },
-      {
-       "id": 324507618,
-       "meals_id": 739991179,
-       "name": "Korn"
-      },
-      {
-       "id": 324507619,
-       "meals_id": 739991179,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -88,7 +47,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -171,6 +130,79 @@
        "id": 324507637,
        "meals_id": 739991186,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med pastasås vegonara",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324507638,
+       "meals_id": 739991189,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324507639,
+       "meals_id": 739991189,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324507640,
+       "meals_id": 739991189,
+       "name": "Vete"
+      },
+      {
+       "id": 324507641,
+       "meals_id": 739991189,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324507642,
+       "meals_id": 739991189,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med hönssås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324507643,
+       "meals_id": 739991190,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324507644,
+       "meals_id": 739991190,
+       "name": "Senap"
+      },
+      {
+       "id": 324507645,
+       "meals_id": 739991190,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324507646,
+       "meals_id": 739991190,
+       "name": "Selleri"
+      },
+      {
+       "id": 324507647,
+       "meals_id": 739991190,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,48 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisgratäng med linser och ost",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324498378,
-       "meals_id": 739978131,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Tacokryddad potatisgratäng med vegofärs",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324498379,
-       "meals_id": 739978135,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324498380,
-       "meals_id": 739978135,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -82,7 +44,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -150,6 +112,49 @@
        "id": 324498393,
        "meals_id": 739978158,
        "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pumpasoppa mjukt bröd pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324498394,
+       "meals_id": 739978168,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324498395,
+       "meals_id": 739978168,
+       "name": "Havre"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kött&grönsaksoppa mjukt bröd pålägg",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324498396,
+       "meals_id": 739978173,
+       "name": "Selleri"
+      },
+      {
+       "id": 324498397,
+       "meals_id": 739978173,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

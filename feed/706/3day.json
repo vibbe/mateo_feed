@@ -5,73 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Klassisk köttfärssås med spaghetti",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324488625,
-       "meals_id": 739964518,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488626,
-       "meals_id": 739964518,
-       "name": "Senap"
-      },
-      {
-       "id": 324488627,
-       "meals_id": 739964518,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Spaghetti med linsbolognese",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 324488628,
-       "meals_id": 739964527,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488629,
-       "meals_id": 739964527,
-       "name": "Senap"
-      },
-      {
-       "id": 324488630,
-       "meals_id": 739964527,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324488631,
-       "meals_id": 739964527,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324488632,
-       "meals_id": 739964527,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -142,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -235,6 +172,109 @@
        "id": 324488688,
        "meals_id": 739964577,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Gulaschsoppa, mjukt bröd, ost",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324488700,
+       "meals_id": 739964599,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488701,
+       "meals_id": 739964599,
+       "name": "Selleri"
+      },
+      {
+       "id": 324488702,
+       "meals_id": 739964599,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488703,
+       "meals_id": 739964599,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488704,
+       "meals_id": 739964599,
+       "name": "Vete"
+      },
+      {
+       "id": 324488705,
+       "meals_id": 739964599,
+       "name": "Råg"
+      },
+      {
+       "id": 324488706,
+       "meals_id": 739964599,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Italiensk pasta- och grönsakssoppa, mjukt bröd, ost",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324488707,
+       "meals_id": 739964606,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324488708,
+       "meals_id": 739964606,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324488709,
+       "meals_id": 739964606,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324488710,
+       "meals_id": 739964606,
+       "name": "Senap"
+      },
+      {
+       "id": 324488711,
+       "meals_id": 739964606,
+       "name": "Vete"
+      },
+      {
+       "id": 324488712,
+       "meals_id": 739964606,
+       "name": "Selleri"
+      },
+      {
+       "id": 324488713,
+       "meals_id": 739964606,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324488714,
+       "meals_id": 739964606,
+       "name": "Råg"
+      },
+      {
+       "id": 324488715,
+       "meals_id": 739964606,
+       "name": "Korn"
       }
      ],
      "labels": []

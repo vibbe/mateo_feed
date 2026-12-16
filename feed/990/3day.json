@@ -5,61 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnstekt fisk med örter, kokt potatis och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997305,
-       "meals_id": 739997744,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Fruktkräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997307,
-       "meals_id": 739997749,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Ugnspannkaka med sylt, grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997308,
-       "meals_id": 739997756,
-       "name": "Äggrätter",
-       "color": "yellow",
-       "icon": "egg"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -108,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -162,6 +111,64 @@
        "name": "Kyckling",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatis- och purjolökssoppa",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997328,
+       "meals_id": 739997820,
+       "name": "Potatis och rotfrukter",
+       "color": "green",
+       "icon": "carrot"
+      },
+      {
+       "id": 130997329,
+       "meals_id": 739997820,
+       "name": "Soppor",
+       "color": "light-green",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Risgrynskaka med saftsås",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997331,
+       "meals_id": 739997827,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Korvstroganoff och ris och grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997332,
+       "meals_id": 739997833,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
       }
      ]
     }

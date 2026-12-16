@@ -5,47 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pytt i panna med sojabönor, rödbetor",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324501415,
-       "meals_id": 739983768,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324501416,
-       "meals_id": 739983768,
-       "name": "Ägg"
-      },
-      {
-       "id": 324501417,
-       "meals_id": 739983768,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pytt i panna med rödbetor",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -131,7 +94,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -199,6 +162,96 @@
        "id": 324501440,
        "meals_id": 739983780,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Champinjon soppa med bröd o ost",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324501441,
+       "meals_id": 739983784,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324501442,
+       "meals_id": 739983784,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324501443,
+       "meals_id": 739983784,
+       "name": "Vete"
+      },
+      {
+       "id": 324501444,
+       "meals_id": 739983784,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324501445,
+       "meals_id": 739983784,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatissoppa med bröd o ost",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324501446,
+       "meals_id": 739983785,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324501447,
+       "meals_id": 739983785,
+       "name": "Senap"
+      },
+      {
+       "id": 324501448,
+       "meals_id": 739983785,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324501449,
+       "meals_id": 739983785,
+       "name": "Selleri"
+      },
+      {
+       "id": 324501450,
+       "meals_id": 739983785,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Rester",
+     "type": "Extra",
+     "allergens": [
+      {
+       "id": 324501451,
+       "meals_id": 739983787,
+       "name": "Ägg"
+      },
+      {
+       "id": 324501452,
+       "meals_id": 739983787,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,73 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-15",
- "built": "2026-12-15T16:41:37+00:00",
+ "today": "2026-12-16",
+ "built": "2026-12-16T10:10:01+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "ChickenStyle Nuggets med ris och vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324508647,
-       "meals_id": 739991745,
-       "name": "Vete"
-      },
-      {
-       "id": 324508648,
-       "meals_id": 739991745,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324508649,
-       "meals_id": 739991745,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324508650,
-       "meals_id": 739991745,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "kycklingkebab med vitlöksdressing & ris",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324508651,
-       "meals_id": 739991746,
-       "name": "Vete"
-      },
-      {
-       "id": 324508652,
-       "meals_id": 739991746,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324508653,
-       "meals_id": 739991746,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324508654,
-       "meals_id": 739991746,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-15",
    "weekday": "Tisdag",
@@ -110,7 +47,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -153,6 +90,69 @@
        "id": 324508664,
        "meals_id": 739991749,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tacokryddad vegfärsgratäng med pasta",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324508665,
+       "meals_id": 739991750,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324508666,
+       "meals_id": 739991750,
+       "name": "Senap"
+      },
+      {
+       "id": 324508667,
+       "meals_id": 739991750,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324508668,
+       "meals_id": 739991750,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med tacokryddad nötfärs och ostgrädde",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324508669,
+       "meals_id": 739991751,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324508670,
+       "meals_id": 739991751,
+       "name": "Senap"
+      },
+      {
+       "id": 324508671,
+       "meals_id": 739991751,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324508672,
+       "meals_id": 739991751,
+       "name": "Mjölk"
       }
      ],
      "labels": []
