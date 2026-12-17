@@ -5,74 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tomatsoppa",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324499321,
-       "meals_id": 739980409,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köttsoppa",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324499322,
-       "meals_id": 739980410,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324499323,
-       "meals_id": 739980410,
-       "name": "Vete"
-      },
-      {
-       "id": 324499324,
-       "meals_id": 739980410,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324499325,
-       "meals_id": 739980410,
-       "name": "Råg"
-      },
-      {
-       "id": 324499326,
-       "meals_id": 739980410,
-       "name": "Korn"
-      },
-      {
-       "id": 324499327,
-       "meals_id": 739980410,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Specialkost",
-     "type": "Egen meny",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -97,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -115,6 +51,43 @@
      "name": "Köket väljer",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Specialkost",
+     "type": "Egen meny",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnspannkaka",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324499328,
+       "meals_id": 739980436,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324499329,
+       "meals_id": 739980436,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324499330,
+       "meals_id": 739980436,
+       "name": "Ägg"
+      }
+     ],
      "labels": []
     },
     {

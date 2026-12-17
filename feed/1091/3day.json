@@ -5,82 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med mild pepparsås samt klyftpotatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131003285,
-       "meals_id": 740019925,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Isterband med dillstuvad potatis",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131003286,
-       "meals_id": 740019926,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      },
-      {
-       "id": 131003287,
-       "meals_id": 740019926,
-       "name": "Korv",
-       "color": "pink",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Mandelkaka med persika och grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131003288,
-       "meals_id": 740019929,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Morotssoppa med ingefära samt bröd",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131003289,
-       "meals_id": 740019933,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -143,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -204,6 +132,71 @@
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kålpudding med gräddsås samt kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003298,
+       "meals_id": 740019963,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Gräddstuvad lever med bacon och svamp samt potatis",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003299,
+       "meals_id": 740019964,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Jordgubbskräm med kvarggrädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003300,
+       "meals_id": 740019965,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Stekt kyckling med basilikasås samt rostad potatis",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131003301,
+       "meals_id": 740019969,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
       }
      ]
     }

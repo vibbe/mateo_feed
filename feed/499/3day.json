@@ -5,57 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Broccolipaj med salladsost",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324502231,
-       "meals_id": 739984997,
-       "name": "Vete"
-      },
-      {
-       "id": 324502232,
-       "meals_id": 739984997,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324502233,
-       "meals_id": 739984997,
-       "name": "Ägg"
-      },
-      {
-       "id": 324502234,
-       "meals_id": 739984997,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324502235,
-       "meals_id": 739984997,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar med lingon",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -141,7 +94,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -209,6 +162,39 @@
        "id": 324502258,
        "meals_id": 739985018,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rotfruktspytt med linser",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502259,
+       "meals_id": 739985024,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pytt i panna med kyckling och grönsaker",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324502260,
+       "meals_id": 739985026,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

@@ -5,67 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gröt, äppelmos, kanel, bröd, smör & pålägg",
-     "type": "Frukost ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995902,
-       "meals_id": 739984920,
-       "name": "Frukost",
-       "color": "blue",
-       "icon": "coffee"
-      }
-     ]
-    },
-    {
-     "name": "Kockens val",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kockens vegetariska val",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995903,
-       "meals_id": 739984922,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Bröd, smör, pålägg, yoghurt, flingor, äppelmos & kanel",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995904,
-       "meals_id": 739984924,
-       "name": "Mellanmål",
-       "color": "deep-orange",
-       "icon": "bread"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -120,7 +63,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -170,6 +113,71 @@
       {
        "id": 130995910,
        "meals_id": 739984946,
+       "name": "Mellanmål",
+       "color": "deep-orange",
+       "icon": "bread"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rostat bröd, smör & pålägg",
+     "type": "Frukost ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995911,
+       "meals_id": 739984951,
+       "name": "Frukost",
+       "color": "blue",
+       "icon": "coffee"
+      }
+     ]
+    },
+    {
+     "name": "Risgrynsgröt, mjukt bröd & pålägg",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995912,
+       "meals_id": 739984953,
+       "name": "Mellanmål",
+       "color": "deep-orange",
+       "icon": "bread"
+      }
+     ]
+    },
+    {
+     "name": "Risgrynsgröt, mjukt bröd & pålägg",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995913,
+       "meals_id": 739984954,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Bröd, smör, pålägg, frukt eller grönsak",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130995914,
+       "meals_id": 739984955,
        "name": "Mellanmål",
        "color": "deep-orange",
        "icon": "bread"

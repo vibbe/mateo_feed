@@ -5,93 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tomatsoppa med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324500434,
-       "meals_id": 739982461,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324500435,
-       "meals_id": 739982461,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324500436,
-       "meals_id": 739982461,
-       "name": "Senap"
-      },
-      {
-       "id": 324500437,
-       "meals_id": 739982461,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324500438,
-       "meals_id": 739982461,
-       "name": "Vete"
-      },
-      {
-       "id": 324500439,
-       "meals_id": 739982461,
-       "name": "Råg"
-      },
-      {
-       "id": 324500440,
-       "meals_id": 739982461,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324500441,
-       "meals_id": 739982466,
-       "name": "Vete"
-      },
-      {
-       "id": 324500442,
-       "meals_id": 739982466,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324500443,
-       "meals_id": 739982466,
-       "name": "Råg"
-      },
-      {
-       "id": 324500444,
-       "meals_id": 739982466,
-       "name": "Korn"
-      },
-      {
-       "id": 324500445,
-       "meals_id": 739982466,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -177,7 +94,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -247,6 +164,27 @@
        "name": "Mjölk"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer vegetariskt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 2",
+     "allergens": [],
      "labels": []
     }
    ],

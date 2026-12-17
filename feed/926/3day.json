@@ -5,31 +5,10 @@
  "organization": "Kävlinge Utbildning",
  "organizationSlug": "kavlinge-utbildning",
  "county": "Skåne län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kokt fisk serveras med kökets såser och kokt potatis",
-     "type": "Meny 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetariska biffar serveras med potatis och kökets sås",
-     "type": "Meny 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -54,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +49,27 @@
     },
     {
      "name": "Veg korvgryta serveras med havreris",
+     "type": "Meny 2",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": "TERMINAVSLUTNING",
+   "meals": [
+    {
+     "name": "Risgrynsgröt serveras med saftsås, bröd, smörgåsmargarin och pålägg",
+     "type": "Meny 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Rotfruktssoppa serveras med bröd, smörgårsmargarin och pålägg",
      "type": "Meny 2",
      "allergens": [],
      "labels": []

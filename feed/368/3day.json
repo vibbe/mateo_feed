@@ -5,74 +5,10 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk pytt i panna med kokt ägg, skivade rödbetor",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 324484338,
-       "meals_id": 739959137,
-       "name": "Ägg"
-      },
-      {
-       "id": 324484339,
-       "meals_id": 739959137,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": [
-      {
-       "id": 130989210,
-       "meals_id": 739959137,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Fiskgratäng med dillsås, kokt potatis",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 324484340,
-       "meals_id": 739959146,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324484341,
-       "meals_id": 739959146,
-       "name": "Fisk"
-      },
-      {
-       "id": 324484342,
-       "meals_id": 739959146,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130989212,
-       "meals_id": 739959146,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -129,7 +65,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -268,6 +204,90 @@
       {
        "id": 130989224,
        "meals_id": 739959202,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ost och spenatplätt med kall citron och örtsås",
+     "type": "Alt1",
+     "allergens": [
+      {
+       "id": 324484409,
+       "meals_id": 739959222,
+       "name": "Senap"
+      },
+      {
+       "id": 324484410,
+       "meals_id": 739959222,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484411,
+       "meals_id": 739959222,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484412,
+       "meals_id": 739959222,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484413,
+       "meals_id": 739959222,
+       "name": "Ägg"
+      },
+      {
+       "id": 324484414,
+       "meals_id": 739959222,
+       "name": "Vete"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989225,
+       "meals_id": 739959222,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Skolans Köttbullar med gräddsås och kokt potatis",
+     "type": "Alt2",
+     "allergens": [
+      {
+       "id": 324484425,
+       "meals_id": 739959225,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484426,
+       "meals_id": 739959225,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484427,
+       "meals_id": 739959225,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": [
+      {
+       "id": 130989226,
+       "meals_id": 739959225,
        "name": "Kött",
        "color": "red",
        "icon": "meat"

@@ -5,53 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rotfruktsmedaljong med lingon",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324501580,
-       "meals_id": 739983967,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding med lingon",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324501581,
-       "meals_id": 739983969,
-       "name": "Vete"
-      },
-      {
-       "id": 324501582,
-       "meals_id": 739983969,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324501583,
-       "meals_id": 739983969,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -107,7 +64,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -149,6 +106,49 @@
        "id": 324501595,
        "meals_id": 739983983,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Smått och gott",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324501596,
+       "meals_id": 739983988,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324501597,
+       "meals_id": 739983988,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Smått och gott",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324501598,
+       "meals_id": 739983991,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324501599,
+       "meals_id": 739983991,
+       "name": "Ägg"
       }
      ],
      "labels": []

@@ -5,67 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Redd grönsakssoppa, mannagrynspudding och saftsås",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997842,
-       "meals_id": 739999910,
-       "name": "Grönsaksrätt",
-       "color": "lime",
-       "icon": "climate"
-      },
-      {
-       "id": 130997843,
-       "meals_id": 739999910,
-       "name": "Soppor",
-       "color": "light-green",
-       "icon": "soup"
-      },
-      {
-       "id": 130997844,
-       "meals_id": 739999910,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Kryddstark korvgryta, ris och grönsaker",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997846,
-       "meals_id": 739999920,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Erbjuds ej",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -113,7 +56,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -143,6 +86,49 @@
       {
        "id": 130997868,
        "meals_id": 739999984,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Chicken ala king, ris och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997875,
+       "meals_id": 740000011,
+       "name": "Kyckling",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Stekt prinskorv, kall chilisås, stekt potatis och grönsaker",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997879,
+       "meals_id": 740000022,
        "name": "Fläsk",
        "color": "deep-orange",
        "icon": "pork"

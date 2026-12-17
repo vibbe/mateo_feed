@@ -5,98 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324490641,
-       "meals_id": 739966808,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324490642,
-       "meals_id": 739966808,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324490643,
-       "meals_id": 739966808,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324490644,
-       "meals_id": 739966808,
-       "name": "Senap"
-      },
-      {
-       "id": 324490645,
-       "meals_id": 739966808,
-       "name": "Ägg"
-      },
-      {
-       "id": 324490646,
-       "meals_id": 739966808,
-       "name": "Fisk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vegetariskt julbord",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 324490662,
-       "meals_id": 739966820,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324490663,
-       "meals_id": 739966820,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324490664,
-       "meals_id": 739966820,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324490665,
-       "meals_id": 739966820,
-       "name": "Senap"
-      },
-      {
-       "id": 324490666,
-       "meals_id": 739966820,
-       "name": "Ägg"
-      },
-      {
-       "id": 324490667,
-       "meals_id": 739966820,
-       "name": "Fisk"
-      },
-      {
-       "id": 324490668,
-       "meals_id": 739966820,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -167,12 +79,33 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets val vegetariskt",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {

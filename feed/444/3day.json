@@ -5,88 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pocherad fisk, dragonsås, potatis",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324495756,
-       "meals_id": 739972706,
-       "name": "Fisk"
-      },
-      {
-       "id": 324495757,
-       "meals_id": 739972706,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kikärtsbiff med dressing och havreris",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 324495758,
-       "meals_id": 739972707,
-       "name": "Senap"
-      },
-      {
-       "id": 324495759,
-       "meals_id": 739972707,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324495760,
-       "meals_id": 739972707,
-       "name": "Ägg"
-      },
-      {
-       "id": 324495761,
-       "meals_id": 739972707,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324495762,
-       "meals_id": 739972707,
-       "name": "Vete"
-      },
-      {
-       "id": 324495763,
-       "meals_id": 739972707,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324495764,
-       "meals_id": 739972707,
-       "name": "Råg"
-      },
-      {
-       "id": 324495765,
-       "meals_id": 739972707,
-       "name": "Korn"
-      },
-      {
-       "id": 324495766,
-       "meals_id": 739972707,
-       "name": "Havre"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -132,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -195,6 +117,54 @@
        "id": 324495785,
        "meals_id": 739972746,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Litet julbord",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324495800,
+       "meals_id": 739972764,
+       "name": "Senap"
+      },
+      {
+       "id": 324495801,
+       "meals_id": 739972764,
+       "name": "Ägg"
+      },
+      {
+       "id": 324495802,
+       "meals_id": 739972764,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324495803,
+       "meals_id": 739972764,
+       "name": "Fisk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Litet vegetariskt julbord",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 324495804,
+       "meals_id": 739972770,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

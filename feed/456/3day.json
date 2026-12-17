@@ -5,31 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rotfruktsmedaljong med lingonsylt",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324502447,
-       "meals_id": 739985499,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -58,7 +37,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +49,32 @@
      "name": "Jul lunch",
      "type": "Dagens 1",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502451,
+       "meals_id": 739985526,
+       "name": "Selleri"
+      },
+      {
+       "id": 324502452,
+       "meals_id": 739985526,
+       "name": "Mjölk"
+      }
+     ],
      "labels": []
     }
    ],

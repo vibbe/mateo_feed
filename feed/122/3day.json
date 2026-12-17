@@ -5,40 +5,10 @@
  "organization": "Gislaved",
  "organizationSlug": "gislaved",
  "county": "Jönköpings län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kålpudding serveras med kokt potatis, gräddsås och lingon",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130989154,
-       "meals_id": 739958671,
-       "name": "Nötkött",
-       "color": "red",
-       "icon": "meat"
-      },
-      {
-       "id": 130989155,
-       "meals_id": 739958671,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -59,7 +29,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -69,6 +39,21 @@
    "meals": [
     {
      "name": "Jullunch",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val av rätt",
      "type": "Lunch",
      "allergens": [],
      "labels": []

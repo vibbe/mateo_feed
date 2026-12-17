@@ -5,53 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Linsgryta med kanel och kokos med ris",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggryta med kokos och sweet chili med ris",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [
-      {
-       "id": 324492596,
-       "meals_id": 739968471,
-       "name": "Ägg"
-      },
-      {
-       "id": 324492597,
-       "meals_id": 739968471,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324492598,
-       "meals_id": 739968471,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -139,7 +96,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -214,6 +171,55 @@
        "id": 324492662,
        "meals_id": 739968508,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": "Skolavslutning Hösttermin",
+   "meals": [
+    {
+     "name": "Rotsakspytt med vegoskinkfärs linser",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324492678,
+       "meals_id": 739968521,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324492679,
+       "meals_id": 739968521,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pytt i panna med köttfärs och korv",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Sallad",
+     "allergens": [
+      {
+       "id": 324492700,
+       "meals_id": 739968530,
+       "name": "Senap"
+      },
+      {
+       "id": 324492701,
+       "meals_id": 739968530,
+       "name": "Mjölk"
       }
      ],
      "labels": []

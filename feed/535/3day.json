@@ -5,78 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tomatsoppa med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324497508,
-       "meals_id": 739975784,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324497509,
-       "meals_id": 739975784,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324497510,
-       "meals_id": 739975784,
-       "name": "Senap"
-      },
-      {
-       "id": 324497511,
-       "meals_id": 739975784,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324497512,
-       "meals_id": 739975784,
-       "name": "Vete"
-      },
-      {
-       "id": 324497513,
-       "meals_id": 739975784,
-       "name": "Råg"
-      },
-      {
-       "id": 324497514,
-       "meals_id": 739975784,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Krämig potatis- och purjolökssoppa",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324497515,
-       "meals_id": 739975788,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324497516,
-       "meals_id": 739975788,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -162,7 +94,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -190,6 +122,48 @@
        "id": 324497531,
        "meals_id": 739975846,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer vegetariskt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pasta med sojafärssås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324497532,
+       "meals_id": 739975876,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324497533,
+       "meals_id": 739975876,
+       "name": "Vete"
+      },
+      {
+       "id": 324497534,
+       "meals_id": 739975876,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324497535,
+       "meals_id": 739975876,
+       "name": "Senap"
       }
      ],
      "labels": []

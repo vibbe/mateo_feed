@@ -5,48 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Currygryta med bulgur",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324498381,
-       "meals_id": 739978144,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Citronkyckling med bulgur",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324498382,
-       "meals_id": 739978146,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324498383,
-       "meals_id": 739978146,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -117,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -155,6 +117,43 @@
        "id": 324498397,
        "meals_id": 739978173,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pytt i panna (veg) vitlöksdressing",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pytt i panna vitlöksdressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324498398,
+       "meals_id": 739978187,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324498399,
+       "meals_id": 739978187,
+       "name": "Ägg"
+      },
+      {
+       "id": 324498400,
+       "meals_id": 739978187,
+       "name": "Senap"
       }
      ],
      "labels": []

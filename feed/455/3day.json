@@ -5,48 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk korv. Potatis.",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324502412,
-       "meals_id": 739985373,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Prinskorv. Potatis. Spenatstuvning.",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324502413,
-       "meals_id": 739985375,
-       "name": "Ägg"
-      },
-      {
-       "id": 324502414,
-       "meals_id": 739985375,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -77,7 +39,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -104,6 +66,54 @@
       {
        "id": 324502418,
        "meals_id": 739985393,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk gryta. Potatis. Inlagdsvamp.Tunnbröd. Rödbetsallad.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324502419,
+       "meals_id": 739985400,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324502420,
+       "meals_id": 739985400,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskgratäng. Potatis. Sill. Tunnbröd. Rödbetsallad.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324502421,
+       "meals_id": 739985403,
+       "name": "Fisk"
+      },
+      {
+       "id": 324502422,
+       "meals_id": 739985403,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324502423,
+       "meals_id": 739985403,
        "name": "Svaveldioxid eller sulfit"
       }
      ],

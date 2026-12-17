@@ -5,36 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Blomkålssoppa, mjukt bröd, köttpålägg, råkost",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324508558,
-       "meals_id": 739991682,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324508559,
-       "meals_id": 739991682,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -53,7 +27,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -68,6 +42,27 @@
       {
        "id": 324508561,
        "meals_id": 739991684,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Chili con carne, havreris, nachochips, råkost/varma grönsaker",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 324508562,
+       "meals_id": 739991685,
        "name": "Mjölk"
       }
      ],

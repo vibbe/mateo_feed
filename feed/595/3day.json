@@ -5,80 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt falukorv, stuvad blomkål, kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324496367,
-       "meals_id": 739973570,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Svartvinbärskräm",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 324496370,
-       "meals_id": 739973579,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatis- och purjolökssoppa, morotsbröd, ost",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324496375,
-       "meals_id": 739973583,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324496376,
-       "meals_id": 739973583,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324496377,
-       "meals_id": 739973583,
-       "name": "Laktos"
-      },
-      {
-       "id": 324496378,
-       "meals_id": 739973583,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324496379,
-       "meals_id": 739973583,
-       "name": "Havre"
-      },
-      {
-       "id": 324496380,
-       "meals_id": 739973583,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -171,7 +101,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -255,6 +185,81 @@
       {
        "id": 324496450,
        "meals_id": 739973660,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttfärslimpa med gräddsås, potatis och bukettgrönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324496459,
+       "meals_id": 739973674,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496460,
+       "meals_id": 739973674,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324496461,
+       "meals_id": 739973674,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Persikahalva, gräddklick",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 324496462,
+       "meals_id": 739973679,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Broccoli- och ostpaj med kall örtsås",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324496469,
+       "meals_id": 739973685,
+       "name": "Vete"
+      },
+      {
+       "id": 324496470,
+       "meals_id": 739973685,
+       "name": "Havre"
+      },
+      {
+       "id": 324496471,
+       "meals_id": 739973685,
+       "name": "Ägg"
+      },
+      {
+       "id": 324496472,
+       "meals_id": 739973685,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496473,
+       "meals_id": 739973685,
        "name": "Senap"
       }
      ],

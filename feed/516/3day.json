@@ -5,42 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullunch",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324506473,
-       "meals_id": 739990077,
-       "name": "Ägg"
-      },
-      {
-       "id": 324506474,
-       "meals_id": 739990077,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -78,6 +52,43 @@
        "id": 324506478,
        "meals_id": 739990081,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar med lingonsylt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stekt blodpudding med lingonsylt",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 324506479,
+       "meals_id": 739990084,
+       "name": "Vete"
+      },
+      {
+       "id": 324506480,
+       "meals_id": 739990084,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506481,
+       "meals_id": 739990084,
+       "name": "Råg"
       }
      ],
      "labels": []

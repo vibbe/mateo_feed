@@ -5,83 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Biff stroganoff, ris",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 324485562,
-       "meals_id": 739961244,
-       "name": "Selleri"
-      },
-      {
-       "id": 324485563,
-       "meals_id": 739961244,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324485564,
-       "meals_id": 739961244,
-       "name": "Senap"
-      },
-      {
-       "id": 324485565,
-       "meals_id": 739961244,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatis- och purjolökssoppa, mjukt bröd",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 324485571,
-       "meals_id": 739961248,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324485572,
-       "meals_id": 739961248,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324485573,
-       "meals_id": 739961248,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324485574,
-       "meals_id": 739961248,
-       "name": "Vete"
-      },
-      {
-       "id": 324485575,
-       "meals_id": 739961248,
-       "name": "Råg"
-      },
-      {
-       "id": 324485576,
-       "meals_id": 739961248,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -147,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -224,6 +151,49 @@
       {
        "id": 324485657,
        "meals_id": 739961311,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pannbiff, gräddsås, potatis",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 324485665,
+       "meals_id": 739961330,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324485666,
+       "meals_id": 739961330,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Stekt fläsk med löksås, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 324485678,
+       "meals_id": 739961341,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324485679,
+       "meals_id": 739961341,
        "name": "Mjölk"
       }
      ],

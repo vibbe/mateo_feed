@@ -5,36 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pocherad fisk, dragonsås, potatis",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324497456,
-       "meals_id": 739975587,
-       "name": "Fisk"
-      },
-      {
-       "id": 324497457,
-       "meals_id": 739975587,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -58,7 +32,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -94,6 +68,42 @@
        "id": 324497468,
        "meals_id": 739975618,
        "name": "Ärta"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Litet julbord",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 324497475,
+       "meals_id": 739975646,
+       "name": "Senap"
+      },
+      {
+       "id": 324497476,
+       "meals_id": 739975646,
+       "name": "Ägg"
+      },
+      {
+       "id": 324497477,
+       "meals_id": 739975646,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324497478,
+       "meals_id": 739975646,
+       "name": "Fisk"
       }
      ],
      "labels": []

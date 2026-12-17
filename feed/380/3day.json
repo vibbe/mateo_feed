@@ -5,108 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-16",
- "built": "2026-12-16T10:10:01+00:00",
+ "today": "2026-12-17",
+ "built": "2026-12-17T03:10:55+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lättpanerad fisk, kall sås med dill och gurka, potatis, ärter och morötter",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324489528,
-       "meals_id": 739965675,
-       "name": "Senap"
-      },
-      {
-       "id": 324489529,
-       "meals_id": 739965675,
-       "name": "Ägg"
-      },
-      {
-       "id": 324489530,
-       "meals_id": 739965675,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324489531,
-       "meals_id": 739965675,
-       "name": "Fisk"
-      },
-      {
-       "id": 324489532,
-       "meals_id": 739965675,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324489533,
-       "meals_id": 739965675,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pannbiff, potatis, brunsås",
-     "type": "Lunch alt.",
-     "allergens": [
-      {
-       "id": 324489540,
-       "meals_id": 739965680,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324489541,
-       "meals_id": 739965680,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324489542,
-       "meals_id": 739965680,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Tropisk kräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Broccoligratäng med skinka, potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324489547,
-       "meals_id": 739965689,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Grönsaksbiff, fetaoströra, potatis",
-     "type": "Middag alt.",
-     "allergens": [
-      {
-       "id": 324489554,
-       "meals_id": 739965694,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-16",
    "weekday": "Onsdag",
@@ -206,7 +108,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -303,6 +205,115 @@
       {
        "id": 324489645,
        "meals_id": 739965779,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinggratäng med tacosmak, ris",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324489667,
+       "meals_id": 739965801,
+       "name": "Senap"
+      },
+      {
+       "id": 324489668,
+       "meals_id": 739965801,
+       "name": "Ägg"
+      },
+      {
+       "id": 324489669,
+       "meals_id": 739965801,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489670,
+       "meals_id": 739965801,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Gräddstuvad pytt i panna",
+     "type": "Lunch alt.",
+     "allergens": [
+      {
+       "id": 324489672,
+       "meals_id": 739965808,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489673,
+       "meals_id": 739965808,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324489674,
+       "meals_id": 739965808,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Exotisk fruktsallad, vispad grädde",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 324489684,
+       "meals_id": 739965814,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar, brunsås, potatis, tricoloregrönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324489700,
+       "meals_id": 739965825,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324489701,
+       "meals_id": 739965825,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 324489702,
+       "meals_id": 739965825,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kikärtsbiff, potatis, mimosasallad",
+     "type": "Middag alt.",
+     "allergens": [
+      {
+       "id": 324489711,
+       "meals_id": 739965829,
+       "name": "Senap"
+      },
+      {
+       "id": 324489712,
+       "meals_id": 739965829,
        "name": "Ägg"
       }
      ],
