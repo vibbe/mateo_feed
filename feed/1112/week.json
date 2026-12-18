@@ -6,141 +6,85 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttfärssås med pasta",
+     "name": "Carbonara (Kalkon) serveras med pasta",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 131001801,
-       "meals_id": 740014887,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Grekisk paj",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131001802,
-       "meals_id": 740014890,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
+       "id": 134854451,
+       "meals_id": 760151474,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt fisk med kall sås samt kokt potatis",
+     "name": "Potatis & purjolökssoppa severeras med nybakat bröd och ost",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 131001803,
-       "meals_id": 740014895,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Nudelwok med grönsaker",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131001804,
-       "meals_id": 740014898,
-       "name": "Vegetariskt",
+       "id": 134854455,
+       "meals_id": 760151489,
+       "name": "Soppa",
        "color": "green",
-       "icon": "vegetarian"
+       "icon": "soup"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julbord",
+     "name": "Korv serveras med makaroner",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": []
+     "labels": [
+      {
+       "id": 134854459,
+       "meals_id": 760151501,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
+      }
+     ]
     }
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt serveras med nybakat bröd och julskinka",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131001808,
-       "meals_id": 740014912,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Grönsakssoppa",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131001809,
-       "meals_id": 740014916,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Save the planet",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
+   "meals": []
   }
  ]
 }

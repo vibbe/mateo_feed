@@ -6,103 +6,33 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatisbullar med tillbehör",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "julmat",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pannkaka",
-     "type": "Dagens 1",
+     "name": "Leverbiff med brunsås och kokt potatis",
+     "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324504869,
-       "meals_id": 739988412,
+       "id": 338903688,
+       "meals_id": 760158930,
        "name": "Mjölk"
       },
       {
-       "id": 324504870,
-       "meals_id": 739988412,
+       "id": 338903689,
+       "meals_id": 760158930,
        "name": "Ägg"
       },
       {
-       "id": 324504871,
-       "meals_id": 739988412,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatissoppa med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324504872,
-       "meals_id": 739988415,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324504873,
-       "meals_id": 739988415,
-       "name": "Vete"
-      },
-      {
-       "id": 324504874,
-       "meals_id": 739988415,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324504875,
-       "meals_id": 739988415,
-       "name": "Råg"
-      },
-      {
-       "id": 324504876,
-       "meals_id": 739988415,
-       "name": "Korn"
-      },
-      {
-       "id": 324504877,
-       "meals_id": 739988415,
+       "id": 338903690,
+       "meals_id": 760158930,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
@@ -111,14 +41,111 @@
    ]
   },
   {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk kebabskavsgryta samt havreris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338903691,
+       "meals_id": 760158933,
+       "name": "Vete"
+      },
+      {
+       "id": 338903692,
+       "meals_id": 760158933,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338903693,
+       "meals_id": 760158933,
+       "name": "Havre"
+      },
+      {
+       "id": 338903694,
+       "meals_id": 760158933,
+       "name": "Råg"
+      },
+      {
+       "id": 338903695,
+       "meals_id": 760158933,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
      "name": "Köket väljer",
-     "type": "Dagens 1",
+     "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "GOD JUL!",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338903696,
+       "meals_id": 760158940,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338903697,
+       "meals_id": 760158940,
+       "name": "Ägg"
+      },
+      {
+       "id": 338903698,
+       "meals_id": 760158940,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Juldagen",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338903699,
+       "meals_id": 760158946,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338903700,
+       "meals_id": 760158946,
+       "name": "Ägg"
+      },
+      {
+       "id": 338903701,
+       "meals_id": 760158946,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     }
    ]

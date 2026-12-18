@@ -6,139 +6,11 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "range": {
-  "from": "2026-12-11",
-  "to": "2026-12-20"
+  "from": "2026-12-17",
+  "to": "2026-12-27"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatis och purjolökssoppa",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002027,
-       "meals_id": 740015571,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Save the planet",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002028,
-       "meals_id": 740015572,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklinggryta med curry serveras med ris/gryn",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets vegetariska",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002034,
-       "meals_id": 740015587,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Chili con pollo serveras med ris /gryn",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets vegetariska",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002037,
-       "meals_id": 740015599,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets vegetariska",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002039,
-       "meals_id": 740015610,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -156,8 +28,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 131002044,
-       "meals_id": 740015623,
+       "id": 134854626,
+       "meals_id": 760152109,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -183,8 +55,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 131002046,
-       "meals_id": 740015632,
+       "id": 134854628,
+       "meals_id": 760152119,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -201,6 +73,135 @@
   },
   {
    "date": "2026-12-20",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fläskköttsgryta med grönpeppar serveras med ris",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134854630,
+       "meals_id": 760152127,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134854631,
+       "meals_id": 760152131,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt sejfilé med krispigt pankotäcke serveras med kall sås och potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134854633,
+       "meals_id": 760152136,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134854634,
+       "meals_id": 760152138,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pytt i panna med rökt skinka",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134854636,
+       "meals_id": 760152144,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk pytt i panna",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134854637,
+       "meals_id": 760152145,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": "Jul ledigt",
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": "Jul ledigt",
+   "meals": []
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-27",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

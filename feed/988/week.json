@@ -6,80 +6,38 @@
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt falukorv och pasta alt bulgur",
+     "name": "Korvstroganoff och ris alt pasta",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 130996355,
-       "meals_id": 739992825,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
+       "id": 134850078,
+       "meals_id": 760130337,
+       "name": "Kyckling",
+       "color": "yellow",
+       "icon": "chicken"
       }
      ]
     },
     {
-     "name": "Stekt sojakorv med pasta alt bulgur",
+     "name": "Rotfruktsstroganoff med ris alt pasta",
      "type": "Lunch 2",
      "allergens": [],
      "labels": [
       {
-       "id": 130996357,
-       "meals_id": 739992831,
-       "name": "Grönsaksrätt",
-       "color": "lime",
-       "icon": "climate"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärssås med pasta alt bulgur",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130996358,
-       "meals_id": 739992853,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      },
-      {
-       "id": 130996359,
-       "meals_id": 739992853,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Vegofärssås med pasta alt bulgur",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130996360,
-       "meals_id": 739992858,
+       "id": 134850079,
+       "meals_id": 760130340,
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"
@@ -89,18 +47,53 @@
    ]
   },
   {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Inlagd sill, Jansson frestelse, stek fisk, gräddfilssås och kokt potatis",
+     "name": "Färsrätt",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 130996366,
-       "meals_id": 739992888,
+       "id": 134850080,
+       "meals_id": 760130343,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk rätt",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134850081,
+       "meals_id": 760130345,
+       "name": "Vegetarisk",
+       "color": "teal",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskrätt",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134850082,
+       "meals_id": 760130346,
        "name": "Fisk & skaldjur",
        "color": "light-blue",
        "icon": "fish"
@@ -108,13 +101,13 @@
      ]
     },
     {
-     "name": "Rotfruktsgratäng med röda linser",
+     "name": "Vegetarisk rätt",
      "type": "Lunch 2",
      "allergens": [],
      "labels": [
       {
-       "id": 130996369,
-       "meals_id": 739992899,
+       "id": 134850083,
+       "meals_id": 760130349,
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"
@@ -124,65 +117,16 @@
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Köttbullar, prinskorv, julskinka, rödbetssallad och kokt potatis",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130996371,
-       "meals_id": 739992928,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      },
-      {
-       "id": 130996372,
-       "meals_id": 739992928,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Vegobullar, vegokorv, vegetarisk julskinka, rödbetssallad och kokt potatis",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130996373,
-       "meals_id": 739992934,
-       "name": "Vegetarisk",
-       "color": "teal",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Kockens val",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kockens val",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
+   "meals": []
   }
  ]
 }

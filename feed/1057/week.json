@@ -6,13 +6,13 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
@@ -28,8 +28,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 130995290,
-       "meals_id": 739982536,
+       "id": 134854874,
+       "meals_id": 760153221,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -39,62 +39,8 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Bockstens önskemat hamburgare med bröd och tillbehör",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets vegetariska",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995292,
-       "meals_id": 739982546,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets vegetariska",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130995295,
-       "meals_id": 739982556,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
@@ -109,8 +55,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 130995296,
-       "meals_id": 739982566,
+       "id": 134854876,
+       "meals_id": 760153229,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -120,12 +66,12 @@
    ]
   },
   {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Save the planet",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -136,8 +82,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 130995298,
-       "meals_id": 739982576,
+       "id": 134854879,
+       "meals_id": 760153238,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -145,6 +91,18 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
   }
  ]
 }

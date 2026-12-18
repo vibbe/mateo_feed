@@ -6,18 +6,18 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ugnsstekt falukorv / Makaroner",
+     "name": "Prinskorv med potatismos",
      "type": "Dagens 2",
      "allergens": [],
      "labels": []
@@ -25,43 +25,18 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Svartrotssoppa med mjukt bröd och pålägg",
+     "name": "Risgrynsgröt",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324508522,
-       "meals_id": 739991664,
+       "id": 338906264,
+       "meals_id": 760162159,
        "name": "Mjölk"
-      },
-      {
-       "id": 324508523,
-       "meals_id": 739991664,
-       "name": "Vete"
-      },
-      {
-       "id": 324508524,
-       "meals_id": 739991664,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324508525,
-       "meals_id": 739991664,
-       "name": "Råg"
-      },
-      {
-       "id": 324508526,
-       "meals_id": 739991664,
-       "name": "Korn"
-      },
-      {
-       "id": 324508527,
-       "meals_id": 739991664,
-       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
@@ -69,56 +44,43 @@
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatisbullar med tillbehör",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullunch",
+     "name": "Lasagne köttfärs",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324508528,
-       "meals_id": 739991666,
-       "name": "Fisk"
+       "id": 338906265,
+       "meals_id": 760162162,
+       "name": "Lupin"
       },
       {
-       "id": 324508529,
-       "meals_id": 739991666,
-       "name": "Senap"
+       "id": 338906266,
+       "meals_id": 760162162,
+       "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 324508530,
-       "meals_id": 739991666,
+       "id": 338906267,
+       "meals_id": 760162162,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338906268,
+       "meals_id": 760162162,
        "name": "Mjölk"
       },
       {
-       "id": 324508531,
-       "meals_id": 739991666,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324508532,
-       "meals_id": 739991666,
-       "name": "Ägg"
-      },
-      {
-       "id": 324508533,
-       "meals_id": 739991666,
+       "id": 338906269,
+       "meals_id": 760162162,
        "name": "Vete"
+      },
+      {
+       "id": 338906270,
+       "meals_id": 760162162,
+       "name": "Senap"
       }
      ],
      "labels": []
@@ -126,17 +88,16 @@
    ]
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Pannbiff brunsås med potatis",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
+   "meals": []
   }
  ]
 }

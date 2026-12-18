@@ -6,18 +6,18 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Nasi Goreng med chilicrème",
+     "name": "Köttfärssås med spagetti",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -32,35 +32,43 @@
      "name": "Dagens dessert",
      "type": "Dessert",
      "allergens": [],
-     "labels": []
+     "labels": [
+      {
+       "id": 134855039,
+       "meals_id": 760154009,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
     }
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskgratäng med potatismos",
+     "name": "Stekt fläsk med bruna bönor/löksås, potatis och lingon",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Pasta med köttfärssås",
+     "name": "Pasta med rökt lax",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Banoffeepaj",
+     "name": "Rulltårta",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 131002757,
-       "meals_id": 740017876,
+       "id": 134855040,
+       "meals_id": 760154018,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -70,24 +78,30 @@
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julbord",
+     "name": "Currykycklinggryta med ris",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Ris à la Malta",
+     "name": "Köttkorv med senapssås och kokt potatis",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kanelstekta äpplen med vaniljyoghurt",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 131002761,
-       "meals_id": 740017880,
+       "id": 134855041,
+       "meals_id": 760154024,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -97,71 +111,37 @@
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ärtsoppa med fläsk, pannkaka med tillbehör",
+     "name": "Stängt",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 131002763,
-       "meals_id": 740017884,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Bratwurst med senapstuvad potatis",
-     "type": "Lunch alt2",
-     "allergens": [],
      "labels": []
-    },
-    {
-     "name": "Pannkaka med tillbehör",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002764,
-       "meals_id": 740017887,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
     }
    ]
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Långbakad karré, klyftpotatis, gräddsås och gelé",
+     "name": "Ugnsstekt kyckling, gräddsås, potatis och gelé",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Bakad potatis med kycklingröra",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Knäckig äppelpaj med vaniljsås",
+     "name": "Pannacotta med bärsås",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 131002765,
-       "meals_id": 740017892,
+       "id": 134855042,
+       "meals_id": 760154030,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

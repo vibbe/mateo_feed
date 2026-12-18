@@ -6,66 +6,35 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vegetarisk minestronesoppa med rustika grönsaker",
+     "name": "Köket väljer",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324506465,
-       "meals_id": 739990073,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324506466,
-       "meals_id": 739990073,
-       "name": "Selleri"
-      },
-      {
-       "id": 324506467,
-       "meals_id": 739990073,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324506468,
-       "meals_id": 739990073,
-       "name": "Vete"
-      },
-      {
-       "id": 324506469,
-       "meals_id": 739990073,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324506470,
-       "meals_id": 739990073,
-       "name": "Senap"
-      }
-     ],
+     "allergens": [],
      "labels": []
     },
     {
-     "name": "Mustig köttfärssoppa med rotsaker, mjuk bröd, ost, creme fraiche",
+     "name": "Mustig kycklingsoppa på kokosgrädde med mjuk bröd och ost",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324506471,
-       "meals_id": 739990074,
+       "id": 338904743,
+       "meals_id": 760160303,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 324506472,
-       "meals_id": 739990074,
-       "name": "Selleri"
+       "id": 338904744,
+       "meals_id": 760160303,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -73,83 +42,12 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Jullunch",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324506473,
-       "meals_id": 739990077,
-       "name": "Ägg"
-      },
-      {
-       "id": 324506474,
-       "meals_id": 739990077,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Amerikanska pannkakor med sylt",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324506475,
-       "meals_id": 739990080,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324506476,
-       "meals_id": 739990080,
-       "name": "Ägg"
-      },
-      {
-       "id": 324506477,
-       "meals_id": 739990080,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ostgratinerad broccoli- och blomkålsgratäng",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324506478,
-       "meals_id": 739990081,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar med lingonsylt",
+     "name": "Krispiga potatisbullar i ugn, lingonsylt",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []
@@ -159,24 +57,55 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324506479,
-       "meals_id": 739990084,
+       "id": 338904745,
+       "meals_id": 760160309,
        "name": "Vete"
       },
       {
-       "id": 324506480,
-       "meals_id": 739990084,
+       "id": 338904746,
+       "meals_id": 760160309,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 324506481,
-       "meals_id": 739990084,
+       "id": 338904747,
+       "meals_id": 760160309,
        "name": "Råg"
       }
      ],
      "labels": []
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Morotsbollar , pommes, ketchup",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar , pommes, ketchup",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
   }
  ]
 }

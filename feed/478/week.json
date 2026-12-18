@@ -6,71 +6,18 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ravioli tomatsås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324504733,
-       "meals_id": 739988209,
-       "name": "Vete"
-      },
-      {
-       "id": 324504734,
-       "meals_id": 739988209,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fisk torsk sprödbakad dressing kokt potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324504735,
-       "meals_id": 739988213,
-       "name": "Vete"
-      },
-      {
-       "id": 324504736,
-       "meals_id": 739988213,
-       "name": "Fisk"
-      },
-      {
-       "id": 324504737,
-       "meals_id": 739988213,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "JUL LUNCH",
+     "name": "Kyckling köttbullar makaroner",
      "type": "Dagens 2",
      "allergens": [],
      "labels": []
@@ -78,50 +25,18 @@
    ]
   },
   {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vegetarisk LASAGNE",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324504738,
-       "meals_id": 739988223,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324504739,
-       "meals_id": 739988223,
-       "name": "Vete"
-      },
-      {
-       "id": 324504740,
-       "meals_id": 739988223,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324504741,
-       "meals_id": 739988223,
-       "name": "Senap"
-      },
-      {
-       "id": 324504742,
-       "meals_id": 739988223,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "LASAGNE",
+     "name": "Fiskburgare dressing bröd och klyftpotatis",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324504743,
-       "meals_id": 739988224,
-       "name": "Selleri"
+       "id": 338903598,
+       "meals_id": 760158762,
+       "name": "Fisk"
       }
      ],
      "labels": []
@@ -129,35 +44,35 @@
    ]
   },
   {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vegetarisk gryta med ris",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324504744,
-       "meals_id": 739988228,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kyckling gryta med ris",
+     "name": "Köket väljer",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324504745,
-       "meals_id": 739988230,
+       "id": 338903599,
+       "meals_id": 760158763,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
   }
  ]
 }

@@ -6,47 +6,78 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatisbullar med tillbehör",
+     "name": "blodpudding med tillbehör",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 338901978,
+       "meals_id": 760156680,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338901979,
+       "meals_id": 760156680,
+       "name": "Vete"
+      },
+      {
+       "id": 338901980,
+       "meals_id": 760156680,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338901981,
+       "meals_id": 760156680,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ugnspannkaka med tillbehör",
+     "name": "Pasta med vegetarisksås",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324502745,
-       "meals_id": 739986099,
+       "id": 338901982,
+       "meals_id": 760156685,
        "name": "Mjölk"
       },
       {
-       "id": 324502746,
-       "meals_id": 739986099,
-       "name": "Ägg"
+       "id": 338901983,
+       "meals_id": 760156685,
+       "name": "Vete"
       },
       {
-       "id": 324502747,
-       "meals_id": 739986099,
+       "id": 338901984,
+       "meals_id": 760156685,
        "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338901985,
+       "meals_id": 760156685,
+       "name": "Senap"
+      },
+      {
+       "id": 338901986,
+       "meals_id": 760156685,
+       "name": "Sojabönor"
       }
      ],
      "labels": []
@@ -54,110 +85,29 @@
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "fiskbullar i dillsås och potatis",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324502748,
-       "meals_id": 739986109,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324502749,
-       "meals_id": 739986109,
-       "name": "Selleri"
-      },
-      {
-       "id": 324502750,
-       "meals_id": 739986109,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324502751,
-       "meals_id": 739986109,
-       "name": "Vete"
-      },
-      {
-       "id": 324502752,
-       "meals_id": 739986109,
-       "name": "Senap"
-      },
-      {
-       "id": 324502753,
-       "meals_id": 739986109,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324502754,
-       "meals_id": 739986109,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "grönsakssoppa med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324502755,
-       "meals_id": 739986116,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324502756,
-       "meals_id": 739986116,
-       "name": "Vete"
-      },
-      {
-       "id": 324502757,
-       "meals_id": 739986116,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324502758,
-       "meals_id": 739986116,
-       "name": "Råg"
-      },
-      {
-       "id": 324502759,
-       "meals_id": 739986116,
-       "name": "Korn"
-      },
-      {
-       "id": 324502760,
-       "meals_id": 739986116,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "ulrikas jullunch",
+     "name": "fiskgratäng och potatis",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
   }
  ]
 }

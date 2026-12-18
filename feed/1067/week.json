@@ -6,38 +6,38 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttfärssås med pasta",
+     "name": "Pastagratäng med falukkorv",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 131000701,
-       "meals_id": 740012045,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
+       "id": 134853655,
+       "meals_id": 760149229,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
       }
      ]
     },
     {
-     "name": "Belugalinssås",
+     "name": "Daal linsgryta",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 131000703,
-       "meals_id": 740012050,
+       "id": 134853658,
+       "meals_id": 760149233,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,18 +47,53 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tomatsoppa med pasta och bröd",
+     "name": "Kycklinggryta med ris",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 131000706,
-       "meals_id": 740012060,
+       "id": 134853661,
+       "meals_id": 760149243,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Tandoorigryta",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134853663,
+       "meals_id": 760149246,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Högsbosoppa med bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134853667,
+       "meals_id": 760149255,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -71,104 +106,27 @@
      "allergens": [],
      "labels": [
       {
-       "id": 131000707,
-       "meals_id": 740012063,
-       "name": "Vegetariskt",
+       "id": 134853669,
+       "meals_id": 760149258,
+       "name": "Soppa",
        "color": "green",
-       "icon": "vegetarian"
+       "icon": "soup"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Veg julbord",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131000713,
-       "meals_id": 740012076,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Mac n´cheese",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Chiligryta med gryn",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131000720,
-       "meals_id": 740012092,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "deviation": "Julafton",
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korv och bröd",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131000725,
-       "meals_id": 740012102,
-       "name": "Korv",
-       "color": "pink",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Kökets vegetariska",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131000728,
-       "meals_id": 740012108,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "deviation": "Juldagen",
+   "meals": []
   }
  ]
 }

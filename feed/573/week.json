@@ -6,71 +6,35 @@
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingsoppa, mjukt bröd",
+     "name": "Kycklinggryta ris",
      "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 324488146,
-       "meals_id": 739963978,
-       "name": "Selleri"
-      },
-      {
-       "id": 324488147,
-       "meals_id": 739963978,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488148,
-       "meals_id": 739963978,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488149,
-       "meals_id": 739963978,
-       "name": "Vete"
-      },
-      {
-       "id": 324488150,
-       "meals_id": 739963978,
-       "name": "Råg"
-      },
-      {
-       "id": 324488151,
-       "meals_id": 739963978,
-       "name": "Korn"
-      }
-     ],
+     "allergens": [],
      "labels": []
     },
     {
-     "name": "Plättar, syltgrädde",
+     "name": "Ananasgratinerad kassler, potatis",
      "type": "Middag ML",
      "allergens": [
       {
-       "id": 324488154,
-       "meals_id": 739963986,
+       "id": 338889041,
+       "meals_id": 760136381,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338889042,
+       "meals_id": 760136381,
        "name": "Mjölk"
-      },
-      {
-       "id": 324488155,
-       "meals_id": 739963986,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488156,
-       "meals_id": 739963986,
-       "name": "Ägg"
       }
      ],
      "labels": []
@@ -78,145 +42,8 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Biff stroganoff, ris",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 324488201,
-       "meals_id": 739964008,
-       "name": "Selleri"
-      },
-      {
-       "id": 324488202,
-       "meals_id": 739964008,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324488203,
-       "meals_id": 739964008,
-       "name": "Senap"
-      },
-      {
-       "id": 324488204,
-       "meals_id": 739964008,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatis- och purjolökssoppa, mjukt bröd",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 324488208,
-       "meals_id": 739964013,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324488209,
-       "meals_id": 739964013,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488210,
-       "meals_id": 739964013,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488211,
-       "meals_id": 739964013,
-       "name": "Vete"
-      },
-      {
-       "id": 324488212,
-       "meals_id": 739964013,
-       "name": "Råg"
-      },
-      {
-       "id": 324488213,
-       "meals_id": 739964013,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Skinksås, pasta",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 324488236,
-       "meals_id": 739964038,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488237,
-       "meals_id": 739964038,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488238,
-       "meals_id": 739964038,
-       "name": "Senap"
-      },
-      {
-       "id": 324488239,
-       "meals_id": 739964038,
-       "name": "Vete"
-      },
-      {
-       "id": 324488240,
-       "meals_id": 739964038,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Varmkorv med mos, gurksallad",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 324488255,
-       "meals_id": 739964043,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324488256,
-       "meals_id": 739964043,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324488257,
-       "meals_id": 739964043,
-       "name": "Senap"
-      },
-      {
-       "id": 324488258,
-       "meals_id": 739964043,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
@@ -226,42 +53,139 @@
      "labels": []
     },
     {
-     "name": "Hamburgare, bröd, dressing och mos",
+     "name": "Varmkorv med mos, gurksallad",
      "type": "Middag ML",
      "allergens": [
       {
-       "id": 324488269,
-       "meals_id": 739964068,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324488270,
-       "meals_id": 739964068,
-       "name": "Vete"
-      },
-      {
-       "id": 324488271,
-       "meals_id": 739964068,
-       "name": "Sesamfrön"
-      },
-      {
-       "id": 324488272,
-       "meals_id": 739964068,
-       "name": "Senap"
-      },
-      {
-       "id": 324488273,
-       "meals_id": 739964068,
-       "name": "Ägg"
-      },
-      {
-       "id": 324488274,
-       "meals_id": 739964068,
+       "id": 338889073,
+       "meals_id": 760136407,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 324488275,
-       "meals_id": 739964068,
+       "id": 338889074,
+       "meals_id": 760136407,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338889075,
+       "meals_id": 760136407,
+       "name": "Senap"
+      },
+      {
+       "id": 338889076,
+       "meals_id": 760136407,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kalops, potatis, rödbetor",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 338889087,
+       "meals_id": 760136427,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Broccolisoppa, Äppelpaj",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 338889090,
+       "meals_id": 760136430,
+       "name": "Senap"
+      },
+      {
+       "id": 338889091,
+       "meals_id": 760136430,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338889092,
+       "meals_id": 760136430,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338889093,
+       "meals_id": 760136430,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jul buffe",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 338889115,
+       "meals_id": 760136455,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338889116,
+       "meals_id": 760136455,
+       "name": "Senap"
+      },
+      {
+       "id": 338889117,
+       "meals_id": 760136455,
+       "name": "Ägg"
+      },
+      {
+       "id": 338889118,
+       "meals_id": 760136455,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338889119,
+       "meals_id": 760136455,
+       "name": "Fisk"
+      },
+      {
+       "id": 338889120,
+       "meals_id": 760136455,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338889121,
+       "meals_id": 760136455,
+       "name": "Råg"
+      },
+      {
+       "id": 338889122,
+       "meals_id": 760136455,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 338889125,
+       "meals_id": 760136461,
        "name": "Mjölk"
       }
      ],
@@ -270,42 +194,53 @@
    ]
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttfärslimpa, gräddsås, potatis",
+     "name": "Janssons frestelse",
      "type": "Lunch ML",
      "allergens": [
       {
-       "id": 324488291,
-       "meals_id": 739964087,
+       "id": 338889131,
+       "meals_id": 760136487,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 324488292,
-       "meals_id": 739964087,
+       "id": 338889132,
+       "meals_id": 760136487,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338889133,
+       "meals_id": 760136487,
+       "name": "Fisk"
+      },
+      {
+       "id": 338889134,
+       "meals_id": 760136487,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ris a´la malta",
+     "type": "Efterrätt ML",
+     "allergens": [
+      {
+       "id": 338889138,
+       "meals_id": 760136491,
        "name": "Mjölk"
       }
      ],
      "labels": []
     },
     {
-     "name": "Stekt fläsk med löksås, potatis",
+     "name": "Prinskorv, potatismos",
      "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 324488293,
-       "meals_id": 739964092,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324488294,
-       "meals_id": 739964092,
-       "name": "Mjölk"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]

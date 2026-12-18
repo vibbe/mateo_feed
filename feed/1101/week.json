@@ -6,24 +6,45 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Mustig köttfärssoppa med bröd",
+     "name": "Pasta med köttfärssås",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130998322,
-       "meals_id": 740001754,
+       "id": 134851778,
+       "meals_id": 760140007,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatis- och purjolökssoppa med husets bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851783,
+       "meals_id": 760140024,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -33,18 +54,18 @@
    ]
   },
   {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Currykryddad korvgryta med ris",
+     "name": "Korv Stroganoff med ris",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130998336,
-       "meals_id": 740001780,
+       "id": 134851788,
+       "meals_id": 760140039,
        "name": "Korv",
        "color": "pink",
        "icon": null
@@ -54,59 +75,16 @@
    ]
   },
   {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": "Julbordsservering",
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med carbonarasås",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130998362,
-       "meals_id": 740001830,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ]
+   "deviation": "JULAFTON",
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Husets soppa och tomtegröt",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130998375,
-       "meals_id": 740001849,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "deviation": "JULDAGEN",
+   "meals": []
   }
  ]
 }

@@ -6,30 +6,30 @@
  "organizationSlug": "uppsala",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ostgratinerad falukorv med tomat samt potatismos",
+     "name": "Kokt fisk med ägg- och persiljesås och kokt potatis",
      "type": "Lunch dagens husman",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Janssons frestelse med ägghalva",
+     "name": "Blomkålsgratäng med kalkon",
      "type": "Dagens alternativ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Falafel med kall örtsås och ris",
+     "name": "Bönbollar med ris och vitlökssås",
      "type": "Dagens gröna",
      "allergens": [],
      "labels": []
@@ -37,24 +37,24 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julkorv med rotmos och rödkålssallad",
+     "name": "Makaronipudding med skinka, skirat smör och lingonsylt",
      "type": "Lunch dagens husman",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Krämig kycklinggratäng med dragon samt kokt potatis",
+     "name": "Dillkött på kyckling och kokt potatis",
      "type": "Dagens alternativ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Krämig gratäng med tofu, serveras med ris",
+     "name": "Mustig gryta med svamp och enbär samt kokt potatis",
      "type": "Dagens gröna",
      "allergens": [],
      "labels": []
@@ -62,24 +62,24 @@
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Spagetti med köttfärssås",
+     "name": "Fiskgryta med saffransaioli och kokt potatis",
      "type": "Lunch dagens husman",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Grönkålsgratäng med ädelost och skivad potatis",
+     "name": "Sötsur gryta på fläskbog och ris",
      "type": "Dagens alternativ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Spagetti med ärtfärssås",
+     "name": "Broccoli- och ädelostpaj med kall örtsås",
      "type": "Dagens gröna",
      "allergens": [],
      "labels": []
@@ -87,50 +87,56 @@
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
-   "deviation": null,
+   "deviation": "Julafton",
    "meals": [
     {
-     "name": "Fisk med stuvad spenat och kokt potatis",
+     "name": "Jultallrik",
      "type": "Lunch dagens husman",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Kycklinggryta med svamp och lingon samt kokt potatis",
-     "type": "Dagens alternativ",
+     "name": "Jultallrik",
+     "type": "Dagens gröna",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Couscouspytt med morotsbollar och kall dressing",
-     "type": "Dagens gröna",
+     "name": "Ris a la Malta",
+     "type": "Efterrätt",
      "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
-   "deviation": null,
+   "deviation": "Juldagen",
    "meals": [
     {
-     "name": "Kåldolmar med gräddsås, lingonsylt och kokt potatis",
+     "name": "Julskinka med potatisgratäng och smörslungad brysselkål",
      "type": "Lunch dagens husman",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Havets wallenbergare med potatismos, lingon och ärtor",
+     "name": "Kökets val",
      "type": "Dagens alternativ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Palsternacksbiffar med stuvad vitkål och kokt potatis",
+     "name": "Grön ärtbiff med potatisgratäng och smörslungad brysselkål",
      "type": "Dagens gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Julens blandade godisfat",
+     "type": "Efterrätt",
      "allergens": [],
      "labels": []
     }

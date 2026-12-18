@@ -6,30 +6,30 @@
  "organizationSlug": "uppsala",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Grön julpasta",
+     "name": "Thaigryta med tofu och ris",
      "type": "Dagens gröna",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Pasta med ost- och skinksås",
+     "name": "Thaigryta med fläsk och ris",
      "type": "Dagens rätt",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Pasta med ost- och kalkonsås",
+     "name": "Thaigryta med kyckling och ris",
      "type": "Dagens alternativ",
      "allergens": [],
      "labels": []
@@ -37,18 +37,18 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
-   "deviation": null,
+   "deviation": "Skolan slutar för terminen",
    "meals": [
     {
-     "name": "Majs- och broccolibiffar med kall sås och kokt potatis",
+     "name": "Cajunbiffar med friskusremoulad och kokt potatis",
      "type": "Dagens gröna",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Citronfisk med kokt potatis",
+     "name": "Pankopanerad fisk med friskusremoulad och koktpotatis",
      "type": "Dagens rätt",
      "allergens": [],
      "labels": []
@@ -62,73 +62,35 @@
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vegokorv med rödbetssallad och kokt potatis",
+     "name": "Kökets gröna val",
      "type": "Dagens gröna",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Prinskorv med rödbetssallad och kokt potatis",
+     "name": "Kökets val",
      "type": "Dagens rätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kycklingprinskorv med rödbetssallad och kokt potatis",
-     "type": "Dagens alternativ",
      "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Asiatisk morotssoppa med hembakt bröd",
-     "type": "Dagens gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Pannkaka och hemkokt sylt",
-     "type": "Dagens rätt",
-     "allergens": [],
-     "labels": []
-    }
-   ]
+   "deviation": "Julafton",
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegobollar/biffar med gräddsås och kokt potatis",
-     "type": "Dagens gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar med gräddsås, lingon och kokt potatis",
-     "type": "Dagens rätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Janssons frestelse med ägghalva",
-     "type": "Dagens alternativ",
-     "allergens": [],
-     "labels": []
-    }
-   ]
+   "deviation": "Juldagen",
+   "meals": []
   }
  ]
 }

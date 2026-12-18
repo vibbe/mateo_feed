@@ -6,20 +6,20 @@ The API is undocumented but public and needs no key. It was found in the JS bund
 
 **Feeds:** every unit has a weekly RSS and JSON feed with the coming week's menu, linked in the tables below, and a 3-day feed (yesterday, today, tomorrow) at the same address with `3day.xml` / `3day.json` instead. See the [README](README.md) for details, or [https://vibbe.github.io/mateo_feed/feed/index.json](https://vibbe.github.io/mateo_feed/feed/index.json) for all units in machine-readable form.
 
-**Fetched:** 2026-12-12 (updated automatically every Friday)
+**Fetched:** 2026-12-18 (updated automatically every Friday)
 
 - 22 counties (21 Swedish counties plus "Övrigt", which holds organizations not tied to a county: Mateo)
-- 290 organizations (45 with published units). Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization.
-- **910 units in total**
+- 290 organizations (46 with published units). Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization.
+- **915 units in total**
 
 Units per type:
 
-- Preschool: 395
-- School: 352
-- Retirement home: 85
+- Preschool: 396
+- School: 353
+- Retirement home: 87
 - Home care: 25
 - Day program: 22
-- Upper secondary school: 19
+- Upper secondary school: 20
 - After-school centre: 12
 
 ## Endpoints
@@ -35,7 +35,7 @@ Units per type:
 Example:
 
 ```bash
-curl -s "https://meny-api.mateo.se/api/v1/days/23?from=2026-12-14&to=2026-12-18"
+curl -s "https://meny-api.mateo.se/api/v1/days/23?from=2026-12-21&to=2026-12-25"
 ```
 
 `unitId` in the tables is the id that `/days/{unitId}` takes. It is also the number at the end of the meny.mateo.se URL. The meny.mateo.se links are built from the same id and slug but have not been checked one by one.
@@ -124,7 +124,7 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 
 ## Hallands län
 
-### Varberg (`varberg`, 83 units)
+### Varberg (`varberg`, 85 units)
 
 | unitId | Name | Type | Menu | Feed |
 |---:|---|---|---|---|
@@ -184,6 +184,7 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 | 1086 | Ramstorps förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1086) | [RSS](https://vibbe.github.io/mateo_feed/feed/1086/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1086/week.json) |
 | 1083 | Rolfstorp skola | School | [meny.mateo.se](https://meny.mateo.se/varberg/1083) | [RSS](https://vibbe.github.io/mateo_feed/feed/1083/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1083/week.json) |
 | 1096 | Rolfstorps förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1096) | [RSS](https://vibbe.github.io/mateo_feed/feed/1096/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1096/week.json) |
+| 1231 | Sannagården SÄBO | Retirement home | [meny.mateo.se](https://meny.mateo.se/varberg/1231) | [RSS](https://vibbe.github.io/mateo_feed/feed/1231/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1231/week.json) |
 | 1097 | Sibbarps förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1097) | [RSS](https://vibbe.github.io/mateo_feed/feed/1097/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1097/week.json) |
 | 1109 | Sibbarps skola | School | [meny.mateo.se](https://meny.mateo.se/varberg/1109) | [RSS](https://vibbe.github.io/mateo_feed/feed/1109/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1109/week.json) |
 | 1101 | Skeppets förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1101) | [RSS](https://vibbe.github.io/mateo_feed/feed/1101/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1101/week.json) |
@@ -206,6 +207,7 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 | 1056 | Varberg montessori | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1056) | [RSS](https://vibbe.github.io/mateo_feed/feed/1056/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1056/week.json) |
 | 1121 | Videbo SÄBO | Retirement home | [meny.mateo.se](https://meny.mateo.se/varberg/1121) | [RSS](https://vibbe.github.io/mateo_feed/feed/1121/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1121/week.json) |
 | 1113 | Vidhöge förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1113) | [RSS](https://vibbe.github.io/mateo_feed/feed/1113/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1113/week.json) |
+| 1226 | Vidhöge SÄBO | Retirement home | [meny.mateo.se](https://meny.mateo.se/varberg/1226) | [RSS](https://vibbe.github.io/mateo_feed/feed/1226/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1226/week.json) |
 | 1112 | Vidhögeskolan | School | [meny.mateo.se](https://meny.mateo.se/varberg/1112) | [RSS](https://vibbe.github.io/mateo_feed/feed/1112/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1112/week.json) |
 | 1102 | Väröbackaskolan | School | [meny.mateo.se](https://meny.mateo.se/varberg/1102) | [RSS](https://vibbe.github.io/mateo_feed/feed/1102/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1102/week.json) |
 | 1048 | Åskloster förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/varberg/1048) | [RSS](https://vibbe.github.io/mateo_feed/feed/1048/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1048/week.json) |
@@ -1039,7 +1041,15 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 | 663 | Åkersviks skola | School | [meny.mateo.se](https://meny.mateo.se/sundsvall/663) | [RSS](https://vibbe.github.io/mateo_feed/feed/663/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/663/week.json) |
 | 677 | Österro skola | School | [meny.mateo.se](https://meny.mateo.se/sundsvall/677) | [RSS](https://vibbe.github.io/mateo_feed/feed/677/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/677/week.json) |
 
-**Signed up but no units published yet:** Härnösand (`harnosand`), Kramfors (`kramfors`), Sollefteå (`solleftea`), Timrå (`timra`), Ånge (`ange`), Örnsköldsvik (`ornskoldsvik`)
+### Timrå (`timra`, 3 units)
+
+| unitId | Name | Type | Menu | Feed |
+|---:|---|---|---|---|
+| 1228 | Förskola | Preschool | [meny.mateo.se](https://meny.mateo.se/timra/1228) | [RSS](https://vibbe.github.io/mateo_feed/feed/1228/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1228/week.json) |
+| 1229 | Högstadium & Gymnasiet | Upper secondary school | [meny.mateo.se](https://meny.mateo.se/timra/1229) | [RSS](https://vibbe.github.io/mateo_feed/feed/1229/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1229/week.json) |
+| 1227 | Skola F-6 | School | [meny.mateo.se](https://meny.mateo.se/timra/1227) | [RSS](https://vibbe.github.io/mateo_feed/feed/1227/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1227/week.json) |
+
+**Signed up but no units published yet:** Härnösand (`harnosand`), Kramfors (`kramfors`), Sollefteå (`solleftea`), Ånge (`ange`), Örnsköldsvik (`ornskoldsvik`)
 
 ## Västmanlands län
 

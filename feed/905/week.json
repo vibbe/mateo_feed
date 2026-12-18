@@ -6,39 +6,44 @@
  "organizationSlug": "heby",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pasta med skinksås",
+     "name": "Litet julbord med julmust",
      "type": "Lunch 1",
      "allergens": [
       {
-       "id": 324497445,
-       "meals_id": 739975563,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324497446,
-       "meals_id": 739975563,
+       "id": 338897619,
+       "meals_id": 760146686,
        "name": "Senap"
       },
       {
-       "id": 324497447,
-       "meals_id": 739975563,
-       "name": "Sojabönor"
+       "id": 338897620,
+       "meals_id": 760146686,
+       "name": "Ägg"
       },
       {
-       "id": 324497448,
-       "meals_id": 739975563,
+       "id": 338897621,
+       "meals_id": 760146686,
        "name": "Mjölk"
+      },
+      {
+       "id": 338897622,
+       "meals_id": 760146686,
+       "name": "Fisk"
+      },
+      {
+       "id": 338897623,
+       "meals_id": 760146686,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
@@ -46,23 +51,38 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pocherad fisk, dragonsås, potatis",
+     "name": "Risgrynsgröt med julskinka och vörtbröd",
      "type": "Lunch 1",
      "allergens": [
       {
-       "id": 324497456,
-       "meals_id": 739975587,
-       "name": "Fisk"
+       "id": 338897633,
+       "meals_id": 760146707,
+       "name": "Mjölk"
       },
       {
-       "id": 324497457,
-       "meals_id": 739975587,
-       "name": "Mjölk"
+       "id": 338897634,
+       "meals_id": 760146707,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338897635,
+       "meals_id": 760146707,
+       "name": "Vete"
+      },
+      {
+       "id": 338897636,
+       "meals_id": 760146707,
+       "name": "Råg"
+      },
+      {
+       "id": 338897637,
+       "meals_id": 760146707,
+       "name": "Korn"
       }
      ],
      "labels": []
@@ -70,62 +90,33 @@
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kyckling grillkorv, potatismos",
+     "name": "Kyckling nuggets med vitlöksdressing och kokt ris",
      "type": "Lunch 1",
      "allergens": [
       {
-       "id": 324497458,
-       "meals_id": 739975603,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324497459,
-       "meals_id": 739975603,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegoschnitzel, sötsur sås, ris",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324497464,
-       "meals_id": 739975618,
+       "id": 338897642,
+       "meals_id": 760146726,
        "name": "Senap"
       },
       {
-       "id": 324497465,
-       "meals_id": 739975618,
+       "id": 338897643,
+       "meals_id": 760146726,
        "name": "Mjölk"
       },
       {
-       "id": 324497466,
-       "meals_id": 739975618,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324497467,
-       "meals_id": 739975618,
+       "id": 338897644,
+       "meals_id": 760146726,
        "name": "Vete"
       },
       {
-       "id": 324497468,
-       "meals_id": 739975618,
-       "name": "Ärta"
+       "id": 338897645,
+       "meals_id": 760146726,
+       "name": "Ägg"
       }
      ],
      "labels": []
@@ -133,38 +124,16 @@
    ]
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Litet julbord",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 324497475,
-       "meals_id": 739975646,
-       "name": "Senap"
-      },
-      {
-       "id": 324497476,
-       "meals_id": 739975646,
-       "name": "Ägg"
-      },
-      {
-       "id": 324497477,
-       "meals_id": 739975646,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324497478,
-       "meals_id": 739975646,
-       "name": "Fisk"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   }
  ]
 }

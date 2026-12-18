@@ -6,79 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttfärssås serveras med pasta",
+     "name": "Korv med pasta",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130999283,
-       "meals_id": 740005784,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt fisk serveras med kall sås och potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130999289,
-       "meals_id": 740005799,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Skinksås med Pasta",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130999304,
-       "meals_id": 740005842,
+       "id": 134852491,
+       "meals_id": 760143720,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
@@ -88,23 +33,70 @@
    ]
   },
   {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Risgrynsgröt med skinksmörgås",
+     "name": "Pizza med tillbehör",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130999313,
-       "meals_id": 740005870,
-       "name": "Mellanmål",
-       "color": "deep-orange",
-       "icon": "bread"
+       "id": 134852495,
+       "meals_id": 760143731,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Hamburgare med bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852497,
+       "meals_id": 760143742,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julafton",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Juldagen",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
     }
    ]
   }

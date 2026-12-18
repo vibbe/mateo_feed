@@ -6,115 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-11",
-  "to": "2026-12-20"
+  "from": "2026-12-17",
+  "to": "2026-12-27"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-11",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-12",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-13",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-14",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ost & grönsaks sås med pasta",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324503479,
-       "meals_id": 739987007,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324503480,
-       "meals_id": 739987007,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ost & kalkon sås med pasta.",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Moussaka Veg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324503481,
-       "meals_id": 739987012,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Moussaka Veg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324503482,
-       "meals_id": 739987015,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Panerad pannoumi med kokt potatis & sås.",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324503483,
-       "meals_id": 739987019,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ugnspanerad fisk med kokt potatis & kall sås.",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -125,13 +21,13 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324503484,
-       "meals_id": 739987025,
+       "id": 338902514,
+       "meals_id": 760157491,
        "name": "Sojabönor"
       },
       {
-       "id": 324503485,
-       "meals_id": 739987025,
+       "id": 338902515,
+       "meals_id": 760157491,
        "name": "Mjölk"
       }
      ],
@@ -142,8 +38,8 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324503486,
-       "meals_id": 739987029,
+       "id": 338902516,
+       "meals_id": 760157492,
        "name": "Mjölk"
       }
      ],
@@ -161,8 +57,8 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324503487,
-       "meals_id": 739987034,
+       "id": 338902517,
+       "meals_id": 760157496,
        "name": "Sojabönor"
       }
      ],
@@ -173,8 +69,8 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324503488,
-       "meals_id": 739987037,
+       "id": 338902518,
+       "meals_id": 760157499,
        "name": "Mjölk"
       }
      ],
@@ -190,6 +86,123 @@
   },
   {
    "date": "2026-12-20",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar med Lingon.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338902519,
+       "meals_id": 760157505,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar med Lingon.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338902520,
+       "meals_id": 760157506,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tunnpannkaka med Bär beredning.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338902521,
+       "meals_id": 760157512,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Tunnpannkaka med Bär beredning.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338902522,
+       "meals_id": 760157513,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Green Nuggets med havreris & vitlöksdressing.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338902523,
+       "meals_id": 760157520,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Green Nuggets med havreris & vitlöksdressing.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338902524,
+       "meals_id": 760157522,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-27",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

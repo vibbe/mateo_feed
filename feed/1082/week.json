@@ -6,65 +6,38 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Curry kyckling serveras med ris",
+     "name": "Isterband med stuvad potatis serveras med rödbetor",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130999563,
-       "meals_id": 740007136,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
+       "id": 134852718,
+       "meals_id": 760144875,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
       }
      ]
     },
     {
-     "name": "Potatis och blomkålssoppa serveras med bröd och pålägg",
+     "name": "Fruktkräm med bröd och pålägg",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 130999565,
-       "meals_id": 740007141,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt fläsk med lösås och kokt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Mannagrynsgröt med bröd och pålägg",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130999567,
-       "meals_id": 740007154,
+       "id": 134852720,
+       "meals_id": 760144882,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -74,18 +47,53 @@
    ]
   },
   {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Örtbakad fisk serveras med vitvinssås och kokt potatis",
+     "name": "Mustig köttgryta på fläskkött serveras med kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130999571,
-       "meals_id": 740007167,
+       "id": 134852724,
+       "meals_id": 760144900,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Grönkålssoppa med ägghalvor",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852725,
+       "meals_id": 760144903,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt strömming med potatismos serveras med lingon",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852728,
+       "meals_id": 760144925,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -93,80 +101,72 @@
      ]
     },
     {
-     "name": "Pytt i panna med stekt ägg",
+     "name": "Jultallrik med vörtbröd",
      "type": "Kvällsmat",
      "allergens": [],
-     "labels": [
-      {
-       "id": 130999573,
-       "meals_id": 740007174,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
+     "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pepparrotskött på fläskköttt serveras med kokt potatis",
+     "name": "Julkorv, kokt rimmat kött, vit sås, grönkål, rödkål serveras med kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130999575,
-       "meals_id": 740007188,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
+       "id": 134852733,
+       "meals_id": 760144953,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
       }
      ]
     },
     {
-     "name": "Pastagratäng med soltorkad tomat & spenat",
+     "name": "Janssons frestelse med köttbullar och prinskorv",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 130999576,
-       "meals_id": 740007191,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
+       "id": 134852734,
+       "meals_id": 760144957,
+       "name": "Tillbehör",
+       "color": "blue",
+       "icon": "pot"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Chili con carne serveras med ris",
+     "name": "Julkryddade revben, rödkål, gräddsås och kokt potatis",
      "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt med skink smörgås",
+     "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 130999580,
-       "meals_id": 740007206,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
+       "id": 134852739,
+       "meals_id": 760144982,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
       }
      ]
-    },
-    {
-     "name": "Varm smörgås med skinka och ananas",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
     }
    ]
   }

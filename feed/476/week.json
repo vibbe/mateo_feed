@@ -6,24 +6,29 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tortellini ricotta spenat",
+     "name": "Nuggets ris salsa",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324504515,
-       "meals_id": 739987953,
+       "id": 338903387,
+       "meals_id": 760158527,
        "name": "Mjölk"
+      },
+      {
+       "id": 338903388,
+       "meals_id": 760158527,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
@@ -31,17 +36,17 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatisbullar",
+     "name": "Fiskburgare med bröd",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324504516,
-       "meals_id": 739987956,
+       "id": 338903389,
+       "meals_id": 760158533,
        "name": "Mjölk"
       }
      ],
@@ -50,17 +55,17 @@
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julbord",
+     "name": "pizza",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324504517,
-       "meals_id": 739987961,
+       "id": 338903390,
+       "meals_id": 760158539,
        "name": "Mjölk"
       }
      ],
@@ -69,42 +74,16 @@
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Rest",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324504518,
-       "meals_id": 739987965,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Frysrens",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324504519,
-       "meals_id": 739987968,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   }
  ]
 }

@@ -6,86 +6,24 @@
  "organizationSlug": "alvkarleby",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Broccolibiffar med kall dillsås",
+     "name": "Vegfärssås",
      "type": " ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Fisk under sprött täcke och dillsås",
-     "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kokt potatis",
-     "type": "   ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Grönsaker, bröd och dryck",
-     "type": "  ",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Quorn filé med vitlökssås",
-     "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ris",
-     "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatis och kycklinggratäng",
-     "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Grönsaker, bröd och dryck",
-     "type": "  ",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tomatsås",
-     "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ost-och skinksås",
+     "name": "Köttfärssås",
      "type": " ",
      "allergens": [],
      "labels": []
@@ -105,25 +43,19 @@
    ]
   },
   {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Jullunch - vegetarisk",
+     "name": "Raggmunk med lingonsylt och keso",
      "type": " ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Jullunch",
+     "name": "Blodpudding och lingonsylt",
      "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kokt potatis",
-     "type": "   ",
      "allergens": [],
      "labels": []
     },
@@ -136,18 +68,12 @@
    ]
   },
   {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": "Jullov",
    "meals": [
     {
-     "name": "Restfest , Grön restfest",
-     "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar med lingonsylt och keso",
+     "name": "Kökets eget val",
      "type": " ",
      "allergens": [],
      "labels": []
@@ -159,6 +85,18 @@
      "labels": []
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": "Jullov",
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": "Jullov",
+   "meals": []
   }
  ]
 }

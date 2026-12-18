@@ -6,24 +6,59 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Mustig köttfärssoppa med bröd",
+     "name": "Pasta med köttfärssås",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130998756,
-       "meals_id": 740003442,
+       "id": 134852043,
+       "meals_id": 760141577,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Pasta med vegetarisk pastasås",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852045,
+       "meals_id": 760141587,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatis- och purjolökssoppa med husets bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852050,
+       "meals_id": 760141605,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -31,34 +66,34 @@
      ]
     },
     {
-     "name": "Vegetarisk färssoppa",
+     "name": "Potatis- och purjolökssoppa med husets bröd",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 130998758,
-       "meals_id": 740003443,
-       "name": "Vegetariskt",
+       "id": 134852052,
+       "meals_id": 760141611,
+       "name": "Soppa",
        "color": "green",
-       "icon": "vegetarian"
+       "icon": "soup"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Currykryddad korvgryta med ris",
+     "name": "Korv Stroganoff med ris",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130998763,
-       "meals_id": 740003455,
+       "id": 134852061,
+       "meals_id": 760141631,
        "name": "Korv",
        "color": "pink",
        "icon": null
@@ -66,117 +101,24 @@
      ]
     },
     {
-     "name": "Vegetarisk korvgryta",
+     "name": "Kockens val",
      "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130998765,
-       "meals_id": 740003460,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": "Julbordsservering",
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch alt1",
      "allergens": [],
      "labels": []
-    },
-    {
-     "name": "Vegetariskt julbord",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130998768,
-       "meals_id": 740003472,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
     }
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med carbonarasås",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130998770,
-       "meals_id": 740003481,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Pasta med ost- och broccolisås",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130998772,
-       "meals_id": 740003483,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "deviation": "JULAFTON",
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Husets soppa och tomtegröt",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130998779,
-       "meals_id": 740003499,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Tomtegröt",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130998780,
-       "meals_id": 740003502,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "deviation": "JULDAGEN",
+   "meals": []
   }
  ]
 }

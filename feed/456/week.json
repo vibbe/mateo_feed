@@ -6,81 +6,39 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-15",
-   "weekday": "Tisdag",
-   "deviation": null,
    "meals": [
     {
-     "name": "Rotfruktsmedaljong med lingonsylt",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324502447,
-       "meals_id": 739985499,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnspannkaka med bär",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324502448,
-       "meals_id": 739985509,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324502449,
-       "meals_id": 739985509,
-       "name": "Ägg"
-      },
-      {
-       "id": 324502450,
-       "meals_id": 739985509,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jul lunch",
+     "name": "Prinskorv serveras med pasta",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []
+    },
+    {
+     "name": "Soja prinskorv serveras med pasta",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338901710,
+       "meals_id": 760156197,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
@@ -88,19 +46,55 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324502451,
-       "meals_id": 739985526,
+       "id": 338901711,
+       "meals_id": 760156203,
        "name": "Selleri"
       },
       {
-       "id": 324502452,
-       "meals_id": 739985526,
+       "id": 338901712,
+       "meals_id": 760156203,
        "name": "Mjölk"
       }
      ],
      "labels": []
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338901713,
+       "meals_id": 760156208,
+       "name": "Selleri"
+      },
+      {
+       "id": 338901714,
+       "meals_id": 760156208,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
   }
  ]
 }

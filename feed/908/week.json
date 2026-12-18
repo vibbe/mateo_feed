@@ -6,27 +6,27 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kyckling i currysås med kökets val av gryn",
+     "name": "Korv stroganoff med kökets val av gryn",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130993857,
-       "meals_id": 739978574,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
+       "id": 134853883,
+       "meals_id": 760149957,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
       }
      ]
     },
@@ -36,8 +36,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 130993858,
-       "meals_id": 739978576,
+       "id": 134853887,
+       "meals_id": 760149962,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,21 +47,48 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt fisk med kall sås och kokt potatis",
+     "name": "Fiskgratäng bonjour med kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134853891,
+       "meals_id": 760149972,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar med gräddsås och kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 130993861,
-       "meals_id": 739978582,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
+       "id": 134853893,
+       "meals_id": 760149984,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
       }
      ]
     },
@@ -71,8 +98,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 130993863,
-       "meals_id": 739978584,
+       "id": 134853895,
+       "meals_id": 760149986,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -82,92 +109,16 @@
    ]
   },
   {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets vegetariska julbordsalternativ",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130993867,
-       "meals_id": 739978598,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Save the planet",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Krämig tomatsoppa med nybakat bröd",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Lasagne",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130993868,
-       "meals_id": 739978615,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      },
-      {
-       "id": 130993869,
-       "meals_id": 739978615,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Vegetarisk lasagne",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130993870,
-       "meals_id": 739978620,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "meals": []
   }
  ]
 }

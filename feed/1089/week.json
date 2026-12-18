@@ -6,38 +6,30 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kyckling curry serveras med ris",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 131002708,
-       "meals_id": 740017678,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
+     "labels": []
     },
     {
-     "name": "Kikärtscurry serveras med bulgur",
+     "name": "Kökets vegetariska",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 131002709,
-       "meals_id": 740017679,
+       "id": 134855013,
+       "meals_id": 760153852,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,32 +39,24 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vegetarisk taco -lasagne",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 131002711,
-       "meals_id": 740017688,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
+     "labels": []
     },
     {
-     "name": "Vad köket erbjuder",
+     "name": "Kökets vegetariska",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 131002712,
-       "meals_id": 740017689,
+       "id": 134855015,
+       "meals_id": 760153858,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -82,24 +66,24 @@
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julbord",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Julbord",
+     "name": "Kökets vegetariska",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 131002714,
-       "meals_id": 740017698,
+       "id": 134855017,
+       "meals_id": 760153864,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -109,66 +93,16 @@
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt serveras med skinkmacka",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002716,
-       "meals_id": 740017708,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Vad köket erbjuder",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002717,
-       "meals_id": 740017711,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Save the planet",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Save the planet",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002720,
-       "meals_id": 740017720,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
+   "meals": []
   }
  ]
 }

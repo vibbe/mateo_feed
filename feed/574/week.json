@@ -6,44 +6,34 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kyclingköttbullar, bulgur, salsa",
+     "name": "Köket väljer",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324507859,
-       "meals_id": 739991415,
-       "name": "Vete"
-      },
-      {
-       "id": 324507860,
-       "meals_id": 739991415,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324507861,
-       "meals_id": 739991415,
-       "name": "Ägg"
-      },
-      {
-       "id": 324507862,
-       "meals_id": 739991415,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324507863,
-       "meals_id": 739991415,
+       "id": 338905780,
+       "meals_id": 760161741,
        "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338905781,
+       "meals_id": 760161741,
+       "name": "Selleri"
+      },
+      {
+       "id": 338905782,
+       "meals_id": 760161741,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -51,57 +41,36 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Spenatsoppa , kok ägg halva, mjukbröd, pålägg",
+     "name": "Köket väljer",
      "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324507864,
-       "meals_id": 739991418,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 324507865,
-       "meals_id": 739991418,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324507866,
-       "meals_id": 739991418,
-       "name": "Selleri"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fisk, kok potatis, fisk dressing",
+     "name": "Köket väljer",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 324507867,
-       "meals_id": 739991421,
-       "name": "Fisk"
-      },
-      {
-       "id": 324507868,
-       "meals_id": 739991421,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324507869,
-       "meals_id": 739991421,
+       "id": 338905783,
+       "meals_id": 760161747,
        "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338905784,
+       "meals_id": 760161747,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -109,47 +78,16 @@
    ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord med alla dess läckerheter",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324507870,
-       "meals_id": 739991424,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer.",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 324507871,
-       "meals_id": 739991427,
-       "name": "Fisk"
-      },
-      {
-       "id": 324507872,
-       "meals_id": 739991427,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   }
  ]
 }

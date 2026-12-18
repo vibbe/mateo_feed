@@ -6,29 +6,24 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-14",
-  "to": "2026-12-18"
+  "from": "2026-12-21",
+  "to": "2026-12-25"
  },
- "fetched": "2026-12-12T08:47:59+00:00",
+ "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Risgrynsgröt med hembakt potatisbröd",
+     "name": "Köttbullar med potatismos",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324506753,
-       "meals_id": 739990454,
+       "id": 338904937,
+       "meals_id": 760160689,
        "name": "Mjölk"
-      },
-      {
-       "id": 324506754,
-       "meals_id": 739990454,
-       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
@@ -36,170 +31,57 @@
    ]
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskpanett med kokt potatis och remouladsås",
+     "name": "Blodpudding med lingonberedning",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 324506755,
-       "meals_id": 739990456,
+       "id": 338904938,
+       "meals_id": 760160695,
        "name": "Vete"
       },
       {
-       "id": 324506756,
-       "meals_id": 739990456,
-       "name": "Fisk"
-      },
-      {
-       "id": 324506757,
-       "meals_id": 739990456,
+       "id": 338904939,
+       "meals_id": 760160695,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 324506758,
-       "meals_id": 739990456,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324506759,
-       "meals_id": 739990456,
-       "name": "Senap"
-      },
-      {
-       "id": 324506760,
-       "meals_id": 739990456,
-       "name": "Mjölk"
+       "id": 338904940,
+       "meals_id": 760160695,
+       "name": "Råg"
       }
      ],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar med lingonberedning",
+     "type": "Dagens 2",
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "weekday": "Onsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Jullunch",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324506761,
-       "meals_id": 739990459,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324506762,
-       "meals_id": 739990459,
-       "name": "Fisk"
-      },
-      {
-       "id": 324506763,
-       "meals_id": 739990459,
-       "name": "Ägg"
-      },
-      {
-       "id": 324506764,
-       "meals_id": 739990459,
-       "name": "Senap"
-      },
-      {
-       "id": 324506765,
-       "meals_id": 739990459,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324506766,
-       "meals_id": 739990459,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Elins tunnpannkaka med sylt",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324506767,
-       "meals_id": 739990463,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324506768,
-       "meals_id": 739990463,
-       "name": "Vete"
-      },
-      {
-       "id": 324506769,
-       "meals_id": 739990463,
-       "name": "Ägg"
-      },
-      {
-       "id": 324506770,
-       "meals_id": 739990463,
-       "name": "Laktos"
-      },
-      {
-       "id": 324506771,
-       "meals_id": 739990463,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324506772,
-       "meals_id": 739990463,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer - restfest",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 324506773,
-       "meals_id": 739990467,
-       "name": "Vete"
-      },
-      {
-       "id": 324506774,
-       "meals_id": 739990467,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324506775,
-       "meals_id": 739990467,
-       "name": "Senap"
-      },
-      {
-       "id": 324506776,
-       "meals_id": 739990467,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   }
  ]
 }
