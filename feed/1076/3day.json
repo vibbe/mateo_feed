@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002946,
-       "meals_id": 740018771,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Ris a la malta med saftsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002947,
-       "meals_id": 740018772,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Äggröra med bacon",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 131002948,
-       "meals_id": 740018773,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -122,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -183,6 +132,57 @@
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ansjovisfisk med brynt smör och hackat ägg, potatis och grönsaker",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002957,
+       "meals_id": 740018806,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Julig apelsinsallad med glass",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002958,
+       "meals_id": 740018807,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Pannkakor med sylt",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 131002959,
+       "meals_id": 740018809,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
       }
      ]
     }

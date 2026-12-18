@@ -5,64 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Palt med smör och lingonsylt",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324506906,
-       "meals_id": 739990640,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324506907,
-       "meals_id": 739990640,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fruktsoppa på torkad frukt",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggryta med örter, senap och paprika med ris eller potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324506908,
-       "meals_id": 739990642,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324506909,
-       "meals_id": 739990642,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324506910,
-       "meals_id": 739990642,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -129,7 +75,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -194,6 +140,91 @@
        "id": 324506926,
        "meals_id": 739990657,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biff Lindström med kokt potatis och brunsås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324506927,
+       "meals_id": 739990660,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324506928,
+       "meals_id": 739990660,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324506929,
+       "meals_id": 739990660,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Citronpudding med bärkompott",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 324506930,
+       "meals_id": 739990661,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324506931,
+       "meals_id": 739990661,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324506932,
+       "meals_id": 739990661,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Makaronipudding",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324506933,
+       "meals_id": 739990663,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324506934,
+       "meals_id": 739990663,
+       "name": "Senap"
+      },
+      {
+       "id": 324506935,
+       "meals_id": 739990663,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324506936,
+       "meals_id": 739990663,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324506937,
+       "meals_id": 739990663,
+       "name": "Ägg"
       }
      ],
      "labels": []

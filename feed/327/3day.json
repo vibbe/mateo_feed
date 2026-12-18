@@ -5,49 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Prinskorv serveras med rostad potatis och rödbetssallad",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324489340,
-       "meals_id": 739965504,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324489341,
-       "meals_id": 739965504,
-       "name": "Vete"
-      },
-      {
-       "id": 324489342,
-       "meals_id": 739965504,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130990645,
-       "meals_id": 739965504,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -89,7 +50,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -133,6 +94,14 @@
      ]
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

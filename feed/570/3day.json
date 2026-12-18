@@ -5,78 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Skinksås, pasta",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324483659,
-       "meals_id": 739958419,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324483660,
-       "meals_id": 739958419,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324483661,
-       "meals_id": 739958419,
-       "name": "Senap"
-      },
-      {
-       "id": 324483662,
-       "meals_id": 739958419,
-       "name": "Vete"
-      },
-      {
-       "id": 324483663,
-       "meals_id": 739958419,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kokt skinka Serveras kall, mimosasallad, potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324483678,
-       "meals_id": 739958431,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324483679,
-       "meals_id": 739958431,
-       "name": "Senap"
-      },
-      {
-       "id": 324483680,
-       "meals_id": 739958431,
-       "name": "Ägg"
-      },
-      {
-       "id": 324483681,
-       "meals_id": 739958431,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -157,7 +89,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -195,6 +127,85 @@
        "id": 324483744,
        "meals_id": 739958478,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kålpudding, gräddsås, potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324483769,
+       "meals_id": 739958499,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324483770,
+       "meals_id": 739958499,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324483771,
+       "meals_id": 739958499,
+       "name": "Vete"
+      },
+      {
+       "id": 324483772,
+       "meals_id": 739958499,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Persikohalva",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Karré, potatisgratäng, bearnaisesås",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324483776,
+       "meals_id": 739958505,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324483777,
+       "meals_id": 739958505,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324483778,
+       "meals_id": 739958505,
+       "name": "Ägg"
+      },
+      {
+       "id": 324483779,
+       "meals_id": 739958505,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 324483780,
+       "meals_id": 739958505,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 324483781,
+       "meals_id": 739958505,
+       "name": "Selleri"
       }
      ],
      "labels": []

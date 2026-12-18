@@ -5,89 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sprödbakad guldlax serveras med remouladsås och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324484038,
-       "meals_id": 739958795,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324484039,
-       "meals_id": 739958795,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324484040,
-       "meals_id": 739958795,
-       "name": "Senap"
-      },
-      {
-       "id": 324484041,
-       "meals_id": 739958795,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324484042,
-       "meals_id": 739958795,
-       "name": "Fisk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130989168,
-       "meals_id": 739958795,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Smoothie med knäckebröd",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 324484043,
-       "meals_id": 739958807,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324484044,
-       "meals_id": 739958807,
-       "name": "Råg"
-      },
-      {
-       "id": 324484045,
-       "meals_id": 739958807,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130989169,
-       "meals_id": 739958807,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -171,7 +92,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -270,6 +191,14 @@
      ]
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,78 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korv med stekt potatis & sås",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 324484200,
-       "meals_id": 739958966,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324484201,
-       "meals_id": 739958966,
-       "name": "Senap"
-      },
-      {
-       "id": 324484202,
-       "meals_id": 739958966,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Varm smörgås",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 324484208,
-       "meals_id": 739958969,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324484209,
-       "meals_id": 739958969,
-       "name": "Vete"
-      },
-      {
-       "id": 324484210,
-       "meals_id": 739958969,
-       "name": "Korn"
-      },
-      {
-       "id": 324484211,
-       "meals_id": 739958969,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 324484212,
-       "meals_id": 739958969,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324484213,
-       "meals_id": 739958969,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -132,7 +64,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -197,6 +129,48 @@
        "name": "Spannmål som innehåller gluten"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Wienerfärslimpa med sås & potatisstomp",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 324484257,
+       "meals_id": 739959025,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324484258,
+       "meals_id": 739959025,
+       "name": "Laktos"
+      },
+      {
+       "id": 324484259,
+       "meals_id": 739959025,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324484260,
+       "meals_id": 739959025,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Toast Skagen",
+     "type": " Kvällsmat",
+     "allergens": [],
      "labels": []
     }
    ],

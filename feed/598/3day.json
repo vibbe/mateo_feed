@@ -5,55 +5,10 @@
  "organization": "Malmö",
  "organizationSlug": "malmo",
  "county": "Skåne län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt fläsk serveras med löksås, kokt potatis och brytbönor",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Persikohalvor med *vispad grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kyckling med currysås, serveras med ris och kokta grönsaker",
-     "type": "Veckans Alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Quornburgare southern style med potatis, paprikasås och grönsaker",
-     "type": "Veckans Gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Äggakaka serveras med *lingonsylt",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Pytt i panna med *rödbetor och *stekt ägg",
-     "type": "Veckans Kvällsalternativ",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -96,7 +51,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -130,6 +85,51 @@
     },
     {
      "name": "Parisersmörgås (toast med pannbiff och stekt *ägg)",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pytt i panna med *rödbetor och *stekt ägg",
+     "type": "Veckans Kvällsalternativ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Coq au vin (kycklinggryta med vin), serveras med kokt potatis",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Hallonmousse",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kyckling med currysås, serveras med ris och kokta grönsaker",
+     "type": "Veckans Alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Quornburgare southern style med potatis, paprikasås och grönsaker",
+     "type": "Veckans Gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stuvade morötter med prinskorv och *senap",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []

@@ -5,108 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar serveras med keso och lingonsylt",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324494031,
-       "meals_id": 739970317,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130991799,
-       "meals_id": 739970317,
-       "name": "Potatis",
-       "color": "yellow",
-       "icon": null
-      },
-      {
-       "id": 130991800,
-       "meals_id": 739970317,
-       "name": "Vegetarisk",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Blodpudding serveras med rostad potatis och lingonsylt",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324494032,
-       "meals_id": 739970325,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130991803,
-       "meals_id": 739970325,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Havregrynsgröt serveras med mjölk",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 324494037,
-       "meals_id": 739970329,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324494038,
-       "meals_id": 739970329,
-       "name": "Havre"
-      },
-      {
-       "id": 324494039,
-       "meals_id": 739970329,
-       "name": "Mjölk"
-      },
-      {
-       "id": 324494040,
-       "meals_id": 739970329,
-       "name": "Råg"
-      }
-     ],
-     "labels": [
-      {
-       "id": 130991805,
-       "meals_id": 739970329,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      },
-      {
-       "id": 130991806,
-       "meals_id": 739970329,
-       "name": "Frukost",
-       "color": "pink",
-       "icon": "coffee"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -170,12 +72,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

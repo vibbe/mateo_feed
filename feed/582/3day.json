@@ -5,64 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fläskgryta med vitkål och morot serverad med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 324496387,
-       "meals_id": 739973596,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 324496388,
-       "meals_id": 739973596,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Körsbärssoppa",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding med bacon och lingonsylt",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 324496389,
-       "meals_id": 739973603,
-       "name": "Vete"
-      },
-      {
-       "id": 324496390,
-       "meals_id": 739973603,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 324496391,
-       "meals_id": 739973603,
-       "name": "Råg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -134,7 +80,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -199,6 +145,71 @@
        "id": 324496434,
        "meals_id": 739973641,
        "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinggryta med mango serveras med ris eller potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 324496440,
+       "meals_id": 739973652,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324496441,
+       "meals_id": 739973652,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Keso à la Malta med bärkompott",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 324496446,
+       "meals_id": 739973657,
+       "name": "Mjölk"
+      },
+      {
+       "id": 324496447,
+       "meals_id": 739973657,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Dill- och citronfiskgratäng med kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 324496453,
+       "meals_id": 739973665,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 324496454,
+       "meals_id": 739973665,
+       "name": "Fisk"
+      },
+      {
+       "id": 324496455,
+       "meals_id": 739973665,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,60 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-17",
- "built": "2026-12-17T03:10:55+00:00",
+ "today": "2026-12-18",
+ "built": "2026-12-18T02:06:37+00:00",
  "fetched": "2026-12-12T08:47:59+00:00",
  "days": [
-  {
-   "date": "2026-12-16",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med örter, kokt potatis och grönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997856,
-       "meals_id": 739999946,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Pyttipanna med stekt ägg, inlagd rödbeta och grönsaker",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 130997858,
-       "meals_id": 739999952,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      },
-      {
-       "id": 130997859,
-       "meals_id": 739999952,
-       "name": "Nötkött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Erbjuds ej",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-17",
    "weekday": "Torsdag",
@@ -99,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -140,6 +90,71 @@
      "type": "Dessert",
      "allergens": [],
      "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biff Lindström med persiljesås, kokt potatis och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997884,
+       "meals_id": 740000046,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
+      },
+      {
+       "id": 130997885,
+       "meals_id": 740000046,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Crepes med champinjonstuvning, grönsaker",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997887,
+       "meals_id": 740000052,
+       "name": "Äggrätter",
+       "color": "yellow",
+       "icon": "egg"
+      },
+      {
+       "id": 130997888,
+       "meals_id": 740000052,
+       "name": "Grönsaksrätt",
+       "color": "lime",
+       "icon": "climate"
+      }
+     ]
+    },
+    {
+     "name": "Äppelkompott",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 130997890,
+       "meals_id": 740000058,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
     }
    ],
    "relative": "tomorrow",
