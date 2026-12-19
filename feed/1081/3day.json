@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ärtsoppa med fläsk",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855409,
-       "meals_id": 760155737,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Burritos med Texmexröra",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855410,
-       "meals_id": 760155738,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Pannkaka med sylt och grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855411,
-       "meals_id": 760155741,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -100,7 +49,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -130,6 +79,43 @@
       {
        "id": 134855415,
        "meals_id": 760155756,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Glöggdoftande fläskkött med rödkål, sås & potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855416,
+       "meals_id": 760155760,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Fruktcocktail med vaniljvisp",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855417,
+       "meals_id": 760155763,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

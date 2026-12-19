@@ -5,63 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk LASAGNE",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338903590,
-       "meals_id": 760158752,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338903591,
-       "meals_id": 760158752,
-       "name": "Vete"
-      },
-      {
-       "id": 338903592,
-       "meals_id": 760158752,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338903593,
-       "meals_id": 760158752,
-       "name": "Senap"
-      },
-      {
-       "id": 338903594,
-       "meals_id": 760158752,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "LASAGNE",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338903595,
-       "meals_id": 760158754,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -92,12 +39,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

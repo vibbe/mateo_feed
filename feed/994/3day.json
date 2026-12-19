@@ -5,100 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ärtsoppa med hembakt mjukt bröd och ost",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338897894,
-       "meals_id": 760147273,
-       "name": "Laktos"
-      },
-      {
-       "id": 338897895,
-       "meals_id": 760147273,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338897896,
-       "meals_id": 760147273,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338897897,
-       "meals_id": 760147273,
-       "name": "Havre"
-      },
-      {
-       "id": 338897898,
-       "meals_id": 760147273,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pannkaka med vispad grädde och sylt",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 338897899,
-       "meals_id": 760147284,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338897900,
-       "meals_id": 760147284,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338897901,
-       "meals_id": 760147284,
-       "name": "Vete"
-      },
-      {
-       "id": 338897902,
-       "meals_id": 760147284,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lunchkorv, senapssås, potatis, morötter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338897903,
-       "meals_id": 760147288,
-       "name": "Selleri"
-      },
-      {
-       "id": 338897904,
-       "meals_id": 760147288,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338897905,
-       "meals_id": 760147288,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -171,7 +81,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -261,6 +171,96 @@
        "id": 338897931,
        "meals_id": 760147345,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Klassisk slottsstek med potatis, sås och bukettgrönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338897938,
+       "meals_id": 760147365,
+       "name": "Fisk"
+      },
+      {
+       "id": 338897939,
+       "meals_id": 760147365,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blåbärspaj, vaniljsås",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 338897940,
+       "meals_id": 760147369,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338897941,
+       "meals_id": 760147369,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338897942,
+       "meals_id": 760147369,
+       "name": "Havre"
+      },
+      {
+       "id": 338897943,
+       "meals_id": 760147369,
+       "name": "Vete"
+      },
+      {
+       "id": 338897944,
+       "meals_id": 760147369,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med kyckling och grönsallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338897950,
+       "meals_id": 760147374,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338897951,
+       "meals_id": 760147374,
+       "name": "Senap"
+      },
+      {
+       "id": 338897952,
+       "meals_id": 760147374,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338897953,
+       "meals_id": 760147374,
+       "name": "Selleri"
+      },
+      {
+       "id": 338897954,
+       "meals_id": 760147374,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,47 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pepparrotskött på fläskköttt serveras med kokt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855109,
-       "meals_id": 760154587,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Pasta Carbonara",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855110,
-       "meals_id": 760154588,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -80,7 +43,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -99,6 +62,29 @@
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Söndagsstek med gräddsås och kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855114,
+       "meals_id": 760154606,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     }

@@ -5,90 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatis- och purjolökssoppa med hembakat bröd och tzatzikispread",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338868120,
-       "meals_id": 760105915,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338868121,
-       "meals_id": 760105915,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338868122,
-       "meals_id": 760105915,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatis- och purjolökssoppa med hembakat bröd och tzatzikispread",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338868126,
-       "meals_id": 760105926,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338868127,
-       "meals_id": 760105926,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338868128,
-       "meals_id": 760105926,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [
-      {
-       "id": 338868131,
-       "meals_id": 760105934,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338868132,
-       "meals_id": 760105934,
-       "name": "Vete"
-      },
-      {
-       "id": 338868133,
-       "meals_id": 760105934,
-       "name": "Senap"
-      },
-      {
-       "id": 338868134,
-       "meals_id": 760105934,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -141,12 +61,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

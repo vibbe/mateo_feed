@@ -5,89 +5,10 @@
  "organization": "Mölndal - vård och omsorg\n",
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kålsoppa med köttkorv, bröd",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852770,
-       "meals_id": 760145160,
-       "name": "Soppa",
-       "color": "brown",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Fransk fisksoppa med saffran och aioli, bröd",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852771,
-       "meals_id": 760145166,
-       "name": "Soppa",
-       "color": "brown",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Hemmagjord Risifrutti med sylt",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852772,
-       "meals_id": 760145169,
-       "name": "Dessert",
-       "color": "yellow",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Kebabpytt med dressing",
-     "type": "Kvällsmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852773,
-       "meals_id": 760145173,
-       "name": "nötkött",
-       "color": "deep-orange",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Blodpudding med tärnat bacon",
-     "type": "Veckans kvällsalternativ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852774,
-       "meals_id": 760145176,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -192,7 +113,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -256,6 +177,99 @@
       {
        "id": 134852787,
        "meals_id": 760145252,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingbröst med julmustsås och ugnsrostad brysselkål",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852790,
+       "meals_id": 760145270,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Stekt potatis",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852791,
+       "meals_id": 760145271,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Brysselkål",
+     "type": "Varma grönsaker",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852792,
+       "meals_id": 760145272,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Lingonmousse",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852793,
+       "meals_id": 760145277,
+       "name": "Dessert",
+       "color": "yellow",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Champinjonsoppa med bröd",
+     "type": "Kvällsmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852795,
+       "meals_id": 760145287,
+       "name": "Soppa",
+       "color": "brown",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Blodpudding med tärnat bacon",
+     "type": "Veckans kvällsalternativ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852796,
+       "meals_id": 760145290,
        "name": "Gris",
        "color": "pink",
        "icon": "pork"

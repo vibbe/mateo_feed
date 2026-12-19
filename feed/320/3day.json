@@ -5,124 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Prinskorv serveras med kokt potatis och stuvad spenat",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338888296,
-       "meals_id": 760135548,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338888297,
-       "meals_id": 760135548,
-       "name": "Vete"
-      },
-      {
-       "id": 338888298,
-       "meals_id": 760135548,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850924,
-       "meals_id": 760135548,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Vegetarisk grillad korv serveras med rostad potatis och goda tillbehör",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338888299,
-       "meals_id": 760135556,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338888300,
-       "meals_id": 760135556,
-       "name": "Selleri"
-      },
-      {
-       "id": 338888301,
-       "meals_id": 760135556,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338888302,
-       "meals_id": 760135556,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338888303,
-       "meals_id": 760135556,
-       "name": "Senap"
-      },
-      {
-       "id": 338888304,
-       "meals_id": 760135556,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850926,
-       "meals_id": 760135556,
-       "name": "Potatis",
-       "color": "yellow",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Havregrynsgröt serveras med äppelmos och mjölk",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 338888308,
-       "meals_id": 760135569,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338888309,
-       "meals_id": 760135569,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338888310,
-       "meals_id": 760135569,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850928,
-       "meals_id": 760135569,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -204,12 +90,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

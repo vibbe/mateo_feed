@@ -5,86 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Litet julbord",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338894000,
-       "meals_id": 760141600,
-       "name": "Vete"
-      },
-      {
-       "id": 338894001,
-       "meals_id": 760141600,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338894002,
-       "meals_id": 760141600,
-       "name": "Havre"
-      },
-      {
-       "id": 338894003,
-       "meals_id": 760141600,
-       "name": "Selleri"
-      },
-      {
-       "id": 338894004,
-       "meals_id": 760141600,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338894005,
-       "meals_id": 760141600,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134852051,
-       "meals_id": 760141600,
-       "name": "Soppa",
-       "color": "red",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338894006,
-       "meals_id": 760141612,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338894007,
-       "meals_id": 760141612,
-       "name": "Fisk"
-      },
-      {
-       "id": 338894008,
-       "meals_id": 760141612,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -136,12 +60,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

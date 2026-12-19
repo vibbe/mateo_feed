@@ -5,113 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gulaschsoppa, mjukt bröd, ost",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 338890912,
-       "meals_id": 760138521,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338890913,
-       "meals_id": 760138521,
-       "name": "Selleri"
-      },
-      {
-       "id": 338890914,
-       "meals_id": 760138521,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338890915,
-       "meals_id": 760138521,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338890916,
-       "meals_id": 760138521,
-       "name": "Vete"
-      },
-      {
-       "id": 338890917,
-       "meals_id": 760138521,
-       "name": "Råg"
-      },
-      {
-       "id": 338890918,
-       "meals_id": 760138521,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Italiensk pasta- och grönsakssoppa, mjukt bröd, ost",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 338890919,
-       "meals_id": 760138525,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338890920,
-       "meals_id": 760138525,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338890921,
-       "meals_id": 760138525,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338890922,
-       "meals_id": 760138525,
-       "name": "Senap"
-      },
-      {
-       "id": 338890923,
-       "meals_id": 760138525,
-       "name": "Vete"
-      },
-      {
-       "id": 338890924,
-       "meals_id": 760138525,
-       "name": "Selleri"
-      },
-      {
-       "id": 338890925,
-       "meals_id": 760138525,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338890926,
-       "meals_id": 760138525,
-       "name": "Råg"
-      },
-      {
-       "id": 338890927,
-       "meals_id": 760138525,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -162,12 +59,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

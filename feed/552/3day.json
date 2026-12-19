@@ -5,68 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tomatsoppa med hembaktbröd",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 338885542,
-       "meals_id": 760132423,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338885543,
-       "meals_id": 760132423,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885544,
-       "meals_id": 760132423,
-       "name": "Laktos"
-      },
-      {
-       "id": 338885545,
-       "meals_id": 760132423,
-       "name": "Ägg"
-      },
-      {
-       "id": 338885546,
-       "meals_id": 760132423,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Färsbiff-låda med potatismos och sås",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 338885547,
-       "meals_id": 760132432,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885548,
-       "meals_id": 760132432,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -132,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -171,6 +113,59 @@
      "name": "Toast Skagen",
      "type": " Kvällsmat",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Biff Stroganoff med potatis",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 338885612,
+       "meals_id": 760132531,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338885613,
+       "meals_id": 760132531,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338885614,
+       "meals_id": 760132531,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Bondomelett med skinka",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 338885618,
+       "meals_id": 760132542,
+       "name": "Ägg"
+      },
+      {
+       "id": 338885619,
+       "meals_id": 760132542,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338885620,
+       "meals_id": 760132542,
+       "name": "Laktos"
+      }
+     ],
      "labels": []
     }
    ],

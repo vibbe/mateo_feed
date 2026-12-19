@@ -5,63 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnspannkaka med tillbehör",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338902769,
-       "meals_id": 760157842,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338902770,
-       "meals_id": 760157842,
-       "name": "Ägg"
-      },
-      {
-       "id": 338902771,
-       "meals_id": 760157842,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ugnspannkaka med tillbehör",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338902772,
-       "meals_id": 760157843,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338902773,
-       "meals_id": 760157843,
-       "name": "Ägg"
-      },
-      {
-       "id": 338902774,
-       "meals_id": 760157843,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -142,12 +89,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

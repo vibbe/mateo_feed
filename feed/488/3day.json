@@ -5,108 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Andra chansen",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338900099,
-       "meals_id": 760153275,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338900100,
-       "meals_id": 760153275,
-       "name": "Senap"
-      },
-      {
-       "id": 338900101,
-       "meals_id": 760153275,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338900102,
-       "meals_id": 760153275,
-       "name": "Selleri"
-      },
-      {
-       "id": 338900103,
-       "meals_id": 760153275,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338900104,
-       "meals_id": 760153275,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338900105,
-       "meals_id": 760153275,
-       "name": "Vete"
-      },
-      {
-       "id": 338900106,
-       "meals_id": 760153275,
-       "name": "Råg"
-      },
-      {
-       "id": 338900107,
-       "meals_id": 760153275,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Andra chansen",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338900108,
-       "meals_id": 760153277,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338900109,
-       "meals_id": 760153277,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338900110,
-       "meals_id": 760153277,
-       "name": "Vete"
-      },
-      {
-       "id": 338900111,
-       "meals_id": 760153277,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338900112,
-       "meals_id": 760153277,
-       "name": "Råg"
-      },
-      {
-       "id": 338900113,
-       "meals_id": 760153277,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -163,12 +65,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

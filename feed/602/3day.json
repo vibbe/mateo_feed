@@ -5,78 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegoschnitzel, sötsur sås, ris",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 338893108,
-       "meals_id": 760140399,
-       "name": "Senap"
-      },
-      {
-       "id": 338893109,
-       "meals_id": 760140399,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338893110,
-       "meals_id": 760140399,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338893111,
-       "meals_id": 760140399,
-       "name": "Vete"
-      },
-      {
-       "id": 338893112,
-       "meals_id": 760140399,
-       "name": "Ärta"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vegotacopaj",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 338893114,
-       "meals_id": 760140410,
-       "name": "Vete"
-      },
-      {
-       "id": 338893115,
-       "meals_id": 760140410,
-       "name": "Havre"
-      },
-      {
-       "id": 338893116,
-       "meals_id": 760140410,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338893117,
-       "meals_id": 760140410,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -122,12 +54,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

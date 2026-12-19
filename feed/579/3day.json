@@ -5,56 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "spenatsoppa med hembakad bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338906205,
-       "meals_id": 760162104,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338906206,
-       "meals_id": 760162104,
-       "name": "Vete"
-      },
-      {
-       "id": 338906207,
-       "meals_id": 760162104,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338906208,
-       "meals_id": 760162104,
-       "name": "Råg"
-      },
-      {
-       "id": 338906209,
-       "meals_id": 760162104,
-       "name": "Korn"
-      },
-      {
-       "id": 338906210,
-       "meals_id": 760162104,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -73,12 +27,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

@@ -5,51 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegoschnitzel, sötsur sås, ris",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 338897598,
-       "meals_id": 760146645,
-       "name": "Senap"
-      },
-      {
-       "id": 338897599,
-       "meals_id": 760146645,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338897600,
-       "meals_id": 760146645,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338897601,
-       "meals_id": 760146645,
-       "name": "Vete"
-      },
-      {
-       "id": 338897602,
-       "meals_id": 760146645,
-       "name": "Ärta"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -83,12 +42,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

@@ -5,98 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullunch",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901264,
-       "meals_id": 760155210,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338901265,
-       "meals_id": 760155210,
-       "name": "Selleri"
-      },
-      {
-       "id": 338901266,
-       "meals_id": 760155210,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901267,
-       "meals_id": 760155210,
-       "name": "Vete"
-      },
-      {
-       "id": 338901268,
-       "meals_id": 760155210,
-       "name": "Senap"
-      },
-      {
-       "id": 338901269,
-       "meals_id": 760155210,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338901270,
-       "meals_id": 760155210,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Jullunch",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338901271,
-       "meals_id": 760155212,
-       "name": "Fisk"
-      },
-      {
-       "id": 338901272,
-       "meals_id": 760155212,
-       "name": "Senap"
-      },
-      {
-       "id": 338901273,
-       "meals_id": 760155212,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901274,
-       "meals_id": 760155212,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338901275,
-       "meals_id": 760155212,
-       "name": "Ägg"
-      },
-      {
-       "id": 338901276,
-       "meals_id": 760155212,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -115,12 +27,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

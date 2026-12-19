@@ -5,74 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Prinskorv serveras med kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338889453,
-       "meals_id": 760137024,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338889454,
-       "meals_id": 760137024,
-       "name": "Vete"
-      },
-      {
-       "id": 338889455,
-       "meals_id": 760137024,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134851102,
-       "meals_id": 760137024,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Risgrynsgröt med kanel och mjölk (mellanmål)",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 338889464,
-       "meals_id": 760137042,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338889465,
-       "meals_id": 760137042,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134851105,
-       "meals_id": 760137042,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -154,12 +90,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

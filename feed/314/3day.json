@@ -5,89 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-18",
- "built": "2026-12-18T21:14:28+00:00",
+ "today": "2026-12-19",
+ "built": "2026-12-19T00:05:01+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Spenatsoppa med ägg och nybakat bröd",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338884888,
-       "meals_id": 760131452,
-       "name": "Vete"
-      },
-      {
-       "id": 338884889,
-       "meals_id": 760131452,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338884890,
-       "meals_id": 760131452,
-       "name": "Havre"
-      },
-      {
-       "id": 338884891,
-       "meals_id": 760131452,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338884892,
-       "meals_id": 760131452,
-       "name": "Ägg"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850179,
-       "meals_id": 760131452,
-       "name": "Soppa",
-       "color": "red",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Havregrynsgröt serveras med äppelmos och mjölk",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 338884897,
-       "meals_id": 760131464,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338884898,
-       "meals_id": 760131464,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338884899,
-       "meals_id": 760131464,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850180,
-       "meals_id": 760131464,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-18",
    "weekday": "Fredag",
@@ -184,12 +105,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",
