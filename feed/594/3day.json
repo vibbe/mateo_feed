@@ -5,85 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärslimpa med gräddsås, potatis och bukettgrönsaker",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338890983,
-       "meals_id": 760138568,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338890984,
-       "meals_id": 760138568,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338890985,
-       "meals_id": 760138568,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Persikahalva, gräddklick",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 338890994,
-       "meals_id": 760138573,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Broccoli- och ostpaj med kall örtsås",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338891008,
-       "meals_id": 760138585,
-       "name": "Vete"
-      },
-      {
-       "id": 338891009,
-       "meals_id": 760138585,
-       "name": "Havre"
-      },
-      {
-       "id": 338891010,
-       "meals_id": 760138585,
-       "name": "Ägg"
-      },
-      {
-       "id": 338891011,
-       "meals_id": 760138585,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338891012,
-       "meals_id": 760138585,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
@@ -176,7 +101,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -261,6 +186,75 @@
        "id": 338891084,
        "meals_id": 760138645,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar med stuvade makaroner och romanescogrönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338891086,
+       "meals_id": 760138660,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338891087,
+       "meals_id": 760138660,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338891088,
+       "meals_id": 760138660,
+       "name": "Senap"
+      },
+      {
+       "id": 338891089,
+       "meals_id": 760138660,
+       "name": "Vete"
+      },
+      {
+       "id": 338891090,
+       "meals_id": 760138660,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338891091,
+       "meals_id": 760138660,
+       "name": "Selleri"
+      },
+      {
+       "id": 338891092,
+       "meals_id": 760138660,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Aprikoskräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding/potatisbullar och lingonsylt",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338891112,
+       "meals_id": 760138670,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

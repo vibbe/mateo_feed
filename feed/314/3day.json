@@ -5,115 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt strimlad kyckling i sötsur sås serveras med Blynäsris",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338884908,
-       "meals_id": 760131487,
-       "name": "Vete"
-      },
-      {
-       "id": 338884909,
-       "meals_id": 760131487,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338884910,
-       "meals_id": 760131487,
-       "name": "Havre"
-      },
-      {
-       "id": 338884911,
-       "meals_id": 760131487,
-       "name": "Råg"
-      },
-      {
-       "id": 338884912,
-       "meals_id": 760131487,
-       "name": "Korn"
-      },
-      {
-       "id": 338884913,
-       "meals_id": 760131487,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338884914,
-       "meals_id": 760131487,
-       "name": "Selleri"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850181,
-       "meals_id": 760131487,
-       "name": "Fågel",
-       "color": "amber",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Kökets mellanmåls val",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 338884917,
-       "meals_id": 760131497,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338884918,
-       "meals_id": 760131497,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338884919,
-       "meals_id": 760131497,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338884920,
-       "meals_id": 760131497,
-       "name": "Råg"
-      },
-      {
-       "id": 338884921,
-       "meals_id": 760131497,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850182,
-       "meals_id": 760131497,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -121,6 +22,67 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Prinskorv med pasta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338884932,
+       "meals_id": 760131513,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Yoghurt med granola och flingor",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 338884937,
+       "meals_id": 760131521,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338884938,
+       "meals_id": 760131521,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338884939,
+       "meals_id": 760131521,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 338884940,
+       "meals_id": 760131521,
+       "name": "Råg"
+      },
+      {
+       "id": 338884941,
+       "meals_id": 760131521,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 134850183,
+       "meals_id": 760131521,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

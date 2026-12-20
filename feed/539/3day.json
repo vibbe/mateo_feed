@@ -5,53 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pytt i panna (veg) vitlöksdressing",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Pytt i panna vitlöksdressing",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338898529,
-       "meals_id": 760149455,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338898530,
-       "meals_id": 760149455,
-       "name": "Ägg"
-      },
-      {
-       "id": 338898531,
-       "meals_id": 760149455,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -59,6 +22,48 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Grönsaksbiff och brunsås med kokt potatis",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Färslimpa/biffar med brunsås och kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338898532,
+       "meals_id": 760149467,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338898533,
+       "meals_id": 760149467,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338898534,
+       "meals_id": 760149467,
+       "name": "Vete"
+      },
+      {
+       "id": 338898535,
+       "meals_id": 760149467,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

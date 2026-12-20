@@ -5,69 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Karré, gräddsås, potatis, bukettgrönsaker",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 335658879,
-       "meals_id": 755458420,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335658880,
-       "meals_id": 755458420,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335658881,
-       "meals_id": 755458420,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Körsbärskräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Chicken a´la king med ugnstekt potatis och coleslaw",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 335658884,
-       "meals_id": 755458425,
-       "name": "Senap"
-      },
-      {
-       "id": 335658885,
-       "meals_id": 755458425,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335658886,
-       "meals_id": 755458425,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
@@ -150,7 +91,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -244,6 +185,66 @@
       {
        "id": 335658942,
        "meals_id": 755458478,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig skinksås med potatis och rårivna morötter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 335658964,
+       "meals_id": 755458497,
+       "name": "Selleri"
+      },
+      {
+       "id": 335658965,
+       "meals_id": 755458497,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Saftsoppa med kesoklick",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 335658970,
+       "meals_id": 755458501,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pocherad fisk med ägg- och persiljesås, kokt potatis och slottsgrönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 335658971,
+       "meals_id": 755458506,
+       "name": "Fisk"
+      },
+      {
+       "id": 335658972,
+       "meals_id": 755458506,
+       "name": "Ägg"
+      },
+      {
+       "id": 335658973,
+       "meals_id": 755458506,
        "name": "Mjölk"
       }
      ],

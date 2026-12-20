@@ -5,43 +5,16 @@
  "organization": "Uppsala",
  "organizationSlug": "uppsala",
  "county": "Uppsala län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kåldolmar med gräddsås, lingonsylt och kokt potatis",
-     "type": "Lunch dagens husman",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Havets wallenbergare med potatismos, lingon och ärtor",
-     "type": "Dagens alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Palsternacksbiffar med stuvad vitkål och kokt potatis",
-     "type": "Dagens gröna",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -49,6 +22,33 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kokt fisk med ägg- och persiljesås och kokt potatis",
+     "type": "Lunch dagens husman",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Blomkålsgratäng med kalkon",
+     "type": "Dagens alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Bönbollar med ris och vitlökssås",
+     "type": "Dagens gröna",
+     "allergens": [],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

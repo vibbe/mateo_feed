@@ -5,67 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullunch",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338903148,
-       "meals_id": 760158207,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338903149,
-       "meals_id": 760158207,
-       "name": "Selleri"
-      },
-      {
-       "id": 338903150,
-       "meals_id": 760158207,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338903151,
-       "meals_id": 760158207,
-       "name": "Vete"
-      },
-      {
-       "id": 338903152,
-       "meals_id": 760158207,
-       "name": "Senap"
-      },
-      {
-       "id": 338903153,
-       "meals_id": 760158207,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338903154,
-       "meals_id": 760158207,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -73,6 +22,42 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tortellini med ricotta, spenat",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338903155,
+       "meals_id": 760158211,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338903156,
+       "meals_id": 760158211,
+       "name": "Vete"
+      },
+      {
+       "id": 338903157,
+       "meals_id": 760158211,
+       "name": "Ägg"
+      },
+      {
+       "id": 338903158,
+       "meals_id": 760158211,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

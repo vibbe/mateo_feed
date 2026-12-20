@@ -5,69 +5,16 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Karré, gräddsås, potatis",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 338885039,
-       "meals_id": 760131668,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885040,
-       "meals_id": 760131668,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338885041,
-       "meals_id": 760131668,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Grönsaksbiff, gräddsås, potatis",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 338885042,
-       "meals_id": 760131672,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885043,
-       "meals_id": 760131672,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338885044,
-       "meals_id": 760131672,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +22,79 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skinksås, kokt fusilli",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 338885049,
+       "meals_id": 760131694,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338885050,
+       "meals_id": 760131694,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338885051,
+       "meals_id": 760131694,
+       "name": "Senap"
+      },
+      {
+       "id": 338885052,
+       "meals_id": 760131694,
+       "name": "Vete"
+      },
+      {
+       "id": 338885053,
+       "meals_id": 760131694,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kajsas quorngryta med kokt fusilli",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 338885055,
+       "meals_id": 760131699,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338885056,
+       "meals_id": 760131699,
+       "name": "Senap"
+      },
+      {
+       "id": 338885057,
+       "meals_id": 760131699,
+       "name": "Vete"
+      },
+      {
+       "id": 338885058,
+       "meals_id": 760131699,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338885059,
+       "meals_id": 760131699,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

@@ -5,100 +5,16 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ost och spenatplätt med kall citron och örtsås",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 338884451,
-       "meals_id": 760130802,
-       "name": "Senap"
-      },
-      {
-       "id": 338884452,
-       "meals_id": 760130802,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338884453,
-       "meals_id": 760130802,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338884454,
-       "meals_id": 760130802,
-       "name": "Laktos"
-      },
-      {
-       "id": 338884455,
-       "meals_id": 760130802,
-       "name": "Ägg"
-      },
-      {
-       "id": 338884456,
-       "meals_id": 760130802,
-       "name": "Vete"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850140,
-       "meals_id": 760130802,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Skolans Köttbullar med gräddsås och kokt potatis",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 338884457,
-       "meals_id": 760130812,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338884458,
-       "meals_id": 760130812,
-       "name": "Laktos"
-      },
-      {
-       "id": 338884459,
-       "meals_id": 760130812,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850142,
-       "meals_id": 760130812,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -106,6 +22,105 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ost och broccolisås med pasta",
+     "type": "Alt1",
+     "allergens": [
+      {
+       "id": 338884478,
+       "meals_id": 760130841,
+       "name": "Vete"
+      },
+      {
+       "id": 338884479,
+       "meals_id": 760130841,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338884480,
+       "meals_id": 760130841,
+       "name": "Senap"
+      },
+      {
+       "id": 338884481,
+       "meals_id": 760130841,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 338884482,
+       "meals_id": 760130841,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338884483,
+       "meals_id": 760130841,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338884484,
+       "meals_id": 760130841,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 134850143,
+       "meals_id": 760130841,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Köttfärssås* med kokt pasta",
+     "type": "Alt2",
+     "allergens": [
+      {
+       "id": 338884492,
+       "meals_id": 760130850,
+       "name": "Vete"
+      },
+      {
+       "id": 338884493,
+       "meals_id": 760130850,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338884494,
+       "meals_id": 760130850,
+       "name": "Senap"
+      },
+      {
+       "id": 338884495,
+       "meals_id": 760130850,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 338884496,
+       "meals_id": 760130850,
+       "name": "Nötter"
+      }
+     ],
+     "labels": [
+      {
+       "id": 134850144,
+       "meals_id": 760130850,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

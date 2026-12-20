@@ -5,48 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegobollar med makaroner",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901143,
-       "meals_id": 760154922,
-       "name": "Fisk"
-      },
-      {
-       "id": 338901144,
-       "meals_id": 760154922,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar med makaroner",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -54,6 +22,42 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338901145,
+       "meals_id": 760154927,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338901146,
+       "meals_id": 760154927,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338901147,
+       "meals_id": 760154927,
+       "name": "Senap"
+      },
+      {
+       "id": 338901148,
+       "meals_id": 760154927,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

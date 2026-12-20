@@ -5,52 +5,16 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Litet julbord med julmust",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 338895106,
-       "meals_id": 760143154,
-       "name": "Senap"
-      },
-      {
-       "id": 338895107,
-       "meals_id": 760143154,
-       "name": "Ägg"
-      },
-      {
-       "id": 338895108,
-       "meals_id": 760143154,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338895109,
-       "meals_id": 760143154,
-       "name": "Fisk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -58,6 +22,47 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Litet julbord",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 338895126,
+       "meals_id": 760143165,
+       "name": "Senap"
+      },
+      {
+       "id": 338895127,
+       "meals_id": 760143165,
+       "name": "Ägg"
+      },
+      {
+       "id": 338895128,
+       "meals_id": 760143165,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338895129,
+       "meals_id": 760143165,
+       "name": "Fisk"
+      },
+      {
+       "id": 338895130,
+       "meals_id": 760143165,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

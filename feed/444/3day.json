@@ -5,64 +5,16 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Litet julbord",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 338896015,
-       "meals_id": 760144330,
-       "name": "Senap"
-      },
-      {
-       "id": 338896016,
-       "meals_id": 760144330,
-       "name": "Ägg"
-      },
-      {
-       "id": 338896017,
-       "meals_id": 760144330,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338896018,
-       "meals_id": 760144330,
-       "name": "Fisk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Litet vegetariskt julbord",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 338896020,
-       "meals_id": 760144335,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +22,59 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Litet julbord med julmust",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 338896026,
+       "meals_id": 760144360,
+       "name": "Senap"
+      },
+      {
+       "id": 338896027,
+       "meals_id": 760144360,
+       "name": "Ägg"
+      },
+      {
+       "id": 338896028,
+       "meals_id": 760144360,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896029,
+       "meals_id": 760144360,
+       "name": "Fisk"
+      },
+      {
+       "id": 338896030,
+       "meals_id": 760144360,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Litet vegetariskt julbord med julmust",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 338896035,
+       "meals_id": 760144365,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

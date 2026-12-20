@@ -5,53 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pannbiff, gräddsås, potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338884732,
-       "meals_id": 760131201,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338884733,
-       "meals_id": 760131201,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Stekt fläsk med löksås, potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338884734,
-       "meals_id": 760131207,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338884735,
-       "meals_id": 760131207,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
@@ -128,7 +85,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -196,6 +153,54 @@
       {
        "id": 338884763,
        "meals_id": 760131265,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Texmex soppa, mjukt bröd",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338884770,
+       "meals_id": 760131273,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338884771,
+       "meals_id": 760131273,
+       "name": "Vete"
+      },
+      {
+       "id": 338884772,
+       "meals_id": 760131273,
+       "name": "Råg"
+      },
+      {
+       "id": 338884773,
+       "meals_id": 760131273,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Skinkfrestelse",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338884774,
+       "meals_id": 760131278,
        "name": "Mjölk"
       }
      ],

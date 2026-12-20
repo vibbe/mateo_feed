@@ -5,65 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rotsakspytt med vegoskinkfärs linser",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338889082,
-       "meals_id": 760136425,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338889083,
-       "meals_id": 760136425,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pytt i panna med köttfärs och korv",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [
-      {
-       "id": 338889088,
-       "meals_id": 760136428,
-       "name": "Senap"
-      },
-      {
-       "id": 338889089,
-       "meals_id": 760136428,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -71,6 +22,61 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sötsur vegogryta med grönsaker och ris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338889112,
+       "meals_id": 760136447,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338889113,
+       "meals_id": 760136447,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklinggryta i krämig ajvarsås med ris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338889114,
+       "meals_id": 760136452,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Salladsbuffé",
+     "type": "Sallad",
+     "allergens": [
+      {
+       "id": 338889123,
+       "meals_id": 760136459,
+       "name": "Senap"
+      },
+      {
+       "id": 338889124,
+       "meals_id": 760136459,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

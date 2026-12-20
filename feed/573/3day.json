@@ -5,53 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärslimpa, gräddsås, potatis",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 338888943,
-       "meals_id": 760136310,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338888944,
-       "meals_id": 760136310,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Stekt fläsk med löksås, potatis",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 338888945,
-       "meals_id": 760136318,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338888946,
-       "meals_id": 760136318,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
@@ -122,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -179,6 +136,38 @@
       {
        "id": 338889010,
        "meals_id": 760136363,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinggryta ris",
+     "type": "Lunch ML",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ananasgratinerad kassler, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 338889041,
+       "meals_id": 760136381,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338889042,
+       "meals_id": 760136381,
        "name": "Mjölk"
       }
      ],

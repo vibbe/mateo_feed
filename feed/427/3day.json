@@ -5,33 +5,61 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
   {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
+   "date": "2026-12-19",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ugnspannkaka",
+     "name": "Halloumistroganoff och ris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338899685,
+       "meals_id": 760152482,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korvstroganoff och ris",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338899682,
-       "meals_id": 760152473,
+       "id": 338899686,
+       "meals_id": 760152484,
+       "name": "Senap"
+      },
+      {
+       "id": 338899687,
+       "meals_id": 760152484,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338899688,
+       "meals_id": 760152484,
        "name": "Mjölk"
-      },
-      {
-       "id": 338899683,
-       "meals_id": 760152473,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338899684,
-       "meals_id": 760152473,
-       "name": "Ägg"
       }
      ],
      "labels": []
@@ -43,22 +71,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

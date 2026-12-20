@@ -5,43 +5,10 @@
  "organization": "Gävle",
  "organizationSlug": "gavle",
  "county": "Gävleborgs län",
- "today": "2026-12-19",
- "built": "2026-12-19T00:05:01+00:00",
+ "today": "2026-12-20",
+ "built": "2026-12-20T01:48:21+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kökets laxlasagne med sallad",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Lasagne Florentine (spenat/ost) med sallad",
-     "type": "Lunch vegetarisk",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Chili con carne med gräddfil, ris/potatis och varm grönsak",
-     "type": "Middag",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Chili sin carne med gräddfil, ris/potatis och varm grönsak",
-     "type": "Middag veg",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-19",
    "weekday": "Lördag",
@@ -72,7 +39,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -100,6 +67,39 @@
     },
     {
      "name": "Kökets moussaka (soja) med vitlökssås och varm grönsak",
+     "type": "Middag veg",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kokt fisk med äggsås, potatis, gröna ärtor och riven morot",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets linsbiff med gräddkokt savoykål, potatis och ärtor",
+     "type": "Lunch vegetarisk",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Korv Stroganoff med ris (eller potatis) och varm grönsak",
+     "type": "Middag",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Stroganoff med pannoumi med ris (eller potatis) och varm grönsak",
      "type": "Middag veg",
      "allergens": [],
      "labels": []
