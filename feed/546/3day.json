@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +67,79 @@
        "id": 338900643,
        "meals_id": 760154124,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pastagratäng med pannoumi",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338900644,
+       "meals_id": 760154130,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338900645,
+       "meals_id": 760154130,
+       "name": "Vete"
+      },
+      {
+       "id": 338900646,
+       "meals_id": 760154130,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338900647,
+       "meals_id": 760154130,
+       "name": "Senap"
+      },
+      {
+       "id": 338900648,
+       "meals_id": 760154130,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med skinka",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338900649,
+       "meals_id": 760154132,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338900650,
+       "meals_id": 760154132,
+       "name": "Senap"
+      },
+      {
+       "id": 338900651,
+       "meals_id": 760154132,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338900652,
+       "meals_id": 760154132,
+       "name": "Selleri"
+      },
+      {
+       "id": 338900653,
+       "meals_id": 760154132,
+       "name": "Mjölk"
       }
      ],
      "labels": []

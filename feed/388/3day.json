@@ -5,69 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Laxpudding, skirat smör, ärter",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338896331,
-       "meals_id": 760144797,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338896332,
-       "meals_id": 760144797,
-       "name": "Fisk"
-      },
-      {
-       "id": 338896333,
-       "meals_id": 760144797,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Körsbärskompott",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Texmex biff, brunsås, potatis, pizzasallad",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338896334,
-       "meals_id": 760144805,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338896335,
-       "meals_id": 760144805,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338896336,
-       "meals_id": 760144805,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
@@ -130,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -224,6 +165,90 @@
        "id": 338896382,
        "meals_id": 760144845,
        "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fläskpalt, morötter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338896397,
+       "meals_id": 760144860,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338896398,
+       "meals_id": 760144860,
+       "name": "Vete"
+      },
+      {
+       "id": 338896399,
+       "meals_id": 760144860,
+       "name": "Havre"
+      },
+      {
+       "id": 338896400,
+       "meals_id": 760144860,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896401,
+       "meals_id": 760144860,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Apelsinkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fisk piccata, potatis, dressing, ljummen rödbetssallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338896404,
+       "meals_id": 760144865,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896405,
+       "meals_id": 760144865,
+       "name": "Senap"
+      },
+      {
+       "id": 338896406,
+       "meals_id": 760144865,
+       "name": "Ägg"
+      },
+      {
+       "id": 338896407,
+       "meals_id": 760144865,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338896408,
+       "meals_id": 760144865,
+       "name": "Fisk"
+      },
+      {
+       "id": 338896409,
+       "meals_id": 760144865,
+       "name": "Sojabönor "
       }
      ],
      "labels": []

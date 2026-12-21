@@ -5,67 +5,10 @@
  "organization": "Mölndal - vård och omsorg\n",
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Laxpudding med skirat dillsmör",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851609,
-       "meals_id": 760139145,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Morotskaka",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851612,
-       "meals_id": 760139152,
-       "name": "Dessert",
-       "color": "yellow",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Skinkgratäng med tomatsallad",
-     "type": "Kvällsmål",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding med tärnat bacon",
-     "type": "Veckans kvällsalternativ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851615,
-       "meals_id": 760139161,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
@@ -142,7 +85,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -242,6 +185,127 @@
       {
        "id": 134851638,
        "meals_id": 760139226,
+       "name": "nötkött",
+       "color": "deep-orange",
+       "icon": "meat"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Gräslöksfisk med rökt skinka",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851642,
+       "meals_id": 760139240,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Potatismos",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851644,
+       "meals_id": 760139245,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Köttfärslimpa med plommon smak och gräddsås",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851647,
+       "meals_id": 760139250,
+       "name": "Färs",
+       "color": "red",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Potatis kokt",
+     "type": "Tillbehör lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851649,
+       "meals_id": 760139255,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Mandariner med vispad grädde och rostad valnöt",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851651,
+       "meals_id": 760139258,
+       "name": "Dessert",
+       "color": "yellow",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Tre sorters sill med ägg, gräddfil, hårdost, knäckebröd och rödlök",
+     "type": "Kvällsmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851653,
+       "meals_id": 760139261,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Potatis kokt",
+     "type": "Tillbehör kväll 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851654,
+       "meals_id": 760139265,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Två hamburgare med bröd och dressing",
+     "type": "Veckans kvällsalternativ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851655,
+       "meals_id": 760139271,
        "name": "nötkött",
        "color": "deep-orange",
        "icon": "meat"

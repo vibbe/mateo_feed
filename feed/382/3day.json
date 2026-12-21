@@ -5,69 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Laxpudding, skirat smör, ärter",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 338892933,
-       "meals_id": 760140279,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338892934,
-       "meals_id": 760140279,
-       "name": "Fisk"
-      },
-      {
-       "id": 338892935,
-       "meals_id": 760140279,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Texmex biff, brunsås, potatis, pizzasallad",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 338892945,
-       "meals_id": 760140281,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338892946,
-       "meals_id": 760140281,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338892947,
-       "meals_id": 760140281,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Körsbärskompott",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
@@ -130,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -224,6 +165,90 @@
     },
     {
      "name": "Blåbärssoppa",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fläskpalt, morötter",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 338893032,
+       "meals_id": 760140348,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338893033,
+       "meals_id": 760140348,
+       "name": "Vete"
+      },
+      {
+       "id": 338893034,
+       "meals_id": 760140348,
+       "name": "Havre"
+      },
+      {
+       "id": 338893035,
+       "meals_id": 760140348,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338893036,
+       "meals_id": 760140348,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fisk piccata, potatis, dressing, ljummen rödbetssallad",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 338893040,
+       "meals_id": 760140355,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338893041,
+       "meals_id": 760140355,
+       "name": "Senap"
+      },
+      {
+       "id": 338893042,
+       "meals_id": 760140355,
+       "name": "Ägg"
+      },
+      {
+       "id": 338893043,
+       "meals_id": 760140355,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338893044,
+       "meals_id": 760140355,
+       "name": "Fisk"
+      },
+      {
+       "id": 338893045,
+       "meals_id": 760140355,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Apelsinkräm",
      "type": "Måltid 3 efterrätt",
      "allergens": [],
      "labels": []

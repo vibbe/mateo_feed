@@ -5,95 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Panerad sej med varm gräslökssås, potatis och ljummen rödbetssallad",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 335658898,
-       "meals_id": 755458444,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 335658899,
-       "meals_id": 755458444,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335658900,
-       "meals_id": 755458444,
-       "name": "Fisk"
-      },
-      {
-       "id": 335658901,
-       "meals_id": 755458444,
-       "name": "Vete"
-      },
-      {
-       "id": 335658902,
-       "meals_id": 755458444,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lingonfromage med chokladkex",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 335658905,
-       "meals_id": 755458446,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335658906,
-       "meals_id": 755458446,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335658907,
-       "meals_id": 755458446,
-       "name": "Vete"
-      },
-      {
-       "id": 335658908,
-       "meals_id": 755458446,
-       "name": "Korn"
-      },
-      {
-       "id": 335658909,
-       "meals_id": 755458446,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Skinkfrestelse, rårivna morötter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 335658910,
-       "meals_id": 755458448,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
@@ -191,7 +106,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -246,6 +161,76 @@
        "id": 335658973,
        "meals_id": 755458506,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar med bacon och karibisk sallad",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 335658984,
+       "meals_id": 755458532,
+       "name": "Senap"
+      },
+      {
+       "id": 335658985,
+       "meals_id": 755458532,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335658986,
+       "meals_id": 755458532,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blandad fruktkräm",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 335658996,
+       "meals_id": 755458539,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Husets kålpudding med brunsås, potatis och blomkål",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 335659004,
+       "meals_id": 755458543,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659005,
+       "meals_id": 755458543,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 335659006,
+       "meals_id": 755458543,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 335659007,
+       "meals_id": 755458543,
+       "name": "Ägg"
       }
      ],
      "labels": []

@@ -5,24 +5,16 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -85,6 +77,69 @@
        "id": 338895677,
        "meals_id": 760143962,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fisk piccata, potatis, kall dressing",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 338895694,
+       "meals_id": 760143986,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338895695,
+       "meals_id": 760143986,
+       "name": "Senap"
+      },
+      {
+       "id": 338895696,
+       "meals_id": 760143986,
+       "name": "Ägg"
+      },
+      {
+       "id": 338895697,
+       "meals_id": 760143986,
+       "name": "Fisk"
+      },
+      {
+       "id": 338895698,
+       "meals_id": 760143986,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vego shepperd´s pie",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 338895699,
+       "meals_id": 760143990,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338895700,
+       "meals_id": 760143990,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338895701,
+       "meals_id": 760143990,
+       "name": "Sojabönor "
       }
      ],
      "labels": []

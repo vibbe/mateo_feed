@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -40,6 +32,48 @@
      "name": "Pytt i panna",
      "type": "Dagens 2",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer vegetariskt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "vegetarisk pasta gratäng",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338898266,
+       "meals_id": 760148531,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338898267,
+       "meals_id": 760148531,
+       "name": "Vete"
+      },
+      {
+       "id": 338898268,
+       "meals_id": 760148531,
+       "name": "Ägg"
+      },
+      {
+       "id": 338898269,
+       "meals_id": 760148531,
+       "name": "Sojabönor"
+      }
+     ],
      "labels": []
     }
    ],

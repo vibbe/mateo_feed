@@ -5,75 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklinggryta med mango serveras med ris eller potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338897554,
-       "meals_id": 760146557,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338897555,
-       "meals_id": 760146557,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Keso à la Malta med bärkompott",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 338897556,
-       "meals_id": 760146561,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338897557,
-       "meals_id": 760146561,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Dill- och citronfiskgratäng med kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338897558,
-       "meals_id": 760146564,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338897559,
-       "meals_id": 760146564,
-       "name": "Fisk"
-      },
-      {
-       "id": 338897560,
-       "meals_id": 760146564,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
@@ -141,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -200,6 +135,81 @@
        "id": 338897586,
        "meals_id": 760146607,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fläsk med löksås och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338897589,
+       "meals_id": 760146623,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338897590,
+       "meals_id": 760146623,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vaniljkvarg med äppelkompott",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 338897591,
+       "meals_id": 760146627,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338897592,
+       "meals_id": 760146627,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med skinka",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338897593,
+       "meals_id": 760146629,
+       "name": "Vete"
+      },
+      {
+       "id": 338897594,
+       "meals_id": 760146629,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338897595,
+       "meals_id": 760146629,
+       "name": "Senap"
+      },
+      {
+       "id": 338897596,
+       "meals_id": 760146629,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338897597,
+       "meals_id": 760146629,
+       "name": "Mjölk"
       }
      ],
      "labels": []

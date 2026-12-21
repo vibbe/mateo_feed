@@ -5,24 +5,16 @@
  "organization": "Gislaved",
  "organizationSlug": "gislaved",
  "county": "Jönköpings län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -41,6 +33,29 @@
        "name": "Lakto-ovo-vegetariskt",
        "color": "green",
        "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tacolåda med bulgur",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134844575,
+       "meals_id": 760098170,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     }

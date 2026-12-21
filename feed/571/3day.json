@@ -5,83 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kålpudding, gräddsås, potatis, Persikohalva",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 338886896,
-       "meals_id": 760133828,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338886897,
-       "meals_id": 760133828,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338886898,
-       "meals_id": 760133828,
-       "name": "Vete"
-      },
-      {
-       "id": 338886899,
-       "meals_id": 760133828,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Karré, potatisgratäng, bearnaisesås",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 338886906,
-       "meals_id": 760133837,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338886907,
-       "meals_id": 760133837,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338886908,
-       "meals_id": 760133837,
-       "name": "Ägg"
-      },
-      {
-       "id": 338886909,
-       "meals_id": 760133837,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338886910,
-       "meals_id": 760133837,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338886911,
-       "meals_id": 760133837,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
@@ -147,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -189,6 +116,44 @@
       {
        "id": 338886998,
        "meals_id": 760133907,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korvstroganoff, ris",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 338887020,
+       "meals_id": 760133934,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ananasgratinerad kassler, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 338887035,
+       "meals_id": 760133941,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338887036,
+       "meals_id": 760133941,
        "name": "Mjölk"
       }
      ],

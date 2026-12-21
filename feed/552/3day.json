@@ -5,52 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Wienerfärslimpa med sås & potatisstomp",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 338885580,
-       "meals_id": 760132498,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885581,
-       "meals_id": 760132498,
-       "name": "Laktos"
-      },
-      {
-       "id": 338885582,
-       "meals_id": 760132498,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338885583,
-       "meals_id": 760132498,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Toast Skagen",
-     "type": " Kvällsmat",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
@@ -101,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -164,6 +122,79 @@
        "id": 338885645,
        "meals_id": 760132580,
        "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lax med saffransås & potatis",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 338885661,
+       "meals_id": 760132611,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338885662,
+       "meals_id": 760132611,
+       "name": "Fisk"
+      },
+      {
+       "id": 338885663,
+       "meals_id": 760132611,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338885664,
+       "meals_id": 760132611,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Paj - Grönkål med sås",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 338885673,
+       "meals_id": 760132620,
+       "name": "Vete"
+      },
+      {
+       "id": 338885674,
+       "meals_id": 760132620,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338885675,
+       "meals_id": 760132620,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338885676,
+       "meals_id": 760132620,
+       "name": "Laktos"
+      },
+      {
+       "id": 338885677,
+       "meals_id": 760132620,
+       "name": "Ägg"
+      },
+      {
+       "id": 338885678,
+       "meals_id": 760132620,
+       "name": "Senap"
       }
      ],
      "labels": []

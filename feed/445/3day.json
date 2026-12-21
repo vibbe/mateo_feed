@@ -5,24 +5,16 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +62,84 @@
        "id": 338889729,
        "meals_id": 760137462,
        "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Risgrynsgröt med julskinka och vörtbröd",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 338889736,
+       "meals_id": 760137481,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338889737,
+       "meals_id": 760137481,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338889738,
+       "meals_id": 760137481,
+       "name": "Vete"
+      },
+      {
+       "id": 338889739,
+       "meals_id": 760137481,
+       "name": "Råg"
+      },
+      {
+       "id": 338889740,
+       "meals_id": 760137481,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt med ost och vörtbröd",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 338889741,
+       "meals_id": 760137488,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338889742,
+       "meals_id": 760137488,
+       "name": "Laktos"
+      },
+      {
+       "id": 338889743,
+       "meals_id": 760137488,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338889744,
+       "meals_id": 760137488,
+       "name": "Vete"
+      },
+      {
+       "id": 338889745,
+       "meals_id": 760137488,
+       "name": "Råg"
+      },
+      {
+       "id": 338889746,
+       "meals_id": 760137488,
+       "name": "Korn"
       }
      ],
      "labels": []

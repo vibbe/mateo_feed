@@ -5,39 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gratinerad kyckling med soltorkad tomat och klyftpotatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Pepparkakskärleksmums",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855037,
-       "meals_id": 760153989,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
@@ -64,7 +35,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -92,6 +63,41 @@
       {
        "id": 134855039,
        "meals_id": 760154009,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fläsk med bruna bönor/löksås, potatis och lingon",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pasta med rökt lax",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Rulltårta",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855040,
+       "meals_id": 760154018,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

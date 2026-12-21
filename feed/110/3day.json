@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-20",
- "built": "2026-12-20T01:48:21+00:00",
+ "today": "2026-12-21",
+ "built": "2026-12-21T01:58:10+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-20",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -55,6 +47,59 @@
        "id": 338872922,
        "meals_id": 760110997,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnspannkaka",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 338872929,
+       "meals_id": 760111011,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338872930,
+       "meals_id": 760111011,
+       "name": "Ägg"
+      },
+      {
+       "id": 338872931,
+       "meals_id": 760111011,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnspannkaka",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338872939,
+       "meals_id": 760111017,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338872940,
+       "meals_id": 760111017,
+       "name": "Ägg"
+      },
+      {
+       "id": 338872941,
+       "meals_id": 760111017,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
