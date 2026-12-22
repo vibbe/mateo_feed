@@ -5,18 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -82,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -140,6 +132,59 @@
        "id": 338891856,
        "meals_id": 760139330,
        "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skavgryta, potatismos",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 338891877,
+       "meals_id": 760139358,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338891878,
+       "meals_id": 760139358,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 338891879,
+       "meals_id": 760139358,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk viltgryta, potatismos",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 338891887,
+       "meals_id": 760139368,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338891888,
+       "meals_id": 760139368,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 338891889,
+       "meals_id": 760139368,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

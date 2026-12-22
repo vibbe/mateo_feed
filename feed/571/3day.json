@@ -5,78 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sprödbakad fisk med spenat, potatis, Gobit",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 338886932,
-       "meals_id": 760133862,
-       "name": "Senap"
-      },
-      {
-       "id": 338886933,
-       "meals_id": 760133862,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338886934,
-       "meals_id": 760133862,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338886935,
-       "meals_id": 760133862,
-       "name": "Laktos"
-      },
-      {
-       "id": 338886936,
-       "meals_id": 760133862,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338886937,
-       "meals_id": 760133862,
-       "name": "Fisk"
-      },
-      {
-       "id": 338886938,
-       "meals_id": 760133862,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köttfärslåda med Rotfruktstrimlor",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 338886946,
-       "meals_id": 760133867,
-       "name": "Selleri"
-      },
-      {
-       "id": 338886947,
-       "meals_id": 760133867,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -122,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -155,6 +87,79 @@
        "id": 338887036,
        "meals_id": 760133941,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Portergryta, potatis",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 338887065,
+       "meals_id": 760133963,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338887066,
+       "meals_id": 760133963,
+       "name": "Korn"
+      },
+      {
+       "id": 338887067,
+       "meals_id": 760133963,
+       "name": "Selleri"
+      },
+      {
+       "id": 338887068,
+       "meals_id": 760133963,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338887069,
+       "meals_id": 760133963,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338887070,
+       "meals_id": 760133963,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Varmkorv med mos, gurksallad",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 338887078,
+       "meals_id": 760133966,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338887079,
+       "meals_id": 760133966,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338887080,
+       "meals_id": 760133966,
+       "name": "Senap"
+      },
+      {
+       "id": 338887081,
+       "meals_id": 760133966,
+       "name": "Ägg"
       }
      ],
      "labels": []

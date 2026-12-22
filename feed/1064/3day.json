@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pocherad fisk med saffranssås och kokt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852357,
-       "meals_id": 760143043,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Glass med chokladsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852359,
-       "meals_id": 760143048,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Risgrynsgröt",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852362,
-       "meals_id": 760143054,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -122,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -183,6 +132,57 @@
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv Stroganoff med ris",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852383,
+       "meals_id": 760143118,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Hallonpaj med saffranssmul och vaniljsås",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852385,
+       "meals_id": 760143120,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Liten landgång",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134852386,
+       "meals_id": 760143124,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
     }

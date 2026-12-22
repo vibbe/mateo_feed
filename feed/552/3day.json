@@ -5,63 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Biff Stroganoff med potatis",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 338885612,
-       "meals_id": 760132531,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338885613,
-       "meals_id": 760132531,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885614,
-       "meals_id": 760132531,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Bondomelett med skinka",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 338885618,
-       "meals_id": 760132542,
-       "name": "Ägg"
-      },
-      {
-       "id": 338885619,
-       "meals_id": 760132542,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885620,
-       "meals_id": 760132542,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -127,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -195,6 +142,64 @@
        "id": 338885678,
        "meals_id": 760132620,
        "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Gulaschsoppa med hembakat bröd",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 338885691,
+       "meals_id": 760132652,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338885692,
+       "meals_id": 760132652,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338885693,
+       "meals_id": 760132652,
+       "name": "Laktos"
+      },
+      {
+       "id": 338885694,
+       "meals_id": 760132652,
+       "name": "Ägg"
+      },
+      {
+       "id": 338885695,
+       "meals_id": 760132652,
+       "name": "Senap"
+      },
+      {
+       "id": 338885696,
+       "meals_id": 760132652,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 338885707,
+       "meals_id": 760132662,
+       "name": "Mjölk"
       }
      ],
      "labels": []

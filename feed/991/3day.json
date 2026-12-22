@@ -5,61 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Portergryta med kokt potatis och bukettgrönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851079,
-       "meals_id": 760136944,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Kallskuret kött med potatis och rotfrukstgratäng, grönsaker",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851082,
-       "meals_id": 760136950,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Mjuk pepparkaka med lingongrädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851085,
-       "meals_id": 760136956,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -100,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -133,6 +82,49 @@
        "name": "Fisk & skaldjur",
        "color": "light-blue",
        "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kokt lunchkorv med pepparrotssås, kokt potatis och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851111,
+       "meals_id": 760137059,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Risgrynsgröt och julskinka",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851115,
+       "meals_id": 760137068,
+       "name": "Vegetarisk",
+       "color": "teal",
+       "icon": "vegetarian"
       }
      ]
     },

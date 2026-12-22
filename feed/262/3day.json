@@ -5,18 +5,10 @@
  "organization": "Svedala",
  "organizationSlug": "svedala",
  "county": "Skåne län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -41,12 +33,39 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Frukost",
+     "type": "Frukost",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kockens val",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål em",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {

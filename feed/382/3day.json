@@ -5,75 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling, bearnaisesås, ugnstekt potatis, ugnsrotfrukter",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 338892965,
-       "meals_id": 760140300,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338892966,
-       "meals_id": 760140300,
-       "name": "Ägg"
-      },
-      {
-       "id": 338892967,
-       "meals_id": 760140300,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Sjömansbiff, morötter",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 338892970,
-       "meals_id": 760140307,
-       "name": "Selleri"
-      },
-      {
-       "id": 338892971,
-       "meals_id": 760140307,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ägglikörmousse",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [
-      {
-       "id": 338892972,
-       "meals_id": 760140310,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338892973,
-       "meals_id": 760140310,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -170,7 +105,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -249,6 +184,85 @@
     },
     {
      "name": "Apelsinkräm",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skavgryta, potatismos, tomatsallad",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 338893053,
+       "meals_id": 760140371,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338893054,
+       "meals_id": 760140371,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 338893055,
+       "meals_id": 760140371,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338893056,
+       "meals_id": 760140371,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Makaronipudding, broccoli",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 338893060,
+       "meals_id": 760140373,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 338893061,
+       "meals_id": 760140373,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338893062,
+       "meals_id": 760140373,
+       "name": "Senap"
+      },
+      {
+       "id": 338893063,
+       "meals_id": 760140373,
+       "name": "Vete"
+      },
+      {
+       "id": 338893064,
+       "meals_id": 760140373,
+       "name": "Ägg"
+      },
+      {
+       "id": 338893065,
+       "meals_id": 760140373,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Hallonsoppa",
      "type": "Måltid 3 efterrätt",
      "allergens": [],
      "labels": []

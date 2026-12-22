@@ -5,70 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kycklinglårfilé med dragonsås och rostad potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338905045,
-       "meals_id": 760160849,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338905046,
-       "meals_id": 760160849,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Stekta äpplen med vaniljsås",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 338905047,
-       "meals_id": 760160851,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Örtbakad fisk med hollande kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338905048,
-       "meals_id": 760160852,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338905049,
-       "meals_id": 760160852,
-       "name": "Fisk"
-      },
-      {
-       "id": 338905050,
-       "meals_id": 760160852,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -150,7 +90,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -210,6 +150,65 @@
        "id": 338905068,
        "meals_id": 760160868,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig potatis- och kycklinggratäng",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338905069,
+       "meals_id": 760160874,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Svart vinbärskräm med mjölk",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt, julskinka och bröd",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338905070,
+       "meals_id": 760160877,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338905071,
+       "meals_id": 760160877,
+       "name": "Vete"
+      },
+      {
+       "id": 338905072,
+       "meals_id": 760160877,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338905073,
+       "meals_id": 760160877,
+       "name": "Råg"
+      },
+      {
+       "id": 338905074,
+       "meals_id": 760160877,
+       "name": "Korn"
       }
      ],
      "labels": []

@@ -5,18 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-21",
- "built": "2026-12-21T01:58:10+00:00",
+ "today": "2026-12-22",
+ "built": "2026-12-22T03:49:48+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-21",
    "weekday": "Måndag",
@@ -67,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -139,6 +131,69 @@
       {
        "id": 338894158,
        "meals_id": 760141893,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kyckling nuggets med vitlöksdressing och kokt ris",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 338894173,
+       "meals_id": 760141905,
+       "name": "Senap"
+      },
+      {
+       "id": 338894174,
+       "meals_id": 760141905,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338894175,
+       "meals_id": 760141905,
+       "name": "Vete"
+      },
+      {
+       "id": 338894176,
+       "meals_id": 760141905,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Veggienuggets med vitlöksdressing och kokt ris",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 338894178,
+       "meals_id": 760141911,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338894179,
+       "meals_id": 760141911,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338894180,
+       "meals_id": 760141911,
+       "name": "Senap"
+      },
+      {
+       "id": 338894181,
+       "meals_id": 760141911,
        "name": "Mjölk"
       }
      ],
