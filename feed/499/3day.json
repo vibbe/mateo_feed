@@ -5,46 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med sojafärssås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338901544,
-       "meals_id": 760155754,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338901545,
-       "meals_id": 760155754,
-       "name": "Vete"
-      },
-      {
-       "id": 338901546,
-       "meals_id": 760155754,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338901547,
-       "meals_id": 760155754,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -115,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -146,6 +110,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

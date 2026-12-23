@@ -5,145 +5,10 @@
  "organization": "Mölndal - vård och omsorg\n",
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Chili con Carne",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851891,
-       "meals_id": 760140547,
-       "name": "nötkött",
-       "color": "deep-orange",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Ris kokt",
-     "type": "Tillbehör lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851893,
-       "meals_id": 760140552,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Fisk Dugléré",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851894,
-       "meals_id": 760140556,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Potatis kokt",
-     "type": "Tillbehör lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851895,
-       "meals_id": 760140558,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Råkost",
-     "type": "Råkost/sallad",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851897,
-       "meals_id": 760140563,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Varma grönsaker",
-     "type": "Varma grönsaker",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851899,
-       "meals_id": 760140569,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Svartavinbärskräm",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851900,
-       "meals_id": 760140574,
-       "name": "Dessert",
-       "color": "yellow",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Grönsaksbiff med stekt potatis och ananasröra",
-     "type": "Kvällsmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851901,
-       "meals_id": 760140578,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Två hamburgare med bröd och dressing",
-     "type": "Veckans kvällsalternativ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134851902,
-       "meals_id": 760140584,
-       "name": "nötkött",
-       "color": "deep-orange",
-       "icon": "meat"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -290,7 +155,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -421,6 +286,71 @@
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julskinka, prinskorv, köttbullar och rödbetssallad",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851939,
+       "meals_id": 760140734,
+       "name": "Chark",
+       "color": "deep-orange",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Potatis kokt",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851941,
+       "meals_id": 760140738,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Ris a la Malta med kryddig körsbärssås",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851944,
+       "meals_id": 760140742,
+       "name": "Dessert",
+       "color": "yellow",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Janssons Frestelse med kokt ägg",
+     "type": "Kvällsmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134851945,
+       "meals_id": 760140748,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
       }
      ]
     }

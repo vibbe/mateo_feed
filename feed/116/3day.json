@@ -5,37 +5,10 @@
  "organization": "Uppsala",
  "organizationSlug": "uppsala",
  "county": "Uppsala län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kokt fisk med ägg- och persiljesås och kokt potatis",
-     "type": "Lunch dagens husman",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Blomkålsgratäng med kalkon",
-     "type": "Dagens alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Bönbollar med ris och vitlökssås",
-     "type": "Dagens gröna",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -60,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -83,6 +56,33 @@
     {
      "name": "Broccoli- och ädelostpaj med kall örtsås",
      "type": "Dagens gröna",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": "Julafton",
+   "meals": [
+    {
+     "name": "Jultallrik",
+     "type": "Lunch dagens husman",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Jultallrik",
+     "type": "Dagens gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ris a la Malta",
+     "type": "Efterrätt",
      "allergens": [],
      "labels": []
     }

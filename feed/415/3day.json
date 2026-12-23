@@ -5,65 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sötsur vegogryta med grönsaker och ris",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338892957,
-       "meals_id": 760140293,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338892958,
-       "meals_id": 760140293,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggryta i krämig ajvarsås med ris",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338892964,
-       "meals_id": 760140299,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [
-      {
-       "id": 338892968,
-       "meals_id": 760140305,
-       "name": "Senap"
-      },
-      {
-       "id": 338892969,
-       "meals_id": 760140305,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -126,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -201,6 +146,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

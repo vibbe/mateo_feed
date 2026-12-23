@@ -5,78 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julmust marinerad kyckling med potatis",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 338885637,
-       "meals_id": 760132572,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338885638,
-       "meals_id": 760132572,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885639,
-       "meals_id": 760132572,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Milanesesoppa med hembakat bröd",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 338885640,
-       "meals_id": 760132580,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338885641,
-       "meals_id": 760132580,
-       "name": "Ägg"
-      },
-      {
-       "id": 338885642,
-       "meals_id": 760132580,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338885643,
-       "meals_id": 760132580,
-       "name": "Laktos"
-      },
-      {
-       "id": 338885644,
-       "meals_id": 760132580,
-       "name": "Senap"
-      },
-      {
-       "id": 338885645,
-       "meals_id": 760132580,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -147,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -202,6 +134,27 @@
        "name": "Mjölk"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": " Lunch dagens",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Jul ostbricka",
+     "type": " Kvällsmat",
+     "allergens": [],
      "labels": []
     }
    ],

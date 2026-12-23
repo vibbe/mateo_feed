@@ -5,59 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Yoghurt, flingor, bröd , smör & pålägg",
-     "type": "Frukost ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855305,
-       "meals_id": 760155354,
-       "name": "Frukost",
-       "color": "blue",
-       "icon": "coffee"
-      }
-     ]
-    },
-    {
-     "name": "Kockens val",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kökets vegetariska",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855306,
-       "meals_id": 760155361,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Mellanmål",
-     "type": "Mellanmål",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -104,7 +55,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -140,6 +91,55 @@
       {
        "id": 134855310,
        "meals_id": 760155382,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": "Julafton",
+   "meals": [
+    {
+     "name": "Yoghurt, flingor, bröd , smör & pålägg",
+     "type": "Frukost ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855311,
+       "meals_id": 760155391,
+       "name": "Frukost",
+       "color": "blue",
+       "icon": "coffee"
+      }
+     ]
+    },
+    {
+     "name": "Kockens val",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855312,
+       "meals_id": 760155395,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"

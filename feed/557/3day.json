@@ -5,74 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pytt i panna med brunsås och rödbetor",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338897580,
-       "meals_id": 760146601,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blandad fruktkräm med mjölk",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kycklingsoppa med mjukt bröd och pålägg",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338897581,
-       "meals_id": 760146607,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338897582,
-       "meals_id": 760146607,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338897583,
-       "meals_id": 760146607,
-       "name": "Vete"
-      },
-      {
-       "id": 338897584,
-       "meals_id": 760146607,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338897585,
-       "meals_id": 760146607,
-       "name": "Råg"
-      },
-      {
-       "id": 338897586,
-       "meals_id": 760146607,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -145,7 +81,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -205,6 +141,71 @@
        "id": 338897609,
        "meals_id": 760146656,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338897614,
+       "meals_id": 760146676,
+       "name": "Senap"
+      },
+      {
+       "id": 338897615,
+       "meals_id": 760146676,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338897616,
+       "meals_id": 760146676,
+       "name": "Fisk"
+      },
+      {
+       "id": 338897617,
+       "meals_id": 760146676,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ris à la Malta med saftsås",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 338897618,
+       "meals_id": 760146680,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Prinskorv och köttbullar, omelett med sparrisstuvning",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338897624,
+       "meals_id": 760146688,
+       "name": "Ägg"
+      },
+      {
+       "id": 338897625,
+       "meals_id": 760146688,
+       "name": "Mjölk"
       }
      ],
      "labels": []

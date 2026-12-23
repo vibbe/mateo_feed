@@ -5,43 +5,10 @@
  "organization": "Malmö",
  "organizationSlug": "malmo",
  "county": "Skåne län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Viltskavsgryta med svamp, kokt potatis och tricolormix",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Aprikoskräm serveras med *gräddmjölk",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Oxjärpar med potatis, ajvarsås och kokta grönsaker",
-     "type": "Veckans Alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk färsfrestelse med curry serveras med grönsaker",
-     "type": "Veckans Gröna",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -72,7 +39,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -88,6 +55,39 @@
     },
     {
      "name": "Prinsessbakelse",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Oxjärpar med potatis, ajvarsås och kokta grönsaker",
+     "type": "Veckans Alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk färsfrestelse med curry serveras med grönsaker",
+     "type": "Veckans Gröna",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": "Julafton",
+   "meals": [
+    {
+     "name": "Julmat - tre sorters sill, ägghalva, köttbullar, prinskorv, rödbetssallad, potatis, gravad lax, hovmästarsås, julskinka, brunkål, *bröd och *ost",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ris à la malta med saftsås",
      "type": "Dessert",
      "allergens": [],
      "labels": []

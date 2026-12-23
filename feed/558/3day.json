@@ -5,94 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med skinksås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338905051,
-       "meals_id": 760160855,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338905052,
-       "meals_id": 760160855,
-       "name": "Vete"
-      },
-      {
-       "id": 338905053,
-       "meals_id": 760160855,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338905054,
-       "meals_id": 760160855,
-       "name": "Senap"
-      },
-      {
-       "id": 338905055,
-       "meals_id": 760160855,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338905056,
-       "meals_id": 760160855,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blandad fruktkräm med mjölk",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttsoppa med rotfrukter och potatis, mjukt bröd",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338905057,
-       "meals_id": 760160858,
-       "name": "Vete"
-      },
-      {
-       "id": 338905058,
-       "meals_id": 760160858,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338905059,
-       "meals_id": 760160858,
-       "name": "Råg"
-      },
-      {
-       "id": 338905060,
-       "meals_id": 760160858,
-       "name": "Korn"
-      },
-      {
-       "id": 338905061,
-       "meals_id": 760160858,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -155,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -209,6 +125,86 @@
        "id": 338905074,
        "meals_id": 760160877,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch julafton",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338905075,
+       "meals_id": 760160882,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338905076,
+       "meals_id": 760160882,
+       "name": "Fisk"
+      },
+      {
+       "id": 338905077,
+       "meals_id": 760160882,
+       "name": "Senap"
+      },
+      {
+       "id": 338905078,
+       "meals_id": 760160882,
+       "name": "Ägg"
+      },
+      {
+       "id": 338905079,
+       "meals_id": 760160882,
+       "name": "Kräftdjur"
+      },
+      {
+       "id": 338905080,
+       "meals_id": 760160882,
+       "name": "Blötdjur"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ris a´la malta",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 338905081,
+       "meals_id": 760160885,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar, prinskorv, omelett, champinjonstuvning potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338905082,
+       "meals_id": 760160886,
+       "name": "Ägg"
+      },
+      {
+       "id": 338905083,
+       "meals_id": 760160886,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338905084,
+       "meals_id": 760160886,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

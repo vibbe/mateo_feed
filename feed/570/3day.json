@@ -5,58 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Texmex soppa, mjukt bröd",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338884770,
-       "meals_id": 760131273,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338884771,
-       "meals_id": 760131273,
-       "name": "Vete"
-      },
-      {
-       "id": 338884772,
-       "meals_id": 760131273,
-       "name": "Råg"
-      },
-      {
-       "id": 338884773,
-       "meals_id": 760131273,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Skinkfrestelse",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338884774,
-       "meals_id": 760131278,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -92,7 +44,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -160,6 +112,74 @@
        "id": 338884801,
        "meals_id": 760131315,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jul buffe",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338884808,
+       "meals_id": 760131334,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338884809,
+       "meals_id": 760131334,
+       "name": "Senap"
+      },
+      {
+       "id": 338884810,
+       "meals_id": 760131334,
+       "name": "Ägg"
+      },
+      {
+       "id": 338884811,
+       "meals_id": 760131334,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338884812,
+       "meals_id": 760131334,
+       "name": "Fisk"
+      },
+      {
+       "id": 338884813,
+       "meals_id": 760131334,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338884814,
+       "meals_id": 760131334,
+       "name": "Råg"
+      },
+      {
+       "id": 338884815,
+       "meals_id": 760131334,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338884816,
+       "meals_id": 760131341,
+       "name": "Mjölk"
       }
      ],
      "labels": []

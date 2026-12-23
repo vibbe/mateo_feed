@@ -5,109 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-22",
- "built": "2026-12-22T03:49:48+00:00",
+ "today": "2026-12-23",
+ "built": "2026-12-23T03:15:45+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kokta makaroner, korv, coleslaw",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338896369,
-       "meals_id": 760144841,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338896370,
-       "meals_id": 760144841,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338896371,
-       "meals_id": 760144841,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338896372,
-       "meals_id": 760144841,
-       "name": "Senap"
-      },
-      {
-       "id": 338896373,
-       "meals_id": 760144841,
-       "name": "Vete"
-      },
-      {
-       "id": 338896374,
-       "meals_id": 760144841,
-       "name": "Ägg"
-      },
-      {
-       "id": 338896375,
-       "meals_id": 760144841,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blåbärssoppa",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Järpar, brunsås, potatis, romanescoblandning",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338896376,
-       "meals_id": 760144845,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338896377,
-       "meals_id": 760144845,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338896378,
-       "meals_id": 760144845,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338896379,
-       "meals_id": 760144845,
-       "name": "Ägg"
-      },
-      {
-       "id": 338896380,
-       "meals_id": 760144845,
-       "name": "Havre"
-      },
-      {
-       "id": 338896381,
-       "meals_id": 760144845,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338896382,
-       "meals_id": 760144845,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-22",
    "weekday": "Tisdag",
@@ -189,7 +90,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -263,6 +164,111 @@
        "id": 338896435,
        "meals_id": 760144892,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julbord",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338896447,
+       "meals_id": 760144909,
+       "name": "Fisk"
+      },
+      {
+       "id": 338896448,
+       "meals_id": 760144909,
+       "name": "Senap"
+      },
+      {
+       "id": 338896449,
+       "meals_id": 760144909,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338896450,
+       "meals_id": 760144909,
+       "name": "Korn"
+      },
+      {
+       "id": 338896451,
+       "meals_id": 760144909,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338896452,
+       "meals_id": 760144909,
+       "name": "Råg"
+      },
+      {
+       "id": 338896453,
+       "meals_id": 760144909,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896454,
+       "meals_id": 760144909,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Saffranspannkaka, drottningsylt, vispad grädde",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 338896455,
+       "meals_id": 760144911,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896456,
+       "meals_id": 760144911,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Risgrynsgröt, julskinka, bröd",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338896460,
+       "meals_id": 760144918,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338896461,
+       "meals_id": 760144918,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896462,
+       "meals_id": 760144918,
+       "name": "Korn"
+      },
+      {
+       "id": 338896463,
+       "meals_id": 760144918,
+       "name": "Råg"
+      },
+      {
+       "id": 338896464,
+       "meals_id": 760144918,
+       "name": "Vete"
       }
      ],
      "labels": []
