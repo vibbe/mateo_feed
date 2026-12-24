@@ -5,74 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Bruna bönor, stekt fläsk, lingonsylt, rårivna morötter",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Blåbärssoppa med gräddklick",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 338897151,
-       "meals_id": 760145832,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338897152,
-       "meals_id": 760145832,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklingsoppa, mjukt tomat- och ostbröd",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338897153,
-       "meals_id": 760145840,
-       "name": "Selleri"
-      },
-      {
-       "id": 338897154,
-       "meals_id": 760145840,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338897155,
-       "meals_id": 760145840,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338897156,
-       "meals_id": 760145840,
-       "name": "Vete"
-      },
-      {
-       "id": 338897157,
-       "meals_id": 760145840,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -144,7 +80,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -218,6 +154,71 @@
        "id": 338897207,
        "meals_id": 760145902,
        "name": "Nötter"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Revbensspjäll med sås, potatis, äppelmos och haricots verts",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338897216,
+       "meals_id": 760145926,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338897217,
+       "meals_id": 760145926,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 338897218,
+       "meals_id": 760145926,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ris a´la malta med saftsås",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 338897223,
+       "meals_id": 760145929,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kalvsylta med rödbetssallad och kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338897224,
+       "meals_id": 760145934,
+       "name": "Senap"
+      },
+      {
+       "id": 338897225,
+       "meals_id": 760145934,
+       "name": "Ägg"
+      },
+      {
+       "id": 338897226,
+       "meals_id": 760145934,
+       "name": "Mjölk"
       }
      ],
      "labels": []

@@ -5,25 +5,10 @@
  "organization": "Kävlinge Utbildning",
  "organizationSlug": "kavlinge-utbildning",
  "county": "Skåne län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Röd curry gryta med quorn serveras med ris",
-     "type": "Meny 1",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -36,12 +21,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
+   "deviation": "STÄNGT",
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
    "deviation": "STÄNGT",
    "meals": [],
    "relative": "tomorrow",

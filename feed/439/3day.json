@@ -5,88 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt med julskinka och vörtbröd",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 338893721,
-       "meals_id": 760141249,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338893722,
-       "meals_id": 760141249,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338893723,
-       "meals_id": 760141249,
-       "name": "Vete"
-      },
-      {
-       "id": 338893724,
-       "meals_id": 760141249,
-       "name": "Råg"
-      },
-      {
-       "id": 338893725,
-       "meals_id": 760141249,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt med ost och vörtbröd",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 338893727,
-       "meals_id": 760141251,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338893728,
-       "meals_id": 760141251,
-       "name": "Vete"
-      },
-      {
-       "id": 338893729,
-       "meals_id": 760141251,
-       "name": "Råg"
-      },
-      {
-       "id": 338893730,
-       "meals_id": 760141251,
-       "name": "Korn"
-      },
-      {
-       "id": 338893731,
-       "meals_id": 760141251,
-       "name": "Laktos"
-      },
-      {
-       "id": 338893732,
-       "meals_id": 760141251,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -147,12 +69,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

@@ -5,61 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köttfärslimpa med brunsås, kokt potatis, lingonsylt och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850641,
-       "meals_id": 760134261,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Fruktsoppa",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850643,
-       "meals_id": 760134275,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Stekt fiskpanett med kall örtsås, kokt potatis och grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850645,
-       "meals_id": 760134280,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -100,7 +49,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -147,6 +96,78 @@
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lutfisk med vitsås, kokt potatis och ärtor",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134850661,
+       "meals_id": 760134398,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Jordgubbstårta",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134850662,
+       "meals_id": 760134407,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Julkorv, kokt, Potatismos, Picklad rödkål, Senap",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134850664,
+       "meals_id": 760134414,
+       "name": "Sås & tillbehör",
+       "color": "brown",
+       "icon": null
+      },
+      {
+       "id": 134850665,
+       "meals_id": 760134414,
+       "name": "Sallad, grönsaker och råkost",
+       "color": "green",
+       "icon": null
+      },
+      {
+       "id": 134850666,
+       "meals_id": 760134414,
+       "name": "Potatis och rotfrukter",
+       "color": "green",
+       "icon": "carrot"
+      },
+      {
+       "id": 134850667,
+       "meals_id": 760134414,
+       "name": "Korv",
+       "color": "deep-orange",
+       "icon": "pork"
       }
      ]
     }

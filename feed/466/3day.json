@@ -5,83 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pastagratäng med pannoumi",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338902467,
-       "meals_id": 760157418,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338902468,
-       "meals_id": 760157418,
-       "name": "Vete"
-      },
-      {
-       "id": 338902469,
-       "meals_id": 760157418,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338902470,
-       "meals_id": 760157418,
-       "name": "Senap"
-      },
-      {
-       "id": 338902471,
-       "meals_id": 760157418,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pastagratäng med skinka",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338902472,
-       "meals_id": 760157419,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338902473,
-       "meals_id": 760157419,
-       "name": "Senap"
-      },
-      {
-       "id": 338902474,
-       "meals_id": 760157419,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338902475,
-       "meals_id": 760157419,
-       "name": "Selleri"
-      },
-      {
-       "id": 338902476,
-       "meals_id": 760157419,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -100,12 +27,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

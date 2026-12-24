@@ -5,52 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Panerad fisk, kallsås, potatis",
-     "type": "Lunch ML",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Varmkorv med mos, gurksallad",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 338889073,
-       "meals_id": 760136407,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338889074,
-       "meals_id": 760136407,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338889075,
-       "meals_id": 760136407,
-       "name": "Senap"
-      },
-      {
-       "id": 338889076,
-       "meals_id": 760136407,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -96,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -161,6 +119,60 @@
        "name": "Mjölk"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Janssons frestelse",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 338889131,
+       "meals_id": 760136487,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338889132,
+       "meals_id": 760136487,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338889133,
+       "meals_id": 760136487,
+       "name": "Fisk"
+      },
+      {
+       "id": 338889134,
+       "meals_id": 760136487,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ris a´la malta",
+     "type": "Efterrätt ML",
+     "allergens": [
+      {
+       "id": 338889138,
+       "meals_id": 760136491,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Prinskorv, potatismos",
+     "type": "Middag ML",
+     "allergens": [],
      "labels": []
     }
    ],

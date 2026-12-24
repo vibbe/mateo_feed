@@ -5,80 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar med bacon och karibisk sallad",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 335658984,
-       "meals_id": 755458532,
-       "name": "Senap"
-      },
-      {
-       "id": 335658985,
-       "meals_id": 755458532,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335658986,
-       "meals_id": 755458532,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blandad fruktkräm",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 335658996,
-       "meals_id": 755458539,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Husets kålpudding med brunsås, potatis och blomkål",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 335659004,
-       "meals_id": 755458543,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659005,
-       "meals_id": 755458543,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335659006,
-       "meals_id": 755458543,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 335659007,
-       "meals_id": 755458543,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -140,7 +70,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -224,6 +154,81 @@
       {
        "id": 335659058,
        "meals_id": 755458615,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Revbensspjäll, gräddsås, potatis, bukettgrönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 335659076,
+       "meals_id": 755458647,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659077,
+       "meals_id": 755458647,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 335659078,
+       "meals_id": 755458647,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mjuk pepparkaka med vispad grädde",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 335659079,
+       "meals_id": 755458651,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659080,
+       "meals_id": 755458651,
+       "name": "Ägg"
+      },
+      {
+       "id": 335659081,
+       "meals_id": 755458651,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 335659082,
+       "meals_id": 755458651,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kalvsylta, rödbetssallad, potatis, grönsallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 335659085,
+       "meals_id": 755458661,
+       "name": "Senap"
+      },
+      {
+       "id": 335659086,
+       "meals_id": 755458661,
        "name": "Mjölk"
       }
      ],

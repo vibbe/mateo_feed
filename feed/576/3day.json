@@ -5,37 +5,10 @@
  "organization": "Älvkarleby",
  "organizationSlug": "alvkarleby",
  "county": "Uppsala län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Raggmunk med lingonsylt och keso",
-     "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Blodpudding och lingonsylt",
-     "type": " ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Grönsaker, bröd och dryck",
-     "type": "  ",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -54,12 +27,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
+   "deviation": "Jullov",
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
    "deviation": "Jullov",
    "meals": [],
    "relative": "tomorrow",

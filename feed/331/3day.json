@@ -5,44 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338891455,
-       "meals_id": 760139008,
-       "name": "Fisk"
-      },
-      {
-       "id": 338891456,
-       "meals_id": 760139008,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134851565,
-       "meals_id": 760139008,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -74,13 +40,21 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
    "deviation": "Jul afton",
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": "Jul dag",
    "meals": [],
    "relative": "tomorrow",
    "missing": false

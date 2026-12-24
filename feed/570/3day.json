@@ -5,48 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korvstroganoff, ris",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338884781,
-       "meals_id": 760131290,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ananasgratinerad kassler, potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338884782,
-       "meals_id": 760131293,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338884783,
-       "meals_id": 760131293,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -117,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -182,6 +144,60 @@
        "name": "Mjölk"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Janssons frestelse",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338884820,
+       "meals_id": 760131359,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338884821,
+       "meals_id": 760131359,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338884822,
+       "meals_id": 760131359,
+       "name": "Fisk"
+      },
+      {
+       "id": 338884823,
+       "meals_id": 760131359,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ris a´la malta",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 338884824,
+       "meals_id": 760131365,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Prinskorv, potatismos",
+     "type": "Middag",
+     "allergens": [],
      "labels": []
     }
    ],

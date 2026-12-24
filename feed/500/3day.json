@@ -5,51 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk kebabskavsgryta samt havreris",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338903691,
-       "meals_id": 760158933,
-       "name": "Vete"
-      },
-      {
-       "id": 338903692,
-       "meals_id": 760158933,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338903693,
-       "meals_id": 760158933,
-       "name": "Havre"
-      },
-      {
-       "id": 338903694,
-       "meals_id": 760158933,
-       "name": "Råg"
-      },
-      {
-       "id": 338903695,
-       "meals_id": 760158933,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -62,7 +21,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -87,6 +46,37 @@
       {
        "id": 338903698,
        "meals_id": 760158940,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Juldagen",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 338903699,
+       "meals_id": 760158946,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338903700,
+       "meals_id": 760158946,
+       "name": "Ägg"
+      },
+      {
+       "id": 338903701,
+       "meals_id": 760158946,
        "name": "Spannmål som innehåller gluten"
       }
      ],

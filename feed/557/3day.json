@@ -5,85 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt fläsk med löksås och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338897589,
-       "meals_id": 760146623,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338897590,
-       "meals_id": 760146623,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vaniljkvarg med äppelkompott",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 338897591,
-       "meals_id": 760146627,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338897592,
-       "meals_id": 760146627,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pastagratäng med skinka",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338897593,
-       "meals_id": 760146629,
-       "name": "Vete"
-      },
-      {
-       "id": 338897594,
-       "meals_id": 760146629,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338897595,
-       "meals_id": 760146629,
-       "name": "Senap"
-      },
-      {
-       "id": 338897596,
-       "meals_id": 760146629,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338897597,
-       "meals_id": 760146629,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -146,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -206,6 +131,91 @@
        "id": 338897625,
        "meals_id": 760146688,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Jullunch",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338897626,
+       "meals_id": 760146703,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338897627,
+       "meals_id": 760146703,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338897628,
+       "meals_id": 760146703,
+       "name": "Senap"
+      },
+      {
+       "id": 338897629,
+       "meals_id": 760146703,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mjuk pepparkaka med lingongrädde",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 338897630,
+       "meals_id": 760146706,
+       "name": "Ägg"
+      },
+      {
+       "id": 338897631,
+       "meals_id": 760146706,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338897632,
+       "meals_id": 760146706,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Janssons frestelse",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338897638,
+       "meals_id": 760146714,
+       "name": "Fisk"
+      },
+      {
+       "id": 338897639,
+       "meals_id": 760146714,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338897640,
+       "meals_id": 760146714,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338897641,
+       "meals_id": 760146714,
+       "name": "Vete"
       }
      ],
      "labels": []

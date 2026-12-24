@@ -5,48 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korvstroganoff, ris",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 338887020,
-       "meals_id": 760133934,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ananasgratinerad kassler, potatis",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 338887035,
-       "meals_id": 760133941,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338887036,
-       "meals_id": 760133941,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -117,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -182,6 +144,50 @@
        "name": "Mjölk"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Janssons frestelse",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 338887127,
+       "meals_id": 760133994,
+       "name": "Fisk"
+      },
+      {
+       "id": 338887128,
+       "meals_id": 760133994,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ris a´la malta",
+     "type": "Efterrätt ML",
+     "allergens": [
+      {
+       "id": 338887132,
+       "meals_id": 760133996,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Prinskorv, potatismos",
+     "type": "Middag ML",
+     "allergens": [],
      "labels": []
     }
    ],

@@ -5,98 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegetarisk Schnizel",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338903159,
-       "meals_id": 760158216,
-       "name": "Vete"
-      },
-      {
-       "id": 338903160,
-       "meals_id": 760158216,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338903161,
-       "meals_id": 760158216,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338903162,
-       "meals_id": 760158216,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338903163,
-       "meals_id": 760158216,
-       "name": "Ägg"
-      },
-      {
-       "id": 338903164,
-       "meals_id": 760158216,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fiskpanetter med kokt potatis och kall sås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338903165,
-       "meals_id": 760158217,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338903166,
-       "meals_id": 760158217,
-       "name": "Ägg"
-      },
-      {
-       "id": 338903167,
-       "meals_id": 760158217,
-       "name": "Senap"
-      },
-      {
-       "id": 338903168,
-       "meals_id": 760158217,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338903169,
-       "meals_id": 760158217,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338903170,
-       "meals_id": 760158217,
-       "name": "Vete"
-      },
-      {
-       "id": 338903171,
-       "meals_id": 760158217,
-       "name": "Fisk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -109,12 +21,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

@@ -5,66 +5,10 @@
  "organization": "Tierp",
  "organizationSlug": "tierp",
  "county": "Uppsala län",
- "today": "2026-12-23",
- "built": "2026-12-23T03:15:45+00:00",
+ "today": "2026-12-24",
+ "built": "2026-12-24T03:09:42+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rösti med keso, lingonsylt",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 338889126,
-       "meals_id": 760136464,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134851015,
-       "meals_id": 760136464,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Kökets val , Blodpudding med lingonsylt",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 338889127,
-       "meals_id": 760136471,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134851016,
-       "meals_id": 760136471,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      },
-      {
-       "id": 134851017,
-       "meals_id": 760136471,
-       "name": "Köket väljer",
-       "color": "teal",
-       "icon": "coffee"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-23",
    "weekday": "Onsdag",
@@ -99,12 +43,20 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",
