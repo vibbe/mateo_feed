@@ -6,103 +6,119 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingköttbullar med makaroner, ketchup",
+     "name": "Pasta med skinksås",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353234601,
+       "meals_id": 780638123,
+       "name": "Vete"
+      },
+      {
+       "id": 353234602,
+       "meals_id": 780638123,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353234603,
+       "meals_id": 780638123,
+       "name": "Senap"
+      },
+      {
+       "id": 353234604,
+       "meals_id": 780638123,
+       "name": "Sojabönor"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "potatisbullar, keso, lingonsylt",
+     "name": "Fiskburgare med brod, dressing, potatismos",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353234605,
+       "meals_id": 780638130,
+       "name": "Vete"
+      },
+      {
+       "id": 353234606,
+       "meals_id": 780638130,
+       "name": "Fisk"
+      },
+      {
+       "id": 353234607,
+       "meals_id": 780638130,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tunna pannkakor med sylt och grädde",
+     "name": "Stekt kycklinglårfilé, bearnaisesås, potatisgratäng",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338901009,
-       "meals_id": 760154610,
+       "id": 353234608,
+       "meals_id": 780638134,
        "name": "Mjölk"
       },
       {
-       "id": 338901010,
-       "meals_id": 760154610,
-       "name": "Vete"
-      },
-      {
-       "id": 338901011,
-       "meals_id": 760154610,
-       "name": "Ägg"
-      },
-      {
-       "id": 338901012,
-       "meals_id": 760154610,
-       "name": "Laktos"
-      },
-      {
-       "id": 338901013,
-       "meals_id": 760154610,
+       "id": 353234609,
+       "meals_id": 780638134,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 338901014,
-       "meals_id": 760154610,
-       "name": "Korn"
+       "id": 353234610,
+       "meals_id": 780638134,
+       "name": "Selleri"
       }
      ],
      "labels": []
     },
     {
-     "name": "GOD JUL!",
+     "name": "Gott Nytt År!",
      "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338901015,
-       "meals_id": 760154611,
-       "name": "Havre"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
-   "deviation": null,
+   "deviation": "Nyårsafton",
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
-   "deviation": null,
+   "deviation": "Nyårsdagen",
    "meals": []
   }
  ]

@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
  "range": {
-  "from": "2026-12-17",
-  "to": "2026-12-27"
+  "from": "2026-12-24",
+  "to": "2027-01-03"
  },
  "source": "https://meny-api.mateo.se/api/v1",
  "units": [
@@ -12818,6 +12818,62 @@
    "json3day": "https://vibbe.github.io/mateo_feed/feed/1231/3day.json",
    "rss3day": "https://vibbe.github.io/mateo_feed/feed/1231/3day.xml",
    "page": "https://meny.mateo.se/varberg/1231",
+   "stale": false
+  },
+  {
+   "id": 1232,
+   "name": "Skolmat Huvudenhet",
+   "type": "school",
+   "organization": "Filipstad",
+   "organizationSlug": "filipstad",
+   "county": "Värmlands län",
+   "json": "https://vibbe.github.io/mateo_feed/feed/1232/week.json",
+   "rss": "https://vibbe.github.io/mateo_feed/feed/1232/rss.xml",
+   "json3day": "https://vibbe.github.io/mateo_feed/feed/1232/3day.json",
+   "rss3day": "https://vibbe.github.io/mateo_feed/feed/1232/3day.xml",
+   "page": "https://meny.mateo.se/filipstad/1232",
+   "stale": false
+  },
+  {
+   "id": 1233,
+   "name": "Äldreomsorg/hemtjänst huvudenhet",
+   "type": "retirementhome",
+   "organization": "Filipstad",
+   "organizationSlug": "filipstad",
+   "county": "Värmlands län",
+   "json": "https://vibbe.github.io/mateo_feed/feed/1233/week.json",
+   "rss": "https://vibbe.github.io/mateo_feed/feed/1233/rss.xml",
+   "json3day": "https://vibbe.github.io/mateo_feed/feed/1233/3day.json",
+   "rss3day": "https://vibbe.github.io/mateo_feed/feed/1233/3day.xml",
+   "page": "https://meny.mateo.se/filipstad/1233",
+   "stale": false
+  },
+  {
+   "id": 1234,
+   "name": "Nordmarks skola",
+   "type": "school",
+   "organization": "Filipstad",
+   "organizationSlug": "filipstad",
+   "county": "Värmlands län",
+   "json": "https://vibbe.github.io/mateo_feed/feed/1234/week.json",
+   "rss": "https://vibbe.github.io/mateo_feed/feed/1234/rss.xml",
+   "json3day": "https://vibbe.github.io/mateo_feed/feed/1234/3day.json",
+   "rss3day": "https://vibbe.github.io/mateo_feed/feed/1234/3day.xml",
+   "page": "https://meny.mateo.se/filipstad/1234",
+   "stale": false
+  },
+  {
+   "id": 1235,
+   "name": "Stålvalla skolan",
+   "type": "school",
+   "organization": "Filipstad",
+   "organizationSlug": "filipstad",
+   "county": "Värmlands län",
+   "json": "https://vibbe.github.io/mateo_feed/feed/1235/week.json",
+   "rss": "https://vibbe.github.io/mateo_feed/feed/1235/rss.xml",
+   "json3day": "https://vibbe.github.io/mateo_feed/feed/1235/3day.json",
+   "rss3day": "https://vibbe.github.io/mateo_feed/feed/1235/3day.xml",
+   "page": "https://meny.mateo.se/filipstad/1235",
    "stale": false
   }
  ]

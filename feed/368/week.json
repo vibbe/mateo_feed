@@ -6,158 +6,14 @@
  "organizationSlug": "tierp",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ost och broccolisås med pasta",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 338884478,
-       "meals_id": 760130841,
-       "name": "Vete"
-      },
-      {
-       "id": 338884479,
-       "meals_id": 760130841,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338884480,
-       "meals_id": 760130841,
-       "name": "Senap"
-      },
-      {
-       "id": 338884481,
-       "meals_id": 760130841,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338884482,
-       "meals_id": 760130841,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338884483,
-       "meals_id": 760130841,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338884484,
-       "meals_id": 760130841,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850143,
-       "meals_id": 760130841,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Köttfärssås* med kokt pasta",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 338884492,
-       "meals_id": 760130850,
-       "name": "Vete"
-      },
-      {
-       "id": 338884493,
-       "meals_id": 760130850,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338884494,
-       "meals_id": 760130850,
-       "name": "Senap"
-      },
-      {
-       "id": 338884495,
-       "meals_id": 760130850,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338884496,
-       "meals_id": 760130850,
-       "name": "Nötter"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850144,
-       "meals_id": 760130850,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rösti med keso, lingonsylt",
-     "type": "Alt1",
-     "allergens": [
-      {
-       "id": 338884529,
-       "meals_id": 760130879,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850145,
-       "meals_id": 760130879,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Blodpudding med lingonsylt",
-     "type": "Alt2",
-     "allergens": [
-      {
-       "id": 338884530,
-       "meals_id": 760130887,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850146,
-       "meals_id": 760130887,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
@@ -166,8 +22,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850147,
-       "meals_id": 760130907,
+       "id": 138162760,
+       "meals_id": 780616723,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -180,8 +36,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850148,
-       "meals_id": 760130912,
+       "id": 138162761,
+       "meals_id": 780616729,
        "name": "Köket väljer",
        "color": "teal",
        "icon": "coffee"
@@ -191,13 +47,83 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val av vegetariskt",
+     "type": "Alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162765,
+       "meals_id": 780616748,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162767,
+       "meals_id": 780616758,
+       "name": "Köket väljer",
+       "color": "teal",
+       "icon": "coffee"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kökets val av vegetariskt",
+     "type": "Alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162768,
+       "meals_id": 780616777,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162770,
+       "meals_id": 780616786,
+       "name": "Köket väljer",
+       "color": "teal",
+       "icon": "coffee"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

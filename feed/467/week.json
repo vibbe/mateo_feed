@@ -6,35 +6,23 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatisbullar med Lingon.",
+     "name": "Stängt",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338902519,
-       "meals_id": 760157505,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Potatisbullar med Lingon.",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338902520,
-       "meals_id": 760157506,
+       "id": 353235975,
+       "meals_id": 780640743,
        "name": "Mjölk"
       }
      ],
@@ -43,29 +31,17 @@
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tunnpannkaka med Bär beredning.",
+     "name": "Stängt",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338902521,
-       "meals_id": 760157512,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Tunnpannkaka med Bär beredning.",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338902522,
-       "meals_id": 760157513,
+       "id": 353235976,
+       "meals_id": 780640748,
        "name": "Mjölk"
       }
      ],
@@ -74,29 +50,17 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Green Nuggets med havreris & vitlöksdressing.",
+     "name": "Stängt",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338902523,
-       "meals_id": 760157520,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Green Nuggets med havreris & vitlöksdressing.",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338902524,
-       "meals_id": 760157522,
+       "id": 353235977,
+       "meals_id": 780640753,
        "name": "Mjölk"
       }
      ],
@@ -105,16 +69,42 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Gott Nytt År.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235978,
+       "meals_id": 780640759,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "God Fortsättning.",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235979,
+       "meals_id": 780640763,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

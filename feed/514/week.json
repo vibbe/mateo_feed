@@ -6,45 +6,91 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Bulgurpytt med bönor och rotfrukter",
+     "name": "Green nuggets serveras med ris och sweet chili",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kycklingnuggets serveras med ris och sweet chili",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pizzabuffé",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338904511,
-       "meals_id": 760159924,
-       "name": "Vete"
-      },
-      {
-       "id": 338904512,
-       "meals_id": 760159924,
-       "name": "Senap"
-      },
-      {
-       "id": 338904513,
-       "meals_id": 760159924,
-       "name": "Sojabönor"
+       "id": 353237746,
+       "meals_id": 780643114,
+       "name": "Mjölk"
       }
      ],
      "labels": []
     },
     {
-     "name": "Krämig kycklinggryta med kokos, serveras med ris",
+     "name": "Pizzabuffé",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338904514,
-       "meals_id": 760159925,
+       "id": 353237747,
+       "meals_id": 780643115,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "STÄNGT",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353237748,
+       "meals_id": 780643120,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "STÄNGT",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353237749,
+       "meals_id": 780643121,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
@@ -53,99 +99,32 @@
    ]
   },
   {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Morotsbollar serveras med kokt potatis och sås",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Leverbiff serveras med kokt potatis och brunsås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338904515,
-       "meals_id": 760159930,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338904516,
-       "meals_id": 760159930,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Oumpf serveras med grönsaker, tortilla, dressingar",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338904517,
-       "meals_id": 760159935,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338904518,
-       "meals_id": 760159935,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pulled pork serveras med grönsaker, tortilla, dressingar",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "STÄNGT",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "STÄNGT",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
      "name": "STÄNGT",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353237750,
+       "meals_id": 780643127,
+       "name": "Mjölk"
+      }
+     ],
      "labels": []
     },
     {
      "name": "STÄNGT",
      "type": "Dagens 2",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353237751,
+       "meals_id": 780643129,
+       "name": "Mjölk"
+      }
+     ],
      "labels": []
     }
    ]

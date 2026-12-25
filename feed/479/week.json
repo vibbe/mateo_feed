@@ -6,92 +6,39 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kroppkakor med lingon",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338903637,
-       "meals_id": 760158831,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pastagratäng",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338903638,
-       "meals_id": 760158836,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338903639,
-       "meals_id": 760158836,
-       "name": "Senap"
-      },
-      {
-       "id": 338903640,
-       "meals_id": 760158836,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338903641,
-       "meals_id": 760158836,
-       "name": "Selleri"
-      },
-      {
-       "id": 338903642,
-       "meals_id": 760158836,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
    "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": "Nyårsafton",
+   "meals": []
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": "Nyårsdagen",
    "meals": []
   }
  ]

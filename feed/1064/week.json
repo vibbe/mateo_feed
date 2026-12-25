@@ -6,52 +6,38 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pasta med köttfärssås",
+     "name": "Fläskköttgryta med apelsin och rotfrukter samt kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 134852366,
-       "meals_id": 760143067,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
+       "id": 138169437,
+       "meals_id": 780656880,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
     },
     {
-     "name": "Lasagne",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852367,
-       "meals_id": 760143069,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Bärkräm med gräddmjölk",
+     "name": "Chokladpudding med gräddklick",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 134852369,
-       "meals_id": 760143074,
+       "id": 138169438,
+       "meals_id": 780656884,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -59,97 +45,34 @@
      ]
     },
     {
-     "name": "Omelett med svampstuvning",
+     "name": "Stuvade morötter med köttbullar",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 134852372,
-       "meals_id": 760143077,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
+       "id": 138169440,
+       "meals_id": 780656890,
+       "name": "Tillbehör",
+       "color": "blue",
+       "icon": "pot"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatis- och purjolökssoppa med husets bröd",
+     "name": "Korvstubbar med potatismos",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 134852375,
-       "meals_id": 760143092,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    },
-    {
-     "name": "Fiskgratäng med raitatäcke och kokt potatis",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852376,
-       "meals_id": 760143093,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Persikor med gräddklick",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852378,
-       "meals_id": 760143096,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Risgrynsgröt",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852379,
-       "meals_id": 760143099,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korv Stroganoff med ris",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134852383,
-       "meals_id": 760143118,
+       "id": 138169443,
+       "meals_id": 780656903,
        "name": "Korv",
        "color": "pink",
        "icon": null
@@ -157,13 +80,13 @@
      ]
     },
     {
-     "name": "Hallonpaj med saffranssmul och vaniljsås",
+     "name": "Äppelkräm med gräddmjölk",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 134852385,
-       "meals_id": 760143120,
+       "id": 138169444,
+       "meals_id": 780656905,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -171,13 +94,62 @@
      ]
     },
     {
-     "name": "Liten landgång",
+     "name": "Mannagrynsgröt",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 134852386,
-       "meals_id": 760143124,
+       "id": 138169445,
+       "meals_id": 780656910,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgratäng bonjour med kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138169448,
+       "meals_id": 780656925,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Lingongrädde med pepparkakssmul",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138169450,
+       "meals_id": 780656931,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Ägg- och sillsmörgås",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138169452,
+       "meals_id": 780656935,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
@@ -187,24 +159,32 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Varm jultallrik",
+     "name": "Fläskytterfilé med rödvinssås och klyftpotatis",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": []
+     "labels": [
+      {
+       "id": 138169456,
+       "meals_id": 780656950,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
     },
     {
-     "name": "Ris á la Malta med saftsås",
+     "name": "Chokladterrin",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 134852389,
-       "meals_id": 760143139,
+       "id": 138169458,
+       "meals_id": 780656954,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -212,40 +192,48 @@
      ]
     },
     {
-     "name": "Kall jultallrik",
+     "name": "Ostbricka de luxe",
      "type": "Kvällsmat",
      "allergens": [],
-     "labels": []
+     "labels": [
+      {
+       "id": 138169459,
+       "meals_id": 780656961,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
     }
    ]
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ångad torskrygg med vitvinssås och kokt potatis",
+     "name": "Portergryta med kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 134852397,
-       "meals_id": 760143163,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
+       "id": 138169461,
+       "meals_id": 780656972,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     },
     {
-     "name": "Lingonpannacotta",
+     "name": "Saffransrutor med frosting",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 134852398,
-       "meals_id": 760143169,
+       "id": 138169463,
+       "meals_id": 780656980,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -253,16 +241,16 @@
      ]
     },
     {
-     "name": "Grönkålspaj",
+     "name": "Högsbosoppa med mjukt bröd",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 134852399,
-       "meals_id": 760143171,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
+       "id": 138169465,
+       "meals_id": 780656988,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
       }
      ]
     }

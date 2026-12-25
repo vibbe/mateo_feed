@@ -6,217 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-17",
-  "to": "2026-12-27"
+  "from": "2026-12-24",
+  "to": "2027-01-03"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer vegetariskt",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Specialkost",
-     "type": "Egen meny",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnspannkaka",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338899682,
-       "meals_id": 760152473,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338899683,
-       "meals_id": 760152473,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338899684,
-       "meals_id": 760152473,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Specialkost",
-     "type": "Egen meny",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Halloumistroganoff och ris",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338899685,
-       "meals_id": 760152482,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Korvstroganoff och ris",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338899686,
-       "meals_id": 760152484,
-       "name": "Senap"
-      },
-      {
-       "id": 338899687,
-       "meals_id": 760152484,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338899688,
-       "meals_id": 760152484,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Specialkost",
-     "type": "Egen meny",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Blomkålssoppa",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338899689,
-       "meals_id": 760152493,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklingsoppa",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338899690,
-       "meals_id": 760152495,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338899691,
-       "meals_id": 760152495,
-       "name": "Vete"
-      },
-      {
-       "id": 338899692,
-       "meals_id": 760152495,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338899693,
-       "meals_id": 760152495,
-       "name": "Råg"
-      },
-      {
-       "id": 338899694,
-       "meals_id": 760152495,
-       "name": "Korn"
-      },
-      {
-       "id": 338899695,
-       "meals_id": 760152495,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Specialkost",
-     "type": "Egen meny",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338899696,
-       "meals_id": 760152504,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Specialkost",
-     "type": "Egen meny",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -237,6 +31,168 @@
   },
   {
    "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegburgare",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353233397,
+       "meals_id": 780636245,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353233398,
+       "meals_id": 780636245,
+       "name": "Sesamfrön"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Parisare",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353233399,
+       "meals_id": 780636247,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353233400,
+       "meals_id": 780636247,
+       "name": "Sesamfrön"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Specialkost",
+     "type": "Egen meny",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegoboll och makaroner",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar och makaroner",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353233401,
+       "meals_id": 780636254,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353233402,
+       "meals_id": 780636254,
+       "name": "Senap"
+      },
+      {
+       "id": 353233403,
+       "meals_id": 780636254,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Specialkost",
+     "type": "Egen meny",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Tunna pannkakor",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353233404,
+       "meals_id": 780636258,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353233405,
+       "meals_id": 780636258,
+       "name": "Vete"
+      },
+      {
+       "id": 353233406,
+       "meals_id": 780636258,
+       "name": "Ägg"
+      },
+      {
+       "id": 353233407,
+       "meals_id": 780636258,
+       "name": "Laktos"
+      },
+      {
+       "id": 353233408,
+       "meals_id": 780636258,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353233409,
+       "meals_id": 780636258,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Specialkost",
+     "type": "Egen meny",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-03",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

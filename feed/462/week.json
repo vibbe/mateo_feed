@@ -6,61 +6,66 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Vegetarisk schnitzel med kokt potatis och brunsås",
+     "name": "Ugnsstekt sojakorv med pasta",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338902165,
-       "meals_id": 760156989,
-       "name": "Mjölk"
+       "id": 353235611,
+       "meals_id": 780640184,
+       "name": "Sojabönor"
       },
       {
-       "id": 338902166,
-       "meals_id": 760156989,
+       "id": 353235612,
+       "meals_id": 780640184,
        "name": "Vete"
       },
       {
-       "id": 338902167,
-       "meals_id": 760156989,
+       "id": 353235613,
+       "meals_id": 780640184,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 338902168,
-       "meals_id": 760156989,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 353235614,
+       "meals_id": 780640184,
+       "name": "Senap"
       }
      ],
      "labels": []
     },
     {
-     "name": "Leverbiff med brunsås och kokt potatis",
+     "name": "Ugnsstekt falukorv med pasta",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338902169,
-       "meals_id": 760156992,
-       "name": "Mjölk"
+       "id": 353235615,
+       "meals_id": 780640186,
+       "name": "Vete"
       },
       {
-       "id": 338902170,
-       "meals_id": 760156992,
-       "name": "Ägg"
+       "id": 353235616,
+       "meals_id": 780640186,
+       "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 338902171,
-       "meals_id": 760156992,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 353235617,
+       "meals_id": 780640186,
+       "name": "Senap"
+      },
+      {
+       "id": 353235618,
+       "meals_id": 780640186,
+       "name": "Sojabönor"
       }
      ],
      "labels": []
@@ -68,17 +73,74 @@
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Risgrynsgröt med mjukt bröd och pålägg",
+     "name": "Spenatpinnar med kokt potatis och remouladsås",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338902172,
-       "meals_id": 760156999,
+       "id": 353235619,
+       "meals_id": 780640190,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353235620,
+       "meals_id": 780640190,
+       "name": "Laktos"
+      },
+      {
+       "id": 353235621,
+       "meals_id": 780640190,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235622,
+       "meals_id": 780640190,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353235623,
+       "meals_id": 780640190,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskpanett med kokt potatis och remouladsås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353235624,
+       "meals_id": 780640192,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353235625,
+       "meals_id": 780640192,
+       "name": "Vete"
+      },
+      {
+       "id": 353235626,
+       "meals_id": 780640192,
+       "name": "Fisk"
+      },
+      {
+       "id": 353235627,
+       "meals_id": 780640192,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235628,
+       "meals_id": 780640192,
+       "name": "Senap"
+      },
+      {
+       "id": 353235629,
+       "meals_id": 780640192,
        "name": "Mjölk"
       }
      ],
@@ -87,7 +149,7 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
@@ -106,15 +168,15 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
-   "deviation": null,
+   "deviation": "Nyårsafton",
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
-   "deviation": null,
+   "deviation": "Nyårsdagen",
    "meals": []
   }
  ]

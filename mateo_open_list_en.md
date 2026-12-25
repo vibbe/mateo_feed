@@ -6,17 +6,17 @@ The API is undocumented but public and needs no key. It was found in the JS bund
 
 **Feeds:** every unit has a weekly RSS and JSON feed with the coming week's menu, linked in the tables below, and a 3-day feed (yesterday, today, tomorrow) at the same address with `3day.xml` / `3day.json` instead. See the [README](README.md) for details, or [https://vibbe.github.io/mateo_feed/feed/index.json](https://vibbe.github.io/mateo_feed/feed/index.json) for all units in machine-readable form.
 
-**Fetched:** 2026-12-18 (updated automatically every Friday)
+**Fetched:** 2026-12-25 (updated automatically every Friday)
 
 - 22 counties (21 Swedish counties plus "Övrigt", which holds organizations not tied to a county: Mateo)
-- 290 organizations (46 with published units). Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization.
-- **915 units in total**
+- 290 organizations (47 with published units). Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization.
+- **919 units in total**
 
 Units per type:
 
 - Preschool: 396
-- School: 353
-- Retirement home: 87
+- School: 356
+- Retirement home: 88
 - Home care: 25
 - Day program: 22
 - Upper secondary school: 20
@@ -35,7 +35,7 @@ Units per type:
 Example:
 
 ```bash
-curl -s "https://meny-api.mateo.se/api/v1/days/23?from=2026-12-21&to=2026-12-25"
+curl -s "https://meny-api.mateo.se/api/v1/days/23?from=2026-12-28&to=2027-01-01"
 ```
 
 `unitId` in the tables is the id that `/days/{unitId}` takes. It is also the number at the end of the meny.mateo.se URL. The meny.mateo.se links are built from the same id and slug but have not been checked one by one.
@@ -746,7 +746,16 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 
 ## Värmlands län
 
-**Signed up but no units published yet:** Arvika (`arvika`), Eda (`eda`), Filipstad (`filipstad`), Forshaga (`forshaga`), Grums (`grums`), Hagfors (`hagfors`), Hammarö (`hammarö`), Karlstad (`karlstad`), Kil (`kil`), Kristinehamn (`kristinehamn`), Munkfors (`munkfors`), Storfors (`storfors`), Sunne (`sunne`), Säffle (`saffle`), Torsby (`torsby`), Årjäng (`arjang`)
+### Filipstad (`filipstad`, 4 units)
+
+| unitId | Name | Type | Menu | Feed |
+|---:|---|---|---|---|
+| 1234 | Nordmarks skola | School | [meny.mateo.se](https://meny.mateo.se/filipstad/1234) | [RSS](https://vibbe.github.io/mateo_feed/feed/1234/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1234/week.json) |
+| 1232 | Skolmat Huvudenhet | School | [meny.mateo.se](https://meny.mateo.se/filipstad/1232) | [RSS](https://vibbe.github.io/mateo_feed/feed/1232/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1232/week.json) |
+| 1235 | Stålvalla skolan | School | [meny.mateo.se](https://meny.mateo.se/filipstad/1235) | [RSS](https://vibbe.github.io/mateo_feed/feed/1235/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1235/week.json) |
+| 1233 | Äldreomsorg/hemtjänst huvudenhet | Retirement home | [meny.mateo.se](https://meny.mateo.se/filipstad/1233) | [RSS](https://vibbe.github.io/mateo_feed/feed/1233/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1233/week.json) |
+
+**Signed up but no units published yet:** Arvika (`arvika`), Eda (`eda`), Forshaga (`forshaga`), Grums (`grums`), Hagfors (`hagfors`), Hammarö (`hammarö`), Karlstad (`karlstad`), Kil (`kil`), Kristinehamn (`kristinehamn`), Munkfors (`munkfors`), Storfors (`storfors`), Sunne (`sunne`), Säffle (`saffle`), Torsby (`torsby`), Årjäng (`arjang`)
 
 ## Västerbottens län
 

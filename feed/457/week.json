@@ -6,36 +6,52 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatisbullar med lingon",
+     "name": "Blodpudding med lingon",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353235289,
+       "meals_id": 780639566,
+       "name": "Vete"
+      },
+      {
+       "id": 353235290,
+       "meals_id": 780639566,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235291,
+       "meals_id": 780639566,
+       "name": "Råg"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Skavgryta med ärt och bondböna serveras med pasta",
+     "name": "Korvstroganoff med ris",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338901744,
-       "meals_id": 760156325,
+       "id": 353235292,
+       "meals_id": 780639568,
        "name": "Mjölk"
       }
      ],
@@ -44,28 +60,38 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingschnitzel med klyftpotatis med kall sås",
+     "name": "Havets lasagne på lax",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338901745,
-       "meals_id": 760156330,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901746,
-       "meals_id": 760156330,
+       "id": 353235293,
+       "meals_id": 780639570,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 338901747,
-       "meals_id": 760156330,
-       "name": "Selleri"
+       "id": 353235294,
+       "meals_id": 780639570,
+       "name": "Senap"
+      },
+      {
+       "id": 353235295,
+       "meals_id": 780639570,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353235296,
+       "meals_id": 780639570,
+       "name": "Fisk"
+      },
+      {
+       "id": 353235297,
+       "meals_id": 780639570,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -73,13 +99,13 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

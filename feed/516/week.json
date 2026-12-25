@@ -6,70 +6,55 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
+     "name": "Ugnsrostad vegoprinskorv , pasta, senap, ketchup",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353237965,
+       "meals_id": 780643431,
+       "name": "Sojabönor"
+      }
+     ],
      "labels": []
     },
     {
-     "name": "Mustig kycklingsoppa på kokosgrädde med mjuk bröd och ost",
+     "name": "Ugnsstekt kycklingprinskorv , pasta, ketchup, senap",
      "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338904743,
-       "meals_id": 760160303,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338904744,
-       "meals_id": 760160303,
-       "name": "Mjölk"
-      }
-     ],
+     "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Krispiga potatisbullar i ugn, lingonsylt",
+     "name": "Kryddstekt kikärtsbiff, bulgur, vitlöksdressing",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Stekt blodpudding med lingonsylt",
+     "name": "Wokade grönsaker med asiatisk touch",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338904745,
-       "meals_id": 760160309,
-       "name": "Vete"
-      },
-      {
-       "id": 338904746,
-       "meals_id": 760160309,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338904747,
-       "meals_id": 760160309,
-       "name": "Råg"
+       "id": 353237966,
+       "meals_id": 780643438,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
@@ -77,35 +62,43 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Morotsbollar , pommes, ketchup",
+     "name": "Kockens val – dagens utvalda varmrätt",
      "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar , pommes, ketchup",
-     "type": "Dagens 2",
      "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Nytt år",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Röd dag",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   }
  ]
 }

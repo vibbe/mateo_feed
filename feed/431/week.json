@@ -6,46 +6,46 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Halloumistroganoff och ris",
+     "name": "Vegburgare",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338899406,
-       "meals_id": 760151748,
-       "name": "Mjölk"
+       "id": 353233100,
+       "meals_id": 780635591,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353233101,
+       "meals_id": 780635591,
+       "name": "Sesamfrön"
       }
      ],
      "labels": []
     },
     {
-     "name": "Korvstroganoff och ris",
+     "name": "Parisare",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338899407,
-       "meals_id": 760151751,
-       "name": "Senap"
+       "id": 353233102,
+       "meals_id": 780635593,
+       "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 338899408,
-       "meals_id": 760151751,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338899409,
-       "meals_id": 760151751,
-       "name": "Mjölk"
+       "id": 353233103,
+       "meals_id": 780635593,
+       "name": "Sesamfrön"
       }
      ],
      "labels": []
@@ -59,55 +59,34 @@
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Blomkålssoppa",
+     "name": "Vegoboll och makaroner",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338899410,
-       "meals_id": 760151758,
-       "name": "Mjölk"
-      }
-     ],
+     "allergens": [],
      "labels": []
     },
     {
-     "name": "Kycklingsoppa",
+     "name": "Köttbullar och makaroner",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338899411,
-       "meals_id": 760151760,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338899412,
-       "meals_id": 760151760,
-       "name": "Vete"
-      },
-      {
-       "id": 338899413,
-       "meals_id": 760151760,
+       "id": 353233104,
+       "meals_id": 780635603,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 338899414,
-       "meals_id": 760151760,
-       "name": "Råg"
+       "id": 353233105,
+       "meals_id": 780635603,
+       "name": "Senap"
       },
       {
-       "id": 338899415,
-       "meals_id": 760151760,
-       "name": "Korn"
-      },
-      {
-       "id": 338899416,
-       "meals_id": 760151760,
-       "name": "Mjölk"
+       "id": 353233106,
+       "meals_id": 780635603,
+       "name": "Sojabönor"
       }
      ],
      "labels": []
@@ -121,18 +100,43 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Risgrynsgröt",
+     "name": "Tunna pannkakor",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338899417,
-       "meals_id": 760151767,
+       "id": 353233107,
+       "meals_id": 780635610,
        "name": "Mjölk"
+      },
+      {
+       "id": 353233108,
+       "meals_id": 780635610,
+       "name": "Vete"
+      },
+      {
+       "id": 353233109,
+       "meals_id": 780635610,
+       "name": "Ägg"
+      },
+      {
+       "id": 353233110,
+       "meals_id": 780635610,
+       "name": "Laktos"
+      },
+      {
+       "id": 353233111,
+       "meals_id": 780635610,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353233112,
+       "meals_id": 780635610,
+       "name": "Korn"
       }
      ],
      "labels": []
@@ -146,13 +150,13 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

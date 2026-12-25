@@ -6,190 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-17",
-  "to": "2026-12-27"
+  "from": "2026-12-24",
+  "to": "2027-01-03"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Risgrynsgröt med tillbehör mjuktbröd",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt med tillbehör mjuktbröd",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338901055,
-       "meals_id": 760154720,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901056,
-       "meals_id": 760154720,
-       "name": "Vete"
-      },
-      {
-       "id": 338901057,
-       "meals_id": 760154720,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338901058,
-       "meals_id": 760154720,
-       "name": "Senap"
-      },
-      {
-       "id": 338901059,
-       "meals_id": 760154720,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Smått och gott",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901060,
-       "meals_id": 760154726,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338901061,
-       "meals_id": 760154726,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Smått och gott",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338901062,
-       "meals_id": 760154728,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338901063,
-       "meals_id": 760154728,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullov",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullov",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901064,
-       "meals_id": 760154740,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338901065,
-       "meals_id": 760154740,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338901066,
-       "meals_id": 760154740,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullov",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901067,
-       "meals_id": 760154745,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338901068,
-       "meals_id": 760154745,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901069,
-       "meals_id": 760154745,
-       "name": "Vete"
-      },
-      {
-       "id": 338901070,
-       "meals_id": 760154745,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338901071,
-       "meals_id": 760154745,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -224,6 +45,131 @@
   },
   {
    "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "JULLOV",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "JULLOV",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353234644,
+       "meals_id": 780638267,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353234645,
+       "meals_id": 780638267,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "JULLOV",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353234646,
+       "meals_id": 780638276,
+       "name": "Ägg"
+      },
+      {
+       "id": 353234647,
+       "meals_id": 780638276,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353234648,
+       "meals_id": 780638276,
+       "name": "Vete"
+      },
+      {
+       "id": 353234649,
+       "meals_id": 780638276,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353234650,
+       "meals_id": 780638276,
+       "name": "Fisk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "JULLOV",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353234651,
+       "meals_id": 780638279,
+       "name": "Ägg"
+      },
+      {
+       "id": 353234652,
+       "meals_id": 780638279,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "JULLOV",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-03",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

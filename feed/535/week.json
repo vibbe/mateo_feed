@@ -6,32 +6,38 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer vegetariskt",
+     "name": "Kockens vegetariska veckans val",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Pytt i panna",
+     "name": "Ugnsrostad klyftpotatis med krispiga kycklingnuggets",
      "type": "Dagens 2",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353231737,
+       "meals_id": 780632024,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
@@ -42,28 +48,13 @@
      "labels": []
     },
     {
-     "name": "vegetarisk pasta gratäng",
+     "name": "Rotfruktsmedaljong med lingonröra",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338898068,
-       "meals_id": 760147627,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338898069,
-       "meals_id": 760147627,
-       "name": "Vete"
-      },
-      {
-       "id": 338898070,
-       "meals_id": 760147627,
-       "name": "Ägg"
-      },
-      {
-       "id": 338898071,
-       "meals_id": 760147627,
-       "name": "Sojabönor"
+       "id": 353231738,
+       "meals_id": 780632035,
+       "name": "Selleri"
       }
      ],
      "labels": []
@@ -71,7 +62,7 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
@@ -82,21 +73,37 @@
      "labels": []
     },
     {
-     "name": "parisare med bröd",
+     "name": "Köttbullar med stuvade makaroner",
      "type": "Dagens 2",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353231739,
+       "meals_id": 780632051,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353231740,
+       "meals_id": 780632051,
+       "name": "Senap"
+      },
+      {
+       "id": 353231741,
+       "meals_id": 780632051,
+       "name": "Sojabönor"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

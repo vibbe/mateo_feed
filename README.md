@@ -75,18 +75,18 @@ GitHub can delay or drop scheduled runs, sometimes by hours. There are therefore
 ## Overview of Units
 
 <!-- stats:start -->
-The list was last updated on 2026-12-18. It covers **915 units** from 46 organizations. Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization. 290 organizations are registered in the API, but most have not published any units yet.
+The list was last updated on 2026-12-25. It covers **919 units** from 47 organizations. Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization. 290 organizations are registered in the API, but most have not published any units yet.
 
 | Type | Count |
 | :--- | ---: |
 | Preschool | 396 |
-| School | 353 |
-| Retirement home | 87 |
+| School | 356 |
+| Retirement home | 88 |
 | Home care | 25 |
 | Day program | 22 |
 | Upper secondary school | 20 |
 | After-school centre | 12 |
-| **Total** | **915** |
+| **Total** | **919** |
 <!-- stats:end -->
 
 ## Caching & Polling Guidelines

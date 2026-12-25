@@ -6,112 +6,11 @@
  "organizationSlug": "gislaved",
  "county": "Jönköpings län",
  "range": {
-  "from": "2026-12-17",
-  "to": "2026-12-27"
+  "from": "2026-12-24",
+  "to": "2027-01-03"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullunch",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kökets val av rätt",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Belugabolognese med pasta",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134844573,
-       "meals_id": 760098163,
-       "name": "Lakto-ovo-vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tacolåda med bulgur",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134844575,
-       "meals_id": 760098170,
-       "name": "Nötkött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklingsoppa med curry serveras med mjukt bröd",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134844578,
-       "meals_id": 760098181,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -132,6 +31,93 @@
   },
   {
    "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Chili con carne serveras med ris",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162837,
+       "meals_id": 780617184,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sprödbakad fisk serveras med kokt potatis och kall dillsås",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162838,
+       "meals_id": 780617197,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Spenatsoppa med ägghalva serveras med mjukt bröd",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162840,
+       "meals_id": 780617211,
+       "name": "Lakto-ovo-vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": "Nyårsafton",
+   "meals": []
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": "Nyårsdagen",
+   "meals": []
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-03",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

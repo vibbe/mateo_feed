@@ -6,160 +6,27 @@
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Chili con Carne",
+     "name": "Lunchkorv med stuvad vitkål",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 134850346,
-       "meals_id": 760132534,
-       "name": "nötkött",
+       "id": 138162936,
+       "meals_id": 780617942,
+       "name": "Chark",
        "color": "deep-orange",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Ris kokt",
-     "type": "Tillbehör lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850347,
-       "meals_id": 760132541,
-       "name": "Tillbehör",
-       "color": "blue-gray",
        "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Fisk Dugléré",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850349,
-       "meals_id": 760132545,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Potatis kokt",
-     "type": "Tillbehör lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850350,
-       "meals_id": 760132549,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Råkost",
-     "type": "Råkost/sallad",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850352,
-       "meals_id": 760132555,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Varma grönsaker",
-     "type": "Varma grönsaker",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850353,
-       "meals_id": 760132562,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Svartavinbärskräm",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850354,
-       "meals_id": 760132567,
-       "name": "Dessert",
-       "color": "yellow",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Grönsaksbiff med stekt potatis och ananasröra",
-     "type": "Kvällsmål",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850356,
-       "meals_id": 760132569,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Två hamburgare med bröd och dressing",
-     "type": "Veckans kvällsalternativ",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850357,
-       "meals_id": 760132571,
-       "name": "nötkött",
-       "color": "deep-orange",
-       "icon": "meat"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gräslöksfisk med rökt skinka",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850359,
-       "meals_id": 760132594,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
       }
      ]
     },
@@ -169,8 +36,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850361,
-       "meals_id": 760132604,
+       "id": 138162937,
+       "meals_id": 780617947,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -178,13 +45,118 @@
      ]
     },
     {
-     "name": "Köttfärslimpa med plommon smak och gräddsås",
+     "name": "Fiskbullar i dillsås",
      "type": "Lunch 2",
      "allergens": [],
      "labels": [
       {
-       "id": 134850363,
-       "meals_id": 760132613,
+       "id": 138162938,
+       "meals_id": 780617950,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Potatis kokt",
+     "type": "Tillbehör lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162939,
+       "meals_id": 780617955,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Råkost",
+     "type": "Råkost/sallad",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162940,
+       "meals_id": 780617963,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Varma grönsaker",
+     "type": "Varma grönsaker",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162941,
+       "meals_id": 780617966,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Blåbärssoppa med vispad grädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162942,
+       "meals_id": 780617969,
+       "name": "Dessert",
+       "color": "yellow",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Omelett med sparrisstuvning och tomat",
+     "type": "Kvällsmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162943,
+       "meals_id": 780617972,
+       "name": "Äggrätter",
+       "color": "lime",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Två korv med bröd och gurkmajonnäs",
+     "type": "Veckans kvällsalternativ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162944,
+       "meals_id": 780617975,
+       "name": "Chark",
+       "color": "deep-orange",
+       "icon": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar med gräddsås",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162945,
+       "meals_id": 780617996,
        "name": "Färs",
        "color": "red",
        "icon": null
@@ -193,12 +165,40 @@
     },
     {
      "name": "Potatis kokt",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162946,
+       "meals_id": 780617999,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Ost och mandelbakad fisk",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162947,
+       "meals_id": 780618001,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Potatismos",
      "type": "Tillbehör lunch 2",
      "allergens": [],
      "labels": [
       {
-       "id": 134850366,
-       "meals_id": 760132624,
+       "id": 138162948,
+       "meals_id": 780618006,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -211,8 +211,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850367,
-       "meals_id": 760132629,
+       "id": 138162949,
+       "meals_id": 780618013,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -225,8 +225,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850369,
-       "meals_id": 760132632,
+       "id": 138162950,
+       "meals_id": 780618017,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -234,79 +234,57 @@
      ]
     },
     {
-     "name": "Mandariner med vispad grädde och rostad valnöt",
+     "name": "Chokladbiskvi",
      "type": "Dessert",
      "allergens": [],
-     "labels": [
-      {
-       "id": 134850370,
-       "meals_id": 760132637,
-       "name": "Dessert",
-       "color": "yellow",
-       "icon": "dessert"
-      }
-     ]
+     "labels": []
     },
     {
-     "name": "Tre sorters sill med ägg, gräddfil, hårdost, knäckebröd och rödlök",
+     "name": "Raggmunk med tärnat bacon",
      "type": "Kvällsmål",
      "allergens": [],
      "labels": [
       {
-       "id": 134850371,
-       "meals_id": 760132644,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Potatis kokt",
-     "type": "Tillbehör kväll 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850373,
-       "meals_id": 760132655,
-       "name": "Tillbehör",
-       "color": "blue-gray",
+       "id": 138162951,
+       "meals_id": 780618027,
+       "name": "Chark",
+       "color": "deep-orange",
        "icon": null
       }
      ]
     },
     {
-     "name": "Två hamburgare med bröd och dressing",
+     "name": "Två korv med bröd och gurkmajonnäs",
      "type": "Veckans kvällsalternativ",
      "allergens": [],
      "labels": [
       {
-       "id": 134850374,
-       "meals_id": 760132659,
-       "name": "nötkött",
+       "id": 138162952,
+       "meals_id": 780618032,
+       "name": "Chark",
        "color": "deep-orange",
-       "icon": "meat"
+       "icon": null
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Julkorv och senapssås",
+     "name": "Sprödbakad torsk med remouladsås",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 134850376,
-       "meals_id": 760132674,
-       "name": "Chark",
-       "color": "deep-orange",
-       "icon": null
+       "id": 138162953,
+       "meals_id": 780618044,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
       }
      ]
     },
@@ -316,8 +294,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850377,
-       "meals_id": 760132678,
+       "id": 138162954,
+       "meals_id": 780618055,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -325,27 +303,27 @@
      ]
     },
     {
-     "name": "Skaldjurssås med dill",
+     "name": "Ost- och skinksås",
      "type": "Lunch 2",
      "allergens": [],
      "labels": [
       {
-       "id": 134850379,
-       "meals_id": 760132680,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
+       "id": 138162955,
+       "meals_id": 780618067,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
       }
      ]
     },
     {
-     "name": "Bandpasta Linguini",
+     "name": "Fusilli",
      "type": "Tillbehör lunch 2",
      "allergens": [],
      "labels": [
       {
-       "id": 134850381,
-       "meals_id": 760132687,
+       "id": 138162956,
+       "meals_id": 780618073,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -358,8 +336,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850382,
-       "meals_id": 760132694,
+       "id": 138162957,
+       "meals_id": 780618079,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -372,8 +350,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850383,
-       "meals_id": 760132700,
+       "id": 138162958,
+       "meals_id": 780618084,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -381,13 +359,13 @@
      ]
     },
     {
-     "name": "Saffranskaka med björnbärsgrädde",
+     "name": "Körsbärskräm",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 134850385,
-       "meals_id": 760132703,
+       "id": 138162959,
+       "meals_id": 780618092,
        "name": "Dessert",
        "color": "yellow",
        "icon": "dessert"
@@ -395,62 +373,62 @@
      ]
     },
     {
-     "name": "Kalvsylta och rullsylta med rödbetssallad",
+     "name": "Risgrynsgröt och vörtbröd och clementin",
      "type": "Kvällsmål",
      "allergens": [],
      "labels": [
       {
-       "id": 134850386,
-       "meals_id": 760132707,
-       "name": "nötkött",
-       "color": "deep-orange",
-       "icon": "meat"
+       "id": 138162960,
+       "meals_id": 780618099,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": null
       }
      ]
     },
     {
-     "name": "Potatis kokt",
-     "type": "Tillbehör kväll 1",
+     "name": "Två korv med bröd",
+     "type": "Veckans kvällsalternativ",
      "allergens": [],
      "labels": [
       {
-       "id": 134850387,
-       "meals_id": 760132708,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julskinka, prinskorv, köttbullar och rödbetssallad",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850389,
-       "meals_id": 760132721,
+       "id": 138162961,
+       "meals_id": 780618106,
        "name": "Chark",
        "color": "deep-orange",
        "icon": null
       }
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Rödlöksmarinerad kyckling med madeira sås",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162962,
+       "meals_id": 780618123,
+       "name": "Fågel",
+       "color": "amber",
+       "icon": "chicken"
+      }
+     ]
     },
     {
-     "name": "Potatis kokt",
+     "name": "Klyftpotatis",
      "type": "Tillbehör lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 134850390,
-       "meals_id": 760132725,
+       "id": 138162963,
+       "meals_id": 780618129,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -458,13 +436,27 @@
      ]
     },
     {
-     "name": "Ris a la Malta med kryddig körsbärssås",
+     "name": "Varma grönsaker",
+     "type": "Varma grönsaker",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138162964,
+       "meals_id": 780618137,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Chokladmoussetårta",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 134850391,
-       "meals_id": 760132731,
+       "id": 138162965,
+       "meals_id": 780618144,
        "name": "Dessert",
        "color": "yellow",
        "icon": "dessert"
@@ -472,39 +464,23 @@
      ]
     },
     {
-     "name": "Janssons Frestelse med kokt ägg",
+     "name": "Skaldjurspaj, 2 sorters ost, kex och vindruvor",
      "type": "Kvällsmål",
      "allergens": [],
-     "labels": [
-      {
-       "id": 134850393,
-       "meals_id": 760132737,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
+     "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Lutfisk med vit sås",
+     "name": "Varmrökt lax med skarpsås",
      "type": "Lunch 1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 134850396,
-       "meals_id": 760132755,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
+     "labels": []
     },
     {
      "name": "Potatis kokt",
@@ -512,25 +488,11 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850397,
-       "meals_id": 760132762,
+       "id": 138162966,
+       "meals_id": 780618185,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Sejrygg med vit sås",
-     "type": "Lunch 2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134850399,
-       "meals_id": 760132769,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
       }
      ]
     },
@@ -540,8 +502,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850401,
-       "meals_id": 760132780,
+       "id": 138162967,
+       "meals_id": 780618191,
        "name": "Tillbehör",
        "color": "blue-gray",
        "icon": null
@@ -549,13 +511,13 @@
      ]
     },
     {
-     "name": "Kokospäron med ingefärsgrädde",
+     "name": "Citron cheesecake",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 134850402,
-       "meals_id": 760132792,
+       "id": 138162968,
+       "meals_id": 780618198,
        "name": "Dessert",
        "color": "yellow",
        "icon": "dessert"
@@ -563,10 +525,18 @@
      ]
     },
     {
-     "name": "Omelett med räkröra och sallad.",
+     "name": "Potatisbakelse, rostbiff och pastrami med tomatsallad",
      "type": "Kvällsmål",
      "allergens": [],
-     "labels": []
+     "labels": [
+      {
+       "id": 138162969,
+       "meals_id": 780618201,
+       "name": "Chark",
+       "color": "deep-orange",
+       "icon": null
+      }
+     ]
     }
    ]
   }

@@ -6,100 +6,18 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Leverbiff med brunsås och kokt potatis",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901628,
-       "meals_id": 760155881,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901629,
-       "meals_id": 760155881,
-       "name": "Ägg"
-      },
-      {
-       "id": 338901630,
-       "meals_id": 760155881,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tortellinigratäng",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901631,
-       "meals_id": 760155886,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901632,
-       "meals_id": 760155886,
-       "name": "Vete"
-      },
-      {
-       "id": 338901633,
-       "meals_id": 760155886,
-       "name": "Ägg"
-      },
-      {
-       "id": 338901634,
-       "meals_id": 760155886,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Prinskorv med potatismos",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901635,
-       "meals_id": 760155892,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "JulaftonStängt",
+     "name": "Potatisbullar med lingonsylt",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []
@@ -107,12 +25,68 @@
    ]
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar med rostad potatis och brunsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235203,
+       "meals_id": 780639300,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353235204,
+       "meals_id": 780639300,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pasta med ost och skinkssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235205,
+       "meals_id": 780639304,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Nyårsafton stängt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Juldagen Stängt",
+     "name": "Nyårsdag Stängt",
      "type": "Dagens 1",
      "allergens": [],
      "labels": []

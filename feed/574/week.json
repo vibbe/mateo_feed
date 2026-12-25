@@ -6,13 +6,13 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
@@ -21,18 +21,13 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338905780,
-       "meals_id": 760161741,
+       "id": 353239013,
+       "meals_id": 780644990,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 338905781,
-       "meals_id": 760161741,
-       "name": "Selleri"
-      },
-      {
-       "id": 338905782,
-       "meals_id": 760161741,
+       "id": 353239014,
+       "meals_id": 780644990,
        "name": "Mjölk"
       }
      ],
@@ -41,20 +36,36 @@
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
      "name": "Köket väljer",
      "type": "Dagens 2",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 353239015,
+       "meals_id": 780644995,
+       "name": "Selleri"
+      },
+      {
+       "id": 353239016,
+       "meals_id": 780644995,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353239017,
+       "meals_id": 780644995,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
@@ -63,14 +74,19 @@
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 338905783,
-       "meals_id": 760161747,
+       "id": 353239018,
+       "meals_id": 780645002,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353239019,
+       "meals_id": 780645002,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 338905784,
-       "meals_id": 760161747,
-       "name": "Mjölk"
+       "id": 353239020,
+       "meals_id": 780645002,
+       "name": "Selleri"
       }
      ],
      "labels": []
@@ -78,13 +94,13 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

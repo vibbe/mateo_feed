@@ -6,34 +6,39 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Leverbiff med brunsås och kokt potatis",
+     "name": "Ugnsstekt falukorv med pasta",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338904833,
-       "meals_id": 760160490,
-       "name": "Mjölk"
+       "id": 353238057,
+       "meals_id": 780643703,
+       "name": "Vete"
       },
       {
-       "id": 338904834,
-       "meals_id": 760160490,
-       "name": "Ägg"
+       "id": 353238058,
+       "meals_id": 780643703,
+       "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 338904835,
-       "meals_id": 760160490,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 353238059,
+       "meals_id": 780643703,
+       "name": "Senap"
+      },
+      {
+       "id": 353238060,
+       "meals_id": 780643703,
+       "name": "Sojabönor"
       }
      ],
      "labels": []
@@ -41,22 +46,42 @@
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "pasta med rotfruktssås",
+     "name": "Fiskpanett med kokt potatis och remouladsås",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 338904836,
-       "meals_id": 760160495,
-       "name": "Sojabönor"
+       "id": 353238061,
+       "meals_id": 780643707,
+       "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 338904837,
-       "meals_id": 760160495,
+       "id": 353238062,
+       "meals_id": 780643707,
+       "name": "Vete"
+      },
+      {
+       "id": 353238063,
+       "meals_id": 780643707,
+       "name": "Fisk"
+      },
+      {
+       "id": 353238064,
+       "meals_id": 780643707,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353238065,
+       "meals_id": 780643707,
+       "name": "Senap"
+      },
+      {
+       "id": 353238066,
+       "meals_id": 780643707,
        "name": "Mjölk"
       }
      ],
@@ -65,7 +90,7 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
@@ -78,15 +103,15 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
-   "deviation": null,
+   "deviation": "Nyårsafton",
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
-   "deviation": null,
+   "deviation": "Nyårsdagen",
    "meals": []
   }
  ]

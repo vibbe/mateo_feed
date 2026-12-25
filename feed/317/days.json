@@ -6,283 +6,11 @@
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
  "range": {
-  "from": "2026-12-17",
-  "to": "2026-12-27"
+  "from": "2026-12-24",
+  "to": "2027-01-03"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338886387,
-       "meals_id": 760133515,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338886388,
-       "meals_id": 760133515,
-       "name": "Selleri"
-      },
-      {
-       "id": 338886389,
-       "meals_id": 760133515,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338886390,
-       "meals_id": 760133515,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850508,
-       "meals_id": 760133515,
-       "name": "Pastasås/rätt",
-       "color": "deep-purple",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Mjölk med smörgås och pålägg",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 338886394,
-       "meals_id": 760133518,
-       "name": "Vete"
-      },
-      {
-       "id": 338886395,
-       "meals_id": 760133518,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338886396,
-       "meals_id": 760133518,
-       "name": "Havre"
-      },
-      {
-       "id": 338886397,
-       "meals_id": 760133518,
-       "name": "Råg"
-      },
-      {
-       "id": 338886398,
-       "meals_id": 760133518,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850509,
-       "meals_id": 760133518,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338886433,
-       "meals_id": 760133544,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338886434,
-       "meals_id": 760133544,
-       "name": "Selleri"
-      },
-      {
-       "id": 338886435,
-       "meals_id": 760133544,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338886436,
-       "meals_id": 760133544,
-       "name": "Laktos"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850513,
-       "meals_id": 760133544,
-       "name": "Pastasås/rätt",
-       "color": "deep-purple",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Kökets mellanmåls val",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 338886443,
-       "meals_id": 760133552,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338886444,
-       "meals_id": 760133552,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338886445,
-       "meals_id": 760133552,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338886446,
-       "meals_id": 760133552,
-       "name": "Råg"
-      },
-      {
-       "id": 338886447,
-       "meals_id": 760133552,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850515,
-       "meals_id": 760133552,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338886485,
-       "meals_id": 760133568,
-       "name": "Fisk"
-      },
-      {
-       "id": 338886486,
-       "meals_id": 760133568,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850518,
-       "meals_id": 760133568,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338886502,
-       "meals_id": 760133582,
-       "name": "Fisk"
-      },
-      {
-       "id": 338886503,
-       "meals_id": 760133582,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850520,
-       "meals_id": 760133582,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338886533,
-       "meals_id": 760133600,
-       "name": "Fisk"
-      },
-      {
-       "id": 338886534,
-       "meals_id": 760133600,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134850521,
-       "meals_id": 760133600,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -303,6 +31,48 @@
   },
   {
    "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-03",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

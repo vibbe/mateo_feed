@@ -6,117 +6,39 @@
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338891420,
-       "meals_id": 760138977,
-       "name": "Fisk"
-      },
-      {
-       "id": 338891421,
-       "meals_id": 760138977,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134851556,
-       "meals_id": 760138977,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338891455,
-       "meals_id": 760139008,
-       "name": "Fisk"
-      },
-      {
-       "id": 338891456,
-       "meals_id": 760139008,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134851565,
-       "meals_id": 760139008,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "kökets val",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338891489,
-       "meals_id": 760139038,
-       "name": "Fisk"
-      },
-      {
-       "id": 338891490,
-       "meals_id": 760139038,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 134851575,
-       "meals_id": 760139038,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": "Jul afton",
+   "deviation": "Jul lov",
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-01",
    "weekday": "Fredag",
-   "deviation": "Jul dag",
+   "deviation": null,
    "meals": []
   }
  ]

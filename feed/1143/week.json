@@ -6,29 +6,21 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fläskköttsgryta med grönpeppar serveras med ris",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 134854664,
-       "meals_id": 760152266,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
+     "labels": []
     },
     {
      "name": "Kökets vegetariska",
@@ -36,8 +28,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134854665,
-       "meals_id": 760152268,
+       "id": 138171293,
+       "meals_id": 780665117,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,23 +39,15 @@
    ]
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt sejfilé med krispigt pankotäcke serveras med kall sås och potatis",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 134854666,
-       "meals_id": 760152274,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
+     "labels": []
     },
     {
      "name": "Kökets vegetariska",
@@ -71,8 +55,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134854667,
-       "meals_id": 760152276,
+       "id": 138171296,
+       "meals_id": 780665127,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -82,32 +66,24 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pytt i panna med rökt skinka",
+     "name": "Kockens val",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 134854669,
-       "meals_id": 760152281,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
+     "labels": []
     },
     {
-     "name": "Vegetarisk pytt i panna",
+     "name": "Kökets vegetariska",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 134854670,
-       "meals_id": 760152283,
+       "id": 138171303,
+       "meals_id": 780665140,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -117,15 +93,15 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "weekday": "Torsdag",
-   "deviation": "Jul ledigt",
+   "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
-   "deviation": "Jul ledigt",
+   "deviation": null,
    "meals": []
   }
  ]

@@ -6,132 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-17",
-  "to": "2026-12-27"
+  "from": "2026-12-24",
+  "to": "2027-01-03"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "spenatsoppa med ägghalvor vörtbröd och julskinka",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901740,
-       "meals_id": 760156308,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Saffrans Pannkaka med hallon och grädde",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901741,
-       "meals_id": 760156313,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901742,
-       "meals_id": 760156313,
-       "name": "Ägg"
-      },
-      {
-       "id": 338901743,
-       "meals_id": 760156313,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar med lingon",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Skavgryta med ärt och bondböna serveras med pasta",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901744,
-       "meals_id": 760156325,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklingschnitzel med klyftpotatis med kall sås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338901745,
-       "meals_id": 760156330,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338901746,
-       "meals_id": 760156330,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338901747,
-       "meals_id": 760156330,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -152,6 +31,117 @@
   },
   {
    "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding med lingon",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235289,
+       "meals_id": 780639566,
+       "name": "Vete"
+      },
+      {
+       "id": 353235290,
+       "meals_id": 780639566,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235291,
+       "meals_id": 780639566,
+       "name": "Råg"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korvstroganoff med ris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235292,
+       "meals_id": 780639568,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Havets lasagne på lax",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235293,
+       "meals_id": 780639570,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235294,
+       "meals_id": 780639570,
+       "name": "Senap"
+      },
+      {
+       "id": 353235295,
+       "meals_id": 780639570,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353235296,
+       "meals_id": 780639570,
+       "name": "Fisk"
+      },
+      {
+       "id": 353235297,
+       "meals_id": 780639570,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-03",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

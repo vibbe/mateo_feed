@@ -6,41 +6,35 @@
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-21",
-  "to": "2026-12-25"
+  "from": "2026-12-28",
+  "to": "2027-01-01"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "weekday": "Måndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Färsrätt",
+     "name": "Korvrätt",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 134850235,
-       "meals_id": 760131988,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
+       "id": 138167724,
+       "meals_id": 780648787,
+       "name": "Korv",
+       "color": "deep-orange",
+       "icon": "pork"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
@@ -49,8 +43,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 134850240,
-       "meals_id": 760132008,
+       "id": 138167726,
+       "meals_id": 780648802,
        "name": "Fisk & skaldjur",
        "color": "light-blue",
        "icon": "fish"
@@ -60,13 +54,34 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingrätt",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138167729,
+       "meals_id": 780648817,
+       "name": "Kyckling",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

@@ -6,168 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-17",
-  "to": "2026-12-27"
+  "from": "2026-12-24",
+  "to": "2027-01-03"
  },
- "fetched": "2026-12-18T21:14:28+00:00",
+ "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pasta med pastasås vegonara",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338905685,
-       "meals_id": 760161599,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338905686,
-       "meals_id": 760161599,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338905687,
-       "meals_id": 760161599,
-       "name": "Vete"
-      },
-      {
-       "id": 338905688,
-       "meals_id": 760161599,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338905689,
-       "meals_id": 760161599,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pasta med hönssås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338905690,
-       "meals_id": 760161600,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338905691,
-       "meals_id": 760161600,
-       "name": "Senap"
-      },
-      {
-       "id": 338905692,
-       "meals_id": 760161600,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338905693,
-       "meals_id": 760161600,
-       "name": "Selleri"
-      },
-      {
-       "id": 338905694,
-       "meals_id": 760161600,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnspannkaka",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338905695,
-       "meals_id": 760161603,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338905696,
-       "meals_id": 760161603,
-       "name": "Ägg"
-      },
-      {
-       "id": 338905697,
-       "meals_id": 760161603,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-21",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -188,6 +31,96 @@
   },
   {
    "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ugnsbakad falukorv med pasta",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353238866,
+       "meals_id": 780644714,
+       "name": "Vete"
+      },
+      {
+       "id": 353238867,
+       "meals_id": 780644714,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353238868,
+       "meals_id": 780644714,
+       "name": "Senap"
+      },
+      {
+       "id": 353238869,
+       "meals_id": 780644714,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-03",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []
