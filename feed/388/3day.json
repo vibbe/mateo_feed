@@ -5,89 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-24",
- "built": "2026-12-24T03:09:42+00:00",
+ "today": "2026-12-25",
+ "built": "2026-12-25T02:59:09+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Skavgryta, potatismos, tomatsallad",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338896421,
-       "meals_id": 760144883,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338896422,
-       "meals_id": 760144883,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338896423,
-       "meals_id": 760144883,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338896424,
-       "meals_id": 760144883,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Hallonsoppa",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Makaronipudding, broccoli",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338896430,
-       "meals_id": 760144892,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 338896431,
-       "meals_id": 760144892,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338896432,
-       "meals_id": 760144892,
-       "name": "Senap"
-      },
-      {
-       "id": 338896433,
-       "meals_id": 760144892,
-       "name": "Vete"
-      },
-      {
-       "id": 338896434,
-       "meals_id": 760144892,
-       "name": "Ägg"
-      },
-      {
-       "id": 338896435,
-       "meals_id": 760144892,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -190,7 +111,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -255,6 +176,81 @@
        "id": 338896484,
        "meals_id": 760144948,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingfilé, örtsås, potatis, grön grönsaksblandning",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338896501,
+       "meals_id": 760144963,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896502,
+       "meals_id": 760144963,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338896503,
+       "meals_id": 760144963,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lingonfromage",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 338896511,
+       "meals_id": 760144970,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896512,
+       "meals_id": 760144970,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Janssons frestels med ägghalva och ärter",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338896513,
+       "meals_id": 760144980,
+       "name": "Selleri"
+      },
+      {
+       "id": 338896514,
+       "meals_id": 760144980,
+       "name": "Fisk"
+      },
+      {
+       "id": 338896515,
+       "meals_id": 760144980,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338896516,
+       "meals_id": 760144980,
+       "name": "Ägg"
       }
      ],
      "labels": []

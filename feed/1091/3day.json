@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-24",
- "built": "2026-12-24T03:09:42+00:00",
+ "today": "2026-12-25",
+ "built": "2026-12-25T02:59:09+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julkorv & rimmad bog med pepparrotssås samt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855493,
-       "meals_id": 760155964,
-       "name": "Korv",
-       "color": "pink",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Ostkaka med sylt",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855494,
-       "meals_id": 760155966,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Spenatsoppa med ägghalva samt bröd",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855495,
-       "meals_id": 760155968,
-       "name": "Soppa",
-       "color": "green",
-       "icon": "soup"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -108,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -162,6 +111,57 @@
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Torskfilé med bacon, sandefjordssås samt potatismos",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855503,
+       "meals_id": 760155993,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Bärmousse",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855504,
+       "meals_id": 760155994,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Köttbullar & kalvsylta med rödbetssallad samt vörtbröd",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855505,
+       "meals_id": 760155996,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
       }
      ]
     }

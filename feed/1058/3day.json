@@ -5,45 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-24",
- "built": "2026-12-24T03:09:42+00:00",
+ "today": "2026-12-25",
+ "built": "2026-12-25T02:59:09+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Currykycklinggryta med ris",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttkorv med senapssås och kokt potatis",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kanelstekta äpplen med vaniljyoghurt",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 134855061,
-       "meals_id": 760154176,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -56,7 +21,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -78,6 +43,35 @@
       {
        "id": 134855062,
        "meals_id": 760154189,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lutfisk, vit sås, gröna ärtor och kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Citronfromage med vispgrädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 134855063,
+       "meals_id": 760154199,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

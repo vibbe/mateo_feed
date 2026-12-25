@@ -5,63 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-24",
- "built": "2026-12-24T03:09:42+00:00",
+ "today": "2026-12-25",
+ "built": "2026-12-25T02:59:09+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Spenatpinnar med kokt potatis, dressing",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 338905291,
-       "meals_id": 760161111,
-       "name": "Vete"
-      },
-      {
-       "id": 338905292,
-       "meals_id": 760161111,
-       "name": "Fisk"
-      },
-      {
-       "id": 338905293,
-       "meals_id": 760161111,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fiskpanetter med kokt potatis, dressing",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 338905294,
-       "meals_id": 760161113,
-       "name": "Vete"
-      },
-      {
-       "id": 338905295,
-       "meals_id": 760161113,
-       "name": "Fisk"
-      },
-      {
-       "id": 338905296,
-       "meals_id": 760161113,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -90,7 +37,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -121,6 +68,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

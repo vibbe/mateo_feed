@@ -5,83 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-24",
- "built": "2026-12-24T03:09:42+00:00",
+ "today": "2026-12-25",
+ "built": "2026-12-25T02:59:09+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Portergryta, potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338884792,
-       "meals_id": 760131312,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338884793,
-       "meals_id": 760131312,
-       "name": "Korn"
-      },
-      {
-       "id": 338884794,
-       "meals_id": 760131312,
-       "name": "Selleri"
-      },
-      {
-       "id": 338884795,
-       "meals_id": 760131312,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338884796,
-       "meals_id": 760131312,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338884797,
-       "meals_id": 760131312,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Varmkorv med mos, gurksallad",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338884798,
-       "meals_id": 760131315,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 338884799,
-       "meals_id": 760131315,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338884800,
-       "meals_id": 760131315,
-       "name": "Senap"
-      },
-      {
-       "id": 338884801,
-       "meals_id": 760131315,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -147,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -198,6 +125,70 @@
      "name": "Prinskorv, potatismos",
      "type": "Middag",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Revbensspjäll gräddsås kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338884841,
+       "meals_id": 760131386,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338884842,
+       "meals_id": 760131386,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338884843,
+       "meals_id": 760131386,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338884844,
+       "meals_id": 760131386,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "kräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Äggakaka",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338884850,
+       "meals_id": 760131398,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338884851,
+       "meals_id": 760131398,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338884852,
+       "meals_id": 760131398,
+       "name": "Ägg"
+      }
+     ],
      "labels": []
     }
    ],

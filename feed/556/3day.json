@@ -5,69 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-24",
- "built": "2026-12-24T03:09:42+00:00",
+ "today": "2026-12-25",
+ "built": "2026-12-25T02:59:09+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnsstekt falukorv med stuvade makaroner",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 338895681,
-       "meals_id": 760143977,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 338895682,
-       "meals_id": 760143977,
-       "name": "Senap"
-      },
-      {
-       "id": 338895683,
-       "meals_id": 760143977,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 338895684,
-       "meals_id": 760143977,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Svart vinbärskräm med mjölk",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Leverbiff med gräddsås och kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 338895692,
-       "meals_id": 760143982,
-       "name": "Mjölk"
-      },
-      {
-       "id": 338895693,
-       "meals_id": 760143982,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -135,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -215,6 +156,91 @@
        "id": 338895734,
        "meals_id": 760144046,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Julkorv med senapssås, potatismos och blöta",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 338895740,
+       "meals_id": 760144065,
+       "name": "Vete"
+      },
+      {
+       "id": 338895741,
+       "meals_id": 760144065,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338895742,
+       "meals_id": 760144065,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338895743,
+       "meals_id": 760144065,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338895744,
+       "meals_id": 760144065,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lingonfromage",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 338895745,
+       "meals_id": 760144073,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338895746,
+       "meals_id": 760144073,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Revbensspjäll med gräddsås och kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 338895751,
+       "meals_id": 760144078,
+       "name": "Mjölk"
+      },
+      {
+       "id": 338895752,
+       "meals_id": 760144078,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 338895753,
+       "meals_id": 760144078,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 338895754,
+       "meals_id": 760144078,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

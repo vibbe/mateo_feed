@@ -5,74 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-24",
- "built": "2026-12-24T03:09:42+00:00",
+ "today": "2026-12-25",
+ "built": "2026-12-25T02:59:09+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Panerad fisk med stuvad spenat, kokt potatis och rårivna morötter",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 335659008,
-       "meals_id": 755458562,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659009,
-       "meals_id": 755458562,
-       "name": "Fisk"
-      },
-      {
-       "id": 335659010,
-       "meals_id": 755458562,
-       "name": "Vete"
-      },
-      {
-       "id": 335659011,
-       "meals_id": 755458562,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blåbärssoppa",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Gräddstuvad pytt i panna, rödbetor",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 335659025,
-       "meals_id": 755458577,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659026,
-       "meals_id": 755458577,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335659027,
-       "meals_id": 755458577,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -160,7 +96,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -229,6 +165,66 @@
       {
        "id": 335659086,
        "meals_id": 755458661,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Inkokt lax, dillmajonnäs, potatis, ärter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 335659088,
+       "meals_id": 755458683,
+       "name": "Senap"
+      },
+      {
+       "id": 335659089,
+       "meals_id": 755458683,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 335659090,
+       "meals_id": 755458683,
+       "name": "Fisk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ris a´la Malta med saftsås",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 335659091,
+       "meals_id": 755458688,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Prinskorv, omelett, potatis, stuvad grönkål",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 335659095,
+       "meals_id": 755458699,
+       "name": "Ägg"
+      },
+      {
+       "id": 335659096,
+       "meals_id": 755458699,
        "name": "Mjölk"
       }
      ],

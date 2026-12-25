@@ -5,31 +5,10 @@
  "organization": "Lekeberg",
  "organizationSlug": "lekeberg",
  "county": "Örebro län",
- "today": "2026-12-24",
- "built": "2026-12-24T03:09:42+00:00",
+ "today": "2026-12-25",
+ "built": "2026-12-25T02:59:09+00:00",
  "fetched": "2026-12-18T21:14:28+00:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "skink-och broccoligratäng serveras med potatis",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk meny",
-     "type": "Vegetarisk",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torsdag",
@@ -54,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -70,6 +49,33 @@
     },
     {
      "name": "Mjuk pepparkaka med lingongrädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk meny",
+     "type": "Vegetarisk",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": "Annandag jul",
+   "meals": [
+    {
+     "name": "Revbensspjäll serveras med potatis och gräddsås",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Lingonkolapaj",
      "type": "Dessert",
      "allergens": [],
      "labels": []
