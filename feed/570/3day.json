@@ -5,78 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jul buffe",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353218785,
-       "meals_id": 780616655,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353218786,
-       "meals_id": 780616655,
-       "name": "Senap"
-      },
-      {
-       "id": 353218787,
-       "meals_id": 780616655,
-       "name": "Ägg"
-      },
-      {
-       "id": 353218788,
-       "meals_id": 780616655,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353218789,
-       "meals_id": 780616655,
-       "name": "Fisk"
-      },
-      {
-       "id": 353218790,
-       "meals_id": 780616655,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353218791,
-       "meals_id": 780616655,
-       "name": "Råg"
-      },
-      {
-       "id": 353218792,
-       "meals_id": 780616655,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353218793,
-       "meals_id": 780616658,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -128,7 +60,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -187,6 +119,75 @@
        "id": 353218805,
        "meals_id": 780616725,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Persiljerutor, gräddsås, potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353218806,
+       "meals_id": 780616749,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353218807,
+       "meals_id": 780616749,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353218808,
+       "meals_id": 780616749,
+       "name": "Ägg"
+      },
+      {
+       "id": 353218809,
+       "meals_id": 780616749,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353218810,
+       "meals_id": 780616749,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Lingonglaseradpepparkaka",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fisk bordelaise sås kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353218811,
+       "meals_id": 780616760,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353218812,
+       "meals_id": 780616760,
+       "name": "Fisk"
+      },
+      {
+       "id": 353218813,
+       "meals_id": 780616760,
+       "name": "Vete"
       }
      ],
      "labels": []

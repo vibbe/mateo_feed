@@ -5,47 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": "Julafton",
-   "meals": [
-    {
-     "name": "Dopp i grytan, rimmat kött, julkorv, grönkål, potatis, sås",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171670,
-       "meals_id": 780667683,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Ris a la Malta med saftsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171671,
-       "meals_id": 780667684,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -80,7 +43,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -110,6 +73,43 @@
       {
        "id": 138171675,
        "meals_id": 780667701,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgryta med potatis och grönsaker",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171676,
+       "meals_id": 780667705,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Ostkaka med sylt och grädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171677,
+       "meals_id": 780667707,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": "Julafton",
-   "meals": [
-    {
-     "name": "Dopp i grytan, rimmat kött, julkorv, grönkål, potatis, sås",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171607,
-       "meals_id": 780667475,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Ris a la Malta med saftsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171608,
-       "meals_id": 780667478,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Janssons frestelse, köttbullar och prinskorv",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171609,
-       "meals_id": 780667479,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -108,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -152,6 +101,57 @@
       {
        "id": 138171615,
        "meals_id": 780667489,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskgryta med potatis och grönsaker",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171616,
+       "meals_id": 780667495,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Ostkaka med sylt och grädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171617,
+       "meals_id": 780667496,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Kökets crepés",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171618,
+       "meals_id": 780667497,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"

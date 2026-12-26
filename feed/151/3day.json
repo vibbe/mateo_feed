@@ -5,100 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 335659038,
-       "meals_id": 755458599,
-       "name": "Fisk"
-      },
-      {
-       "id": 335659039,
-       "meals_id": 755458599,
-       "name": "Senap"
-      },
-      {
-       "id": 335659040,
-       "meals_id": 755458599,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 335659041,
-       "meals_id": 755458599,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335659042,
-       "meals_id": 755458599,
-       "name": "Råg"
-      },
-      {
-       "id": 335659043,
-       "meals_id": 755458599,
-       "name": "Korn"
-      },
-      {
-       "id": 335659044,
-       "meals_id": 755458599,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659045,
-       "meals_id": 755458599,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vaniljglass med julig bärsås",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 335659055,
-       "meals_id": 755458611,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659056,
-       "meals_id": 755458611,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lutfisk med vitsås, potatis och kokta gröna ärter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 335659057,
-       "meals_id": 755458615,
-       "name": "Fisk"
-      },
-      {
-       "id": 335659058,
-       "meals_id": 755458615,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -171,7 +81,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -226,6 +136,86 @@
        "id": 335659096,
        "meals_id": 755458699,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Mustig portergryta med kokt potatis och broccoli",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 335659108,
+       "meals_id": 755458729,
+       "name": "Korn"
+      },
+      {
+       "id": 335659109,
+       "meals_id": 755458729,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659110,
+       "meals_id": 755458729,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 335659111,
+       "meals_id": 755458729,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kladdkaka, vispad grädde",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 335659118,
+       "meals_id": 755458733,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659119,
+       "meals_id": 755458733,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 335659120,
+       "meals_id": 755458733,
+       "name": "Vete"
+      },
+      {
+       "id": 335659121,
+       "meals_id": 755458733,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Stekt kassler med potatis- och rotfruktsgratäng, grönsallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 335659122,
+       "meals_id": 755458738,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659123,
+       "meals_id": 755458738,
+       "name": "Selleri"
       }
      ],
      "labels": []

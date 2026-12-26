@@ -5,31 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": " Lunch dagens",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Jul ostbricka",
-     "type": " Kvällsmat",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -80,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -127,6 +106,69 @@
        "id": 353220323,
        "meals_id": 780618873,
        "name": "Fisk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Portergryta med potatis",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 353220338,
+       "meals_id": 780618895,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353220339,
+       "meals_id": 780618895,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ostgratinerade Crepes",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 353220344,
+       "meals_id": 780618903,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220345,
+       "meals_id": 780618903,
+       "name": "Ägg"
+      },
+      {
+       "id": 353220346,
+       "meals_id": 780618903,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353220347,
+       "meals_id": 780618903,
+       "name": "Kräftdjur"
+      },
+      {
+       "id": 353220348,
+       "meals_id": 780618903,
+       "name": "Selleri"
+      },
+      {
+       "id": 353220349,
+       "meals_id": 780618903,
+       "name": "Hasselnöt"
       }
      ],
      "labels": []

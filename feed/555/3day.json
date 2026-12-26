@@ -5,75 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullunch",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353221122,
-       "meals_id": 780619349,
-       "name": "Senap"
-      },
-      {
-       "id": 353221123,
-       "meals_id": 780619349,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353221124,
-       "meals_id": 780619349,
-       "name": "Fisk"
-      },
-      {
-       "id": 353221125,
-       "meals_id": 780619349,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ris à la Malta med saftsås",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 353221130,
-       "meals_id": 780619351,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Prinskorv och köttbullar, omelett med sparrisstuvning",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353221137,
-       "meals_id": 780619356,
-       "name": "Ägg"
-      },
-      {
-       "id": 353221138,
-       "meals_id": 780619356,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -156,7 +91,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -236,6 +171,81 @@
        "id": 353221289,
        "meals_id": 780619433,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskpanett med kokt potatis och remouladsås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353221336,
+       "meals_id": 780619455,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353221337,
+       "meals_id": 780619455,
+       "name": "Senap"
+      },
+      {
+       "id": 353221338,
+       "meals_id": 780619455,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353221339,
+       "meals_id": 780619455,
+       "name": "Vete"
+      },
+      {
+       "id": 353221340,
+       "meals_id": 780619455,
+       "name": "Fisk"
+      },
+      {
+       "id": 353221341,
+       "meals_id": 780619455,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Päronhalva med vispad kanelgrädde",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 353221356,
+       "meals_id": 780619461,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kålpudding med brunsås och kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353221365,
+       "meals_id": 780619468,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353221366,
+       "meals_id": 780619468,
+       "name": "Mjölk"
       }
      ],
      "labels": []

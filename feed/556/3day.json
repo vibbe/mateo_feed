@@ -5,80 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jullunch",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353229828,
-       "meals_id": 780628720,
-       "name": "Senap"
-      },
-      {
-       "id": 353229829,
-       "meals_id": 780628720,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353229830,
-       "meals_id": 780628720,
-       "name": "Fisk"
-      },
-      {
-       "id": 353229831,
-       "meals_id": 780628720,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ris à la Malta med saftsås",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 353229834,
-       "meals_id": 780628723,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Prinskorv och köttbullar, omelett med champinjonstuvning och potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353229839,
-       "meals_id": 780628729,
-       "name": "Ägg"
-      },
-      {
-       "id": 353229840,
-       "meals_id": 780628729,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229841,
-       "meals_id": 780628729,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -161,7 +91,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -241,6 +171,91 @@
        "id": 353229908,
        "meals_id": 780628796,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskpanett med kokt potatis och remouladsås",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353229919,
+       "meals_id": 780628824,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353229920,
+       "meals_id": 780628824,
+       "name": "Senap"
+      },
+      {
+       "id": 353229921,
+       "meals_id": 780628824,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353229922,
+       "meals_id": 780628824,
+       "name": "Vete"
+      },
+      {
+       "id": 353229923,
+       "meals_id": 780628824,
+       "name": "Fisk"
+      },
+      {
+       "id": 353229924,
+       "meals_id": 780628824,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Päronhalva med vispad kanelgrädde",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 353229933,
+       "meals_id": 780628830,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Italiensk kycklingbiff med kokt potatis och vitlöksdressing",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353229936,
+       "meals_id": 780628836,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353229937,
+       "meals_id": 780628836,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353229938,
+       "meals_id": 780628836,
+       "name": "Ägg"
+      },
+      {
+       "id": 353229939,
+       "meals_id": 780628836,
+       "name": "Senap"
       }
      ],
      "labels": []

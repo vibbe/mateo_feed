@@ -5,61 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Två olika Jultallrikar (Kött & Fisk)",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138169964,
-       "meals_id": 780660126,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Ris a la Malta med saftsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138169965,
-       "meals_id": 780660128,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Janssons frestelse med prinskorv & grönkål",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138169966,
-       "meals_id": 780660129,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -115,7 +64,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -162,6 +111,57 @@
        "name": "Färs",
        "color": "deep-orange",
        "icon": "pot"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ost & skinkfylld köttfärslimpa med krämig senapssås samt potatisgratäng",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138169974,
+       "meals_id": 780660167,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
+      }
+     ]
+    },
+    {
+     "name": "Vaniljpannacotta med glöggsirap",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138169975,
+       "meals_id": 780660171,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Kycklingpaj med kall sås",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138169976,
+       "meals_id": 780660173,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
       }
      ]
     }

@@ -5,43 +5,10 @@
  "organization": "Malmö",
  "organizationSlug": "malmo",
  "county": "Skåne län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": "Julafton",
-   "meals": [
-    {
-     "name": "Julmat - tre sorters sill, ägghalva, köttbullar, prinskorv, rödbetssallad, potatis, gravad lax, hovmästarsås, julskinka, brunkål, *bröd och *ost",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ris à la malta med saftsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Oxjärpar med potatis, ajvarsås och kokta grönsaker",
-     "type": "Veckans Alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk färsfrestelse med curry serveras med grönsaker",
-     "type": "Veckans Gröna",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -72,7 +39,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -88,6 +55,39 @@
     },
     {
      "name": "Saffransruta",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Oxjärpar med potatis, ajvarsås och kokta grönsaker",
+     "type": "Veckans Alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk färsfrestelse med curry serveras med grönsaker",
+     "type": "Veckans Gröna",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kotlettrad med cidergräddsås, potatis, Romanesco symfoni och *gelè",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Skumtomtepannacotta",
      "type": "Dessert",
      "allergens": [],
      "labels": []

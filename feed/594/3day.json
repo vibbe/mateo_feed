@@ -5,89 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julbord",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353224276,
-       "meals_id": 780622597,
-       "name": "Fisk"
-      },
-      {
-       "id": 353224277,
-       "meals_id": 780622597,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353224278,
-       "meals_id": 780622597,
-       "name": "Senap"
-      },
-      {
-       "id": 353224279,
-       "meals_id": 780622597,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353224280,
-       "meals_id": 780622597,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Godispåse",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ostkaka med drottningsylt och vispad grädde",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353224281,
-       "meals_id": 780622603,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353224282,
-       "meals_id": 780622603,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353224283,
-       "meals_id": 780622603,
-       "name": "Ägg"
-      },
-      {
-       "id": 353224284,
-       "meals_id": 780622603,
-       "name": "Hasselnöt"
-      },
-      {
-       "id": 353224285,
-       "meals_id": 780622603,
-       "name": "Nötter"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -150,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -220,6 +141,91 @@
        "id": 353224352,
        "meals_id": 780622670,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kassler med varm örtsås, potatis och ugnsrostad brysselkål",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353224384,
+       "meals_id": 780622683,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353224385,
+       "meals_id": 780622683,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353224386,
+       "meals_id": 780622683,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Inkokta päron med gräddklick",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 353224387,
+       "meals_id": 780622686,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353224388,
+       "meals_id": 780622686,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Grillkorv, potatismos, korvbröd, gurkmajonäs, tomat",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353224395,
+       "meals_id": 780622689,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353224396,
+       "meals_id": 780622689,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353224397,
+       "meals_id": 780622689,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353224398,
+       "meals_id": 780622689,
+       "name": "Vete"
+      },
+      {
+       "id": 353224399,
+       "meals_id": 780622689,
+       "name": "Senap"
+      },
+      {
+       "id": 353224400,
+       "meals_id": 780622689,
+       "name": "Ägg"
       }
      ],
      "labels": []

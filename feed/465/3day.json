@@ -5,93 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Svartrotssoppa med mjukt bröd och pålägg",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353235778,
-       "meals_id": 780640423,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353235779,
-       "meals_id": 780640423,
-       "name": "Vete"
-      },
-      {
-       "id": 353235780,
-       "meals_id": 780640423,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353235781,
-       "meals_id": 780640423,
-       "name": "Råg"
-      },
-      {
-       "id": 353235782,
-       "meals_id": 780640423,
-       "name": "Korn"
-      },
-      {
-       "id": 353235783,
-       "meals_id": 780640423,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Svartrotssoppa med mjukt bröd och pålägg",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353235784,
-       "meals_id": 780640426,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353235785,
-       "meals_id": 780640426,
-       "name": "Vete"
-      },
-      {
-       "id": 353235786,
-       "meals_id": 780640426,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353235787,
-       "meals_id": 780640426,
-       "name": "Råg"
-      },
-      {
-       "id": 353235788,
-       "meals_id": 780640426,
-       "name": "Korn"
-      },
-      {
-       "id": 353235789,
-       "meals_id": 780640426,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -110,12 +27,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

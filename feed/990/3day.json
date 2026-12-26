@@ -5,61 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jultallrik",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168090,
-       "meals_id": 780650975,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Pannacotta med tomteskum",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168092,
-       "meals_id": 780650977,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Risgrynsgröt och skinksmörgås",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168093,
-       "meals_id": 780650979,
-       "name": "Vegetarisk",
-       "color": "teal",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -129,7 +78,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -176,6 +125,57 @@
        "name": "Fisk & skaldjur",
        "color": "light-blue",
        "icon": "fish"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skinkstek med gräddsås, kokt potatis, äppelmos och bukettgrönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168119,
+       "meals_id": 780651033,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Chokladmousse",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168121,
+       "meals_id": 780651038,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Rösti med stekt bacon, lingonsylt och grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168122,
+       "meals_id": 780651040,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
       }
      ]
     }

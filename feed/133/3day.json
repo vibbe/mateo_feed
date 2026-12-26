@@ -5,31 +5,10 @@
  "organization": "Flen Omsorg",
  "organizationSlug": "flen",
  "county": "Södermanlands län",
- "today": "2026-12-25",
- "built": "2026-12-25T22:05:57+00:00",
+ "today": "2026-12-26",
+ "built": "2026-12-26T00:52:01+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "JULAFTONSLUNCH: Tre sorters sill, ägghalva, julskinka, rödbetssallad, kokt potatis och sallad",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "JULAFTONSMIDDAG: Janssons frestelse, köttbullar och rödkål",
-     "type": "Middag",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-25",
    "weekday": "Fredag",
@@ -48,7 +27,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -64,6 +43,27 @@
     },
     {
      "name": "ANNANDAGSMIDDAG: Skinka med rotruktsgratäng och sallad",
+     "type": "Middag",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Honungs- och pepparstekt fläskkarré med kokt potatis, gräddsås och varma grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ostgratinerad färs- och potatisgratäng",
      "type": "Middag",
      "allergens": [],
      "labels": []
