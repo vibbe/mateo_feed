@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -30,6 +22,69 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fritidsverksamhet",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353234124,
+       "meals_id": 780637371,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353234125,
+       "meals_id": 780637371,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353234126,
+       "meals_id": 780637371,
+       "name": "Senap"
+      },
+      {
+       "id": 353234127,
+       "meals_id": 780637371,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskpanetter & kokt potatis, kall sås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353234128,
+       "meals_id": 780637372,
+       "name": "Vete"
+      },
+      {
+       "id": 353234129,
+       "meals_id": 780637372,
+       "name": "Fisk"
+      },
+      {
+       "id": 353234130,
+       "meals_id": 780637372,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353234131,
+       "meals_id": 780637372,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

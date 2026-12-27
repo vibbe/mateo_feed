@@ -5,80 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Revbensspjäll, gräddsås, potatis, rödkålsallad med apelsin",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353229951,
-       "meals_id": 780628863,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229952,
-       "meals_id": 780628863,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 353229953,
-       "meals_id": 780628863,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353229954,
-       "meals_id": 780628863,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ris a´la malta, saftsås",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 353229962,
-       "meals_id": 780628864,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Julkorv, potatismos, morötter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353229963,
-       "meals_id": 780628869,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229964,
-       "meals_id": 780628869,
-       "name": "Selleri"
-      },
-      {
-       "id": 353229965,
-       "meals_id": 780628869,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
@@ -151,7 +81,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -225,6 +155,60 @@
        "id": 353230015,
        "meals_id": 780628935,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnstekt fisk med vitt vin och dill, potatis, ärter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353230034,
+       "meals_id": 780628953,
+       "name": "Fisk"
+      },
+      {
+       "id": 353230035,
+       "meals_id": 780628953,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353230036,
+       "meals_id": 780628953,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Mangosoppa",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Dillköttgryta, potatis, slottsgrönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353230043,
+       "meals_id": 780628958,
+       "name": "Selleri"
+      },
+      {
+       "id": 353230044,
+       "meals_id": 780628958,
+       "name": "Mjölk"
       }
      ],
      "labels": []

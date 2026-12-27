@@ -5,31 +5,10 @@
  "organization": "Uppsala",
  "organizationSlug": "uppsala",
  "county": "Uppsala län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": "Juldagen",
-   "meals": [
-    {
-     "name": "Julskinka med potatisgratäng och smörslungad brysselkål",
-     "type": "Lunch dagens husman",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Grön ärtbiff med potatisgratäng och smörslungad brysselkål",
-     "type": "Dagens gröna",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
@@ -48,7 +27,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -64,6 +43,33 @@
     },
     {
      "name": "Lasagne med spenat och svamp och bönsallad",
+     "type": "Dagens gröna",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Frukostkorv med pepparrotssås och kokt potatis",
+     "type": "Lunch dagens husman",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kycklinggryta med kokosmjölk och jasminris",
+     "type": "Dagens alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Rotselleribiffar med kall pepparrotssås och kokt potatis",
      "type": "Dagens gröna",
      "allergens": [],
      "labels": []

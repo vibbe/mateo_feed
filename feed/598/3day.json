@@ -5,55 +5,10 @@
  "organization": "Malmö",
  "organizationSlug": "malmo",
  "county": "Skåne län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": "Juldagen",
-   "meals": [
-    {
-     "name": "Revben serveras med kokt potatis, gräddsås, rödkål och *äppelmos",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Lingonfromage",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Oxjärpar med potatis, ajvarsås och kokta grönsaker",
-     "type": "Veckans Alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk färsfrestelse med curry serveras med grönsaker",
-     "type": "Veckans Gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Två sorters sylta serveras med stekt potatis och *rödbetor",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Bakad potatis med skagenröra och *sallad",
-     "type": "Veckans Kvällsalternativ",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
@@ -96,7 +51,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -136,6 +91,51 @@
     },
     {
      "name": "Bakad potatis med skagenröra och *sallad",
+     "type": "Veckans Kvällsalternativ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fläskkorv med pepparrotssås, kokt potatis och morötter",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Körsbärskräm serveras med *kaffegrädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
+     "type": "Veckans Alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
+     "type": "Veckans Gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Broccolisoppa serveras med *bröd och *pålägg",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Smörgås med kyckling/curryröra och *grönsaker",
      "type": "Veckans Kvällsalternativ",
      "allergens": [],
      "labels": []

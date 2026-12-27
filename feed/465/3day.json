@@ -5,37 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -43,6 +22,64 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Vegetarisk schnitzel med kokt potatis och brunsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235790,
+       "meals_id": 780640440,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353235791,
+       "meals_id": 780640440,
+       "name": "Vete"
+      },
+      {
+       "id": 353235792,
+       "meals_id": 780640440,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235793,
+       "meals_id": 780640440,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Leverbiff med brunsås och kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353235794,
+       "meals_id": 780640442,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353235795,
+       "meals_id": 780640442,
+       "name": "Ägg"
+      },
+      {
+       "id": 353235796,
+       "meals_id": 780640442,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

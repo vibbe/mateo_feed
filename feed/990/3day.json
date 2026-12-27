@@ -5,82 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lutfisk med vitsås, kokt potatis och ärtor",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168100,
-       "meals_id": 780651001,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Jordgubbstårta",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168102,
-       "meals_id": 780651005,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Julkorv, kokt, Potatismos, Picklad rödkål, Senap",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168105,
-       "meals_id": 780651008,
-       "name": "Sås & tillbehör",
-       "color": "brown",
-       "icon": null
-      },
-      {
-       "id": 138168106,
-       "meals_id": 780651008,
-       "name": "Sallad, grönsaker och råkost",
-       "color": "green",
-       "icon": null
-      },
-      {
-       "id": 138168107,
-       "meals_id": 780651008,
-       "name": "Potatis och rotfrukter",
-       "color": "green",
-       "icon": "carrot"
-      },
-      {
-       "id": 138168108,
-       "meals_id": 780651008,
-       "name": "Korv",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
@@ -129,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -176,6 +104,57 @@
        "name": "Fläsk",
        "color": "deep-orange",
        "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Gratinerad falukorv med äpple ock lök, potatismos och grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168130,
+       "meals_id": 780651060,
+       "name": "Korv",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Fruktkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168131,
+       "meals_id": 780651063,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Köttfärssoppa med rotsaker och ostsmörgås",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168135,
+       "meals_id": 780651070,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     }

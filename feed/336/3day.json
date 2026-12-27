@@ -5,24 +5,16 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": "Juldagen",
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -30,6 +22,75 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": "Jul lov",
+   "meals": [
+    {
+     "name": "Pytt i panna",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353227572,
+       "meals_id": 780625509,
+       "name": "Selleri"
+      }
+     ],
+     "labels": [
+      {
+       "id": 138164427,
+       "meals_id": 780625509,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Fil/yoghurt med flingor",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 353227573,
+       "meals_id": 780625517,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353227574,
+       "meals_id": 780625517,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353227575,
+       "meals_id": 780625517,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 353227576,
+       "meals_id": 780625517,
+       "name": "Råg"
+      },
+      {
+       "id": 353227577,
+       "meals_id": 780625517,
+       "name": "Havre"
+      }
+     ],
+     "labels": [
+      {
+       "id": 138164430,
+       "meals_id": 780625517,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

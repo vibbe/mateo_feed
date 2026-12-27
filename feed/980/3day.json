@@ -5,54 +5,52 @@
  "organization": "Åre",
  "organizationSlug": "are",
  "county": "Jämtlands län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
+   "date": "2026-12-26",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "yesterday",
+   "missing": false
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttbullar med gräddsås och kokt potatis",
+     "name": "Pepparrotskött med kokt potatis och sås",
+     "type": "L77",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Lutfisk med bechamelsås och kokt potatis",
      "type": "L66",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Jansons frestelse",
+     "name": "Ananasgratinerad kassler med potatis",
      "type": "L66",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Rotfruktsoppa",
+     "name": "Ängamatssoppa",
      "type": "L52",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Raggmunk med stekt bacon",
-     "type": "L52",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Pyttipanna",
-     "type": "L52",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Saffranspannacotta med pepparkakssmul",
-     "type": "L30",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Fruktcocktail med vispad grädde",
-     "type": "L30",
      "allergens": [],
      "labels": []
     },
@@ -69,22 +67,6 @@
      "labels": []
     }
    ],
-   "relative": "yesterday",
-   "missing": false
-  },
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "today",
-   "missing": false
-  },
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

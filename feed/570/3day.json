@@ -5,64 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Janssons frestelse",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353218794,
-       "meals_id": 780616683,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353218795,
-       "meals_id": 780616683,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353218796,
-       "meals_id": 780616683,
-       "name": "Fisk"
-      },
-      {
-       "id": 353218797,
-       "meals_id": 780616683,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ris a´la malta",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 353218798,
-       "meals_id": 780616692,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Prinskorv, potatismos",
-     "type": "Middag",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
@@ -124,7 +70,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -188,6 +134,54 @@
        "id": 353218813,
        "meals_id": 780616760,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinggryta ris",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353218831,
+       "meals_id": 780616783,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blomkålssoppa, äppelpaj vaniljsås",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353218835,
+       "meals_id": 780616787,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353218836,
+       "meals_id": 780616787,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353218837,
+       "meals_id": 780616787,
+       "name": "Vete"
+      },
+      {
+       "id": 353218838,
+       "meals_id": 780616787,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

@@ -5,63 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Herrgårdslimpa med gräddsås & potatis",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 353220298,
-       "meals_id": 780618855,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353220299,
-       "meals_id": 780618855,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353220300,
-       "meals_id": 780618855,
-       "name": "Laktos"
-      },
-      {
-       "id": 353220301,
-       "meals_id": 780618855,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Bakad potatis med kycklingröra",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 353220302,
-       "meals_id": 780618856,
-       "name": "Ägg"
-      },
-      {
-       "id": 353220303,
-       "meals_id": 780618856,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
@@ -111,7 +58,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -169,6 +116,84 @@
        "id": 353220349,
        "meals_id": 780618903,
        "name": "Hasselnöt"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv Forsell med ris",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 353220380,
+       "meals_id": 780618927,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220381,
+       "meals_id": 780618927,
+       "name": "Senap"
+      },
+      {
+       "id": 353220382,
+       "meals_id": 780618927,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Sparrissoppa med brytbröd",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 353220385,
+       "meals_id": 780618930,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220386,
+       "meals_id": 780618930,
+       "name": "Vete"
+      },
+      {
+       "id": 353220387,
+       "meals_id": 780618930,
+       "name": "Ägg"
+      },
+      {
+       "id": 353220388,
+       "meals_id": 780618930,
+       "name": "Laktos"
+      },
+      {
+       "id": 353220389,
+       "meals_id": 780618930,
+       "name": "Fisk"
+      },
+      {
+       "id": 353220390,
+       "meals_id": 780618930,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353220391,
+       "meals_id": 780618930,
+       "name": "Senap"
+      },
+      {
+       "id": 353220392,
+       "meals_id": 780618930,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

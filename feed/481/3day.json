@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -30,6 +22,69 @@
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnsstekt sojakorv med pasta",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353237856,
+       "meals_id": 780643290,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353237857,
+       "meals_id": 780643290,
+       "name": "Vete"
+      },
+      {
+       "id": 353237858,
+       "meals_id": 780643290,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353237859,
+       "meals_id": 780643290,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnsstekt falukorv med pasta",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353237860,
+       "meals_id": 780643293,
+       "name": "Vete"
+      },
+      {
+       "id": 353237861,
+       "meals_id": 780643293,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353237862,
+       "meals_id": 780643293,
+       "name": "Senap"
+      },
+      {
+       "id": 353237863,
+       "meals_id": 780643293,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "tomorrow",
    "missing": false
   }

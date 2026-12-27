@@ -5,54 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-26",
- "built": "2026-12-26T00:52:01+00:00",
+ "today": "2026-12-27",
+ "built": "2026-12-27T02:27:24+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Janssons frestelse",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 353220553,
-       "meals_id": 780619046,
-       "name": "Fisk"
-      },
-      {
-       "id": 353220554,
-       "meals_id": 780619046,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ris a´la malta",
-     "type": "Efterrätt ML",
-     "allergens": [
-      {
-       "id": 353220561,
-       "meals_id": 780619047,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Prinskorv, potatismos",
-     "type": "Middag ML",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-26",
    "weekday": "Lördag",
@@ -114,7 +70,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -178,6 +134,54 @@
        "id": 353220628,
        "meals_id": 780619096,
        "name": "Vete"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinggryta ris",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 353220668,
+       "meals_id": 780619114,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Blomkålssoppa, äppelpaj vaniljsås",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 353220684,
+       "meals_id": 780619120,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220685,
+       "meals_id": 780619120,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353220686,
+       "meals_id": 780619120,
+       "name": "Vete"
+      },
+      {
+       "id": 353220687,
+       "meals_id": 780619120,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
