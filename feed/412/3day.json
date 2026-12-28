@@ -5,55 +5,10 @@
  "organization": "Malmö",
  "organizationSlug": "malmo",
  "county": "Skåne län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": "Annandag jul",
-   "meals": [
-    {
-     "name": "Kokt torsk med senapssås, potatis, ärtor och *skånsk senap",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Saffransruta",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Oxjärpar med potatis, ajvarsås och kokta grönsaker",
-     "type": "Veckans Alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk färsfrestelse med curry serveras med grönsaker",
-     "type": "Veckans Gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt med saftsås serveras med *smörgås och *pålägg",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Bakad potatis med skagenröra och *sallad",
-     "type": "Veckans Kvällsalternativ",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -96,7 +51,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -130,6 +85,51 @@
     },
     {
      "name": "Broccolisoppa serveras med *bröd och *pålägg",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Smörgås med kyckling/curryröra och *grönsaker",
+     "type": "Veckans Kvällsalternativ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ångad fisk med ägg- och persiljesås, potatis och rostade betor",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Julig Änglamat (pepparkaka, lingonsylt, vispad grädde)",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
+     "type": "Veckans Alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
+     "type": "Veckans Gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Varm smörgås med brieost och salami serveras med *grönsaker",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []

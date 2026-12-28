@@ -5,62 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lasagne på fisk",
-     "type": " Lunch dagens",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Jule smörebröd",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 353220318,
-       "meals_id": 780618873,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353220319,
-       "meals_id": 780618873,
-       "name": "Vete"
-      },
-      {
-       "id": 353220320,
-       "meals_id": 780618873,
-       "name": "Korn"
-      },
-      {
-       "id": 353220321,
-       "meals_id": 780618873,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 353220322,
-       "meals_id": 780618873,
-       "name": "Ägg"
-      },
-      {
-       "id": 353220323,
-       "meals_id": 780618873,
-       "name": "Fisk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -121,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -194,6 +142,94 @@
        "id": 353220392,
        "meals_id": 780618930,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fisk Bouillabaisse soppa med vitlöksaioli",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 353220411,
+       "meals_id": 780618954,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353220412,
+       "meals_id": 780618954,
+       "name": "Ägg"
+      },
+      {
+       "id": 353220413,
+       "meals_id": 780618954,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353220414,
+       "meals_id": 780618954,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220415,
+       "meals_id": 780618954,
+       "name": "Fisk"
+      },
+      {
+       "id": 353220416,
+       "meals_id": 780618954,
+       "name": "Blötdjur"
+      },
+      {
+       "id": 353220417,
+       "meals_id": 780618954,
+       "name": "Kräftdjur"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Paj -Köttfärs med sås",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 353220419,
+       "meals_id": 780618961,
+       "name": "Vete"
+      },
+      {
+       "id": 353220420,
+       "meals_id": 780618961,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353220421,
+       "meals_id": 780618961,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220422,
+       "meals_id": 780618961,
+       "name": "Laktos"
+      },
+      {
+       "id": 353220423,
+       "meals_id": 780618961,
+       "name": "Ägg"
+      },
+      {
+       "id": 353220424,
+       "meals_id": 780618961,
+       "name": "Senap"
       }
      ],
      "labels": []

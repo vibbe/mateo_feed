@@ -5,58 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Revbensspjäll gräddsås kokt potatis",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 353223402,
-       "meals_id": 780621423,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353223403,
-       "meals_id": 780621423,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353223404,
-       "meals_id": 780621423,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353223405,
-       "meals_id": 780621423,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "kräm",
-     "type": "Efterrätt ML",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar, champinjonstuvning, potatis",
-     "type": "Middag ML",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -96,7 +48,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -154,6 +106,43 @@
        "id": 353223444,
        "meals_id": 780621488,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpalt",
+     "type": "Lunch ML",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttkorv, potatismos, senapssås",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 353223449,
+       "meals_id": 780621504,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353223450,
+       "meals_id": 780621504,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353223451,
+       "meals_id": 780621504,
+       "name": "Senap"
       }
      ],
      "labels": []

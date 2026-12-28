@@ -5,85 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklingfilé, örtsås, potatis, grön grönsaksblandning",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353224609,
-       "meals_id": 780622873,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353224610,
-       "meals_id": 780622873,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353224611,
-       "meals_id": 780622873,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lingonfromage",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 353224612,
-       "meals_id": 780622878,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353224613,
-       "meals_id": 780622878,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Janssons frestels med ägghalva och ärter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353224618,
-       "meals_id": 780622884,
-       "name": "Selleri"
-      },
-      {
-       "id": 353224619,
-       "meals_id": 780622884,
-       "name": "Fisk"
-      },
-      {
-       "id": 353224620,
-       "meals_id": 780622884,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353224621,
-       "meals_id": 780622884,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -160,7 +85,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -233,6 +158,114 @@
        "id": 353224671,
        "meals_id": 780622974,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding, baconsås, morötter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353224674,
+       "meals_id": 780622996,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353224675,
+       "meals_id": 780622996,
+       "name": "Selleri"
+      },
+      {
+       "id": 353224676,
+       "meals_id": 780622996,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatisbullar",
+     "type": "Lunch alt.",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Chokladkräm, gräddmjölk",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 353224680,
+       "meals_id": 780623010,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Gulasch, gräddfilsklick, franska, haricot verts",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353224683,
+       "meals_id": 780623016,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353224684,
+       "meals_id": 780623016,
+       "name": "Korn"
+      },
+      {
+       "id": 353224685,
+       "meals_id": 780623016,
+       "name": "Råg"
+      },
+      {
+       "id": 353224686,
+       "meals_id": 780623016,
+       "name": "Vete"
+      },
+      {
+       "id": 353224687,
+       "meals_id": 780623016,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353224688,
+       "meals_id": 780623016,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353224689,
+       "meals_id": 780623016,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fläskkorv, senapsås, potatis",
+     "type": "Middag alt.",
+     "allergens": [
+      {
+       "id": 353224690,
+       "meals_id": 780623025,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353224691,
+       "meals_id": 780623025,
+       "name": "Senap"
       }
      ],
      "labels": []

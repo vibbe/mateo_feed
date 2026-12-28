@@ -5,24 +5,16 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -75,6 +67,54 @@
        "id": 353229372,
        "meals_id": 780628122,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding, lingonsylt",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 353229373,
+       "meals_id": 780628138,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Rotfruktspytt, dressing",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 353229380,
+       "meals_id": 780628141,
+       "name": "Senap"
+      },
+      {
+       "id": 353229381,
+       "meals_id": 780628141,
+       "name": "Ägg"
+      },
+      {
+       "id": 353229382,
+       "meals_id": 780628141,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353229383,
+       "meals_id": 780628141,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

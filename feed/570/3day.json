@@ -5,74 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Revbensspjäll gräddsås kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353218799,
-       "meals_id": 780616718,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353218800,
-       "meals_id": 780616718,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353218801,
-       "meals_id": 780616718,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353218802,
-       "meals_id": 780616718,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "kräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Äggakaka",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353218803,
-       "meals_id": 780616725,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353218804,
-       "meals_id": 780616725,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353218805,
-       "meals_id": 780616725,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -139,7 +75,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -182,6 +118,44 @@
        "id": 353218838,
        "meals_id": 780616787,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Blodpudding, bacon",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353218858,
+       "meals_id": 780616800,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar, potatis, sås, kokta grönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353218862,
+       "meals_id": 780616806,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353218863,
+       "meals_id": 780616806,
+       "name": "Mjölk"
       }
      ],
      "labels": []

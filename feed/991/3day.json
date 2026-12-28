@@ -5,53 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kycklingfilé med ädelostsås, klyftpotatis och grönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168459,
-       "meals_id": 780652731,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Erbjuds ej",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ris ala Malta med saftsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168460,
-       "meals_id": 780652741,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -92,7 +49,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -108,6 +65,41 @@
       {
        "id": 138168475,
        "meals_id": 780652787,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kokt lunchkorv med pepparrotssås, kokt potatis och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168483,
+       "meals_id": 780652813,
        "name": "Fläsk",
        "color": "deep-orange",
        "icon": "pork"

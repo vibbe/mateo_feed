@@ -5,85 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lutfisk med vitsås, potatis och kokta ärter",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353224342,
-       "meals_id": 780622657,
-       "name": "Fisk"
-      },
-      {
-       "id": 353224343,
-       "meals_id": 780622657,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Saffranskaka med lingongrädde",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 353224346,
-       "meals_id": 780622662,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353224347,
-       "meals_id": 780622662,
-       "name": "Ägg"
-      },
-      {
-       "id": 353224348,
-       "meals_id": 780622662,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353224349,
-       "meals_id": 780622662,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Omelett med champinjonstuvning och stekt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353224350,
-       "meals_id": 780622670,
-       "name": "Ägg"
-      },
-      {
-       "id": 353224351,
-       "meals_id": 780622670,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353224352,
-       "meals_id": 780622670,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -166,7 +91,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -226,6 +151,95 @@
        "id": 353224430,
        "meals_id": 780622707,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fisk Björkeby med kall sås, potatis och ärter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353224445,
+       "meals_id": 780622727,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353224446,
+       "meals_id": 780622727,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353224447,
+       "meals_id": 780622727,
+       "name": "Fisk"
+      },
+      {
+       "id": 353224448,
+       "meals_id": 780622727,
+       "name": "Vete"
+      },
+      {
+       "id": 353224449,
+       "meals_id": 780622727,
+       "name": "Senap"
+      },
+      {
+       "id": 353224450,
+       "meals_id": 780622727,
+       "name": "Ägg"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Bärkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Tomat- och linssoppa med mjukt bröd och ost",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353224456,
+       "meals_id": 780622733,
+       "name": "Laktos"
+      },
+      {
+       "id": 353224457,
+       "meals_id": 780622733,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353224458,
+       "meals_id": 780622733,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353224459,
+       "meals_id": 780622733,
+       "name": "Havre"
+      },
+      {
+       "id": 353224460,
+       "meals_id": 780622733,
+       "name": "Vete"
+      },
+      {
+       "id": 353224461,
+       "meals_id": 780622733,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

@@ -5,61 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kycklingfilé med ädelostsås, klyftpotatis och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168112,
-       "meals_id": 780651019,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Ris ala Malta med saftsås",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168115,
-       "meals_id": 780651024,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Janssons frestelse, ägghalva och grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168116,
-       "meals_id": 780651026,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -108,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -152,6 +101,92 @@
       {
        "id": 138168135,
        "meals_id": 780651070,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fiskfilé, Grönsaker, Gräslökssås (varm), Kokt potatis",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168144,
+       "meals_id": 780651087,
+       "name": "Potatis och rotfrukter",
+       "color": "green",
+       "icon": "carrot"
+      },
+      {
+       "id": 138168145,
+       "meals_id": 780651087,
+       "name": "Sås & tillbehör",
+       "color": "brown",
+       "icon": null
+      },
+      {
+       "id": 138168146,
+       "meals_id": 780651087,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
+      },
+      {
+       "id": 138168147,
+       "meals_id": 780651087,
+       "name": "Sallad, grönsaker och råkost",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Fruktsoppa",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168149,
+       "meals_id": 780651090,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Nötköttbulle med grönsaker 50/50, Rödbetssallad, Kokt potatis, Grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138168151,
+       "meals_id": 780651098,
+       "name": "Sallad, grönsaker och råkost",
+       "color": "green",
+       "icon": null
+      },
+      {
+       "id": 138168152,
+       "meals_id": 780651098,
+       "name": "Potatis och rotfrukter",
+       "color": "green",
+       "icon": "carrot"
+      },
+      {
+       "id": 138168153,
+       "meals_id": 780651098,
        "name": "Köttfärs ",
        "color": "red",
        "icon": "meat"

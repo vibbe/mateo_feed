@@ -5,95 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Julkorv med senapssås, potatismos och blöta",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353229896,
-       "meals_id": 780628788,
-       "name": "Vete"
-      },
-      {
-       "id": 353229897,
-       "meals_id": 780628788,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353229898,
-       "meals_id": 780628788,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353229899,
-       "meals_id": 780628788,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229900,
-       "meals_id": 780628788,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lingonfromage",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 353229903,
-       "meals_id": 780628793,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229904,
-       "meals_id": 780628793,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Revbensspjäll med gräddsås och kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353229905,
-       "meals_id": 780628796,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229906,
-       "meals_id": 780628796,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353229907,
-       "meals_id": 780628796,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353229908,
-       "meals_id": 780628796,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
@@ -176,7 +91,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -245,6 +160,71 @@
        "id": 353229961,
        "meals_id": 780628861,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fläskköttsgryta med rotfrukter och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353229977,
+       "meals_id": 780628887,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353229978,
+       "meals_id": 780628887,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Chokladpudding med vispad grädde",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 353229979,
+       "meals_id": 780628891,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttfärssås med pasta eller kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353229980,
+       "meals_id": 780628894,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353229981,
+       "meals_id": 780628894,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353229982,
+       "meals_id": 780628894,
+       "name": "Senap"
+      },
+      {
+       "id": 353229983,
+       "meals_id": 780628894,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

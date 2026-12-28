@@ -5,24 +5,16 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +72,84 @@
        "id": 353235424,
        "meals_id": 780639819,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Spenatpinnar med kokt potatis och remouladsås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235425,
+       "meals_id": 780639827,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353235426,
+       "meals_id": 780639827,
+       "name": "Laktos"
+      },
+      {
+       "id": 353235427,
+       "meals_id": 780639827,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235428,
+       "meals_id": 780639827,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353235429,
+       "meals_id": 780639827,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskpanett med kokt potatis och remouladsås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353235430,
+       "meals_id": 780639828,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353235431,
+       "meals_id": 780639828,
+       "name": "Vete"
+      },
+      {
+       "id": 353235432,
+       "meals_id": 780639828,
+       "name": "Fisk"
+      },
+      {
+       "id": 353235433,
+       "meals_id": 780639828,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235434,
+       "meals_id": 780639828,
+       "name": "Senap"
+      },
+      {
+       "id": 353235435,
+       "meals_id": 780639828,
+       "name": "Mjölk"
       }
      ],
      "labels": []

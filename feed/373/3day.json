@@ -5,24 +5,16 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-27",
- "built": "2026-12-27T02:27:24+00:00",
+ "today": "2026-12-28",
+ "built": "2026-12-28T02:46:27+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-27",
    "weekday": "Söndag",
    "deviation": null,
    "meals": [],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -69,6 +61,69 @@
       {
        "id": 353226285,
        "meals_id": 780624486,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pastagratäng med köttfärs",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 353226315,
+       "meals_id": 780624506,
+       "name": "Senap"
+      },
+      {
+       "id": 353226316,
+       "meals_id": 780624506,
+       "name": "Vete"
+      },
+      {
+       "id": 353226317,
+       "meals_id": 780624506,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353226318,
+       "meals_id": 780624506,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med spenat",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 353226331,
+       "meals_id": 780624513,
+       "name": "Senap"
+      },
+      {
+       "id": 353226332,
+       "meals_id": 780624513,
+       "name": "Vete"
+      },
+      {
+       "id": 353226333,
+       "meals_id": 780624513,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353226334,
+       "meals_id": 780624513,
        "name": "Mjölk"
       }
      ],
