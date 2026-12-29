@@ -5,18 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -83,7 +75,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -180,6 +172,65 @@
       {
        "id": 138164439,
        "meals_id": 780625547,
+       "name": "Mellanmål",
+       "color": "green",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar serveras med lingonsylt",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353227638,
+       "meals_id": 780625572,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 138164444,
+       "meals_id": 780625572,
+       "name": "Potatis",
+       "color": "yellow",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Smoothie med knäckebröd",
+     "type": "Mellanmål",
+     "allergens": [
+      {
+       "id": 353227644,
+       "meals_id": 780625578,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353227645,
+       "meals_id": 780625578,
+       "name": "Råg"
+      },
+      {
+       "id": 353227646,
+       "meals_id": 780625578,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": [
+      {
+       "id": 138164445,
+       "meals_id": 780625578,
        "name": "Mellanmål",
        "color": "green",
        "icon": null

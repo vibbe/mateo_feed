@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -50,7 +42,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -80,6 +72,42 @@
       {
        "id": 353234754,
        "meals_id": 780638442,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353234755,
+       "meals_id": 780638448,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353234756,
+       "meals_id": 780638448,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353234757,
+       "meals_id": 780638448,
+       "name": "Senap"
+      },
+      {
+       "id": 353234758,
+       "meals_id": 780638448,
        "name": "Sojabönor"
       }
      ],

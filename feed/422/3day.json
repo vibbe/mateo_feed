@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -41,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -63,6 +55,43 @@
        "id": 353231856,
        "meals_id": 780632443,
        "name": "Selleri"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köket väljer vegetariskt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar med stuvade makaroner",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353231857,
+       "meals_id": 780632455,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353231858,
+       "meals_id": 780632455,
+       "name": "Senap"
+      },
+      {
+       "id": 353231859,
+       "meals_id": 780632455,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

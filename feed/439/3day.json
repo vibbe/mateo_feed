@@ -5,18 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -62,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -139,6 +131,69 @@
       {
        "id": 353227233,
        "meals_id": 780625101,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pastagratäng med rotsaker",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 353227247,
+       "meals_id": 780625125,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353227248,
+       "meals_id": 780625125,
+       "name": "Senap"
+      },
+      {
+       "id": 353227249,
+       "meals_id": 780625125,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353227250,
+       "meals_id": 780625125,
+       "name": "Selleri"
+      },
+      {
+       "id": 353227251,
+       "meals_id": 780625125,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Bakad potatis med vegskagen",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 353227257,
+       "meals_id": 780625133,
+       "name": "Senap"
+      },
+      {
+       "id": 353227258,
+       "meals_id": 780625133,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353227259,
+       "meals_id": 780625133,
        "name": "Svaveldioxid eller sulfit"
       }
      ],

@@ -5,18 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -67,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -125,6 +117,79 @@
        "id": 353243648,
        "meals_id": 780650663,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skärgårdstorsk med gurk- och dilldressing och kokt potatis",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 353243679,
+       "meals_id": 780650693,
+       "name": "Senap"
+      },
+      {
+       "id": 353243680,
+       "meals_id": 780650693,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353243681,
+       "meals_id": 780650693,
+       "name": "Fisk"
+      },
+      {
+       "id": 353243682,
+       "meals_id": 780650693,
+       "name": "Vete"
+      },
+      {
+       "id": 353243683,
+       "meals_id": 780650693,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Grönsaksbiff med gurk- och dilldressing och kokt potatis",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 353243689,
+       "meals_id": 780650701,
+       "name": "Senap"
+      },
+      {
+       "id": 353243690,
+       "meals_id": 780650701,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353243691,
+       "meals_id": 780650701,
+       "name": "Fisk"
+      },
+      {
+       "id": 353243692,
+       "meals_id": 780650701,
+       "name": "Vete"
+      },
+      {
+       "id": 353243693,
+       "meals_id": 780650701,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []

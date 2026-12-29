@@ -5,18 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -45,7 +37,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -60,6 +52,47 @@
       {
        "id": 353235292,
        "meals_id": 780639568,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Havets lasagne på lax",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353235293,
+       "meals_id": 780639570,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353235294,
+       "meals_id": 780639570,
+       "name": "Senap"
+      },
+      {
+       "id": 353235295,
+       "meals_id": 780639570,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353235296,
+       "meals_id": 780639570,
+       "name": "Fisk"
+      },
+      {
+       "id": 353235297,
+       "meals_id": 780639570,
        "name": "Mjölk"
       }
      ],

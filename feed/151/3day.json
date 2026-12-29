@@ -5,90 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Mustig portergryta med kokt potatis och broccoli",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 335659108,
-       "meals_id": 755458729,
-       "name": "Korn"
-      },
-      {
-       "id": 335659109,
-       "meals_id": 755458729,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659110,
-       "meals_id": 755458729,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335659111,
-       "meals_id": 755458729,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kladdkaka, vispad grädde",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 335659118,
-       "meals_id": 755458733,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659119,
-       "meals_id": 755458733,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335659120,
-       "meals_id": 755458733,
-       "name": "Vete"
-      },
-      {
-       "id": 335659121,
-       "meals_id": 755458733,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Stekt kassler med potatis- och rotfruktsgratäng, grönsallad",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 335659122,
-       "meals_id": 755458738,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659123,
-       "meals_id": 755458738,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -150,7 +70,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -214,6 +134,70 @@
       {
        "id": 335659158,
        "meals_id": 755458824,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Skärgårdstorsk med gurk- och dilldressing, kokt potatis och ärter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 335659166,
+       "meals_id": 755458852,
+       "name": "Senap"
+      },
+      {
+       "id": 335659167,
+       "meals_id": 755458852,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659168,
+       "meals_id": 755458852,
+       "name": "Fisk"
+      },
+      {
+       "id": 335659169,
+       "meals_id": 755458852,
+       "name": "Vete"
+      },
+      {
+       "id": 335659170,
+       "meals_id": 755458852,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Plommonkräm",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Dillköttgryta, potatis, slottsgrönsaker",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 335659179,
+       "meals_id": 755458865,
+       "name": "Selleri"
+      },
+      {
+       "id": 335659180,
+       "meals_id": 755458865,
        "name": "Mjölk"
       }
      ],

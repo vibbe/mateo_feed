@@ -5,85 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskpanett med kokt potatis och remouladsås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353221336,
-       "meals_id": 780619455,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353221337,
-       "meals_id": 780619455,
-       "name": "Senap"
-      },
-      {
-       "id": 353221338,
-       "meals_id": 780619455,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353221339,
-       "meals_id": 780619455,
-       "name": "Vete"
-      },
-      {
-       "id": 353221340,
-       "meals_id": 780619455,
-       "name": "Fisk"
-      },
-      {
-       "id": 353221341,
-       "meals_id": 780619455,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Päronhalva med vispad kanelgrädde",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 353221356,
-       "meals_id": 780619461,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kålpudding med brunsås och kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353221365,
-       "meals_id": 780619468,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353221366,
-       "meals_id": 780619468,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -155,7 +80,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -215,6 +140,60 @@
        "id": 353221518,
        "meals_id": 780619540,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Palt med smör och lingonsylt",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353221563,
+       "meals_id": 780619564,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353221564,
+       "meals_id": 780619564,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353221565,
+       "meals_id": 780619564,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fruktsoppa på torkad frukt",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Citronkyckling med stekt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353221590,
+       "meals_id": 780619572,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353221591,
+       "meals_id": 780619572,
+       "name": "Mjölk"
       }
      ],
      "labels": []

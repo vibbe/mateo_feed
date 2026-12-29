@@ -5,18 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -72,7 +64,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -115,6 +107,99 @@
        "id": 353229383,
        "meals_id": 780628141,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv- och potatissoppa, mjukt bröd, ost",
+     "type": "Lunch 1",
+     "allergens": [
+      {
+       "id": 353229389,
+       "meals_id": 780628165,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353229390,
+       "meals_id": 780628165,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353229391,
+       "meals_id": 780628165,
+       "name": "Korn"
+      },
+      {
+       "id": 353229392,
+       "meals_id": 780628165,
+       "name": "Råg"
+      },
+      {
+       "id": 353229393,
+       "meals_id": 780628165,
+       "name": "Vete"
+      },
+      {
+       "id": 353229394,
+       "meals_id": 780628165,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353229395,
+       "meals_id": 780628165,
+       "name": "Havre"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Potatis- och purjolökssoppa, mjukt bröd, ost",
+     "type": "Lunch 2",
+     "allergens": [
+      {
+       "id": 353229399,
+       "meals_id": 780628170,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353229400,
+       "meals_id": 780628170,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353229401,
+       "meals_id": 780628170,
+       "name": "Korn"
+      },
+      {
+       "id": 353229402,
+       "meals_id": 780628170,
+       "name": "Råg"
+      },
+      {
+       "id": 353229403,
+       "meals_id": 780628170,
+       "name": "Vete"
+      },
+      {
+       "id": 353229404,
+       "meals_id": 780628170,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353229405,
+       "meals_id": 780628170,
+       "name": "Havre"
       }
      ],
      "labels": []

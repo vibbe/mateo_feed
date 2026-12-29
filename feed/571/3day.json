@@ -5,79 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-28",
- "built": "2026-12-28T02:46:27+00:00",
+ "today": "2026-12-29",
+ "built": "2026-12-29T04:37:03+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Persiljerutor, gräddsås, potatis",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 353220608,
-       "meals_id": 780619089,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353220609,
-       "meals_id": 780619089,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353220610,
-       "meals_id": 780619089,
-       "name": "Ägg"
-      },
-      {
-       "id": 353220611,
-       "meals_id": 780619089,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353220612,
-       "meals_id": 780619089,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Lingonglaseradpepparkaka",
-     "type": "Efterrätt ML",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Fisk bordelaise sås kokt potatis",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 353220626,
-       "meals_id": 780619096,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353220627,
-       "meals_id": 780619096,
-       "name": "Fisk"
-      },
-      {
-       "id": 353220628,
-       "meals_id": 780619096,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-28",
    "weekday": "Måndag",
@@ -123,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -155,6 +86,54 @@
       {
        "id": 353220741,
        "meals_id": 780619148,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lasagne",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 353220788,
+       "meals_id": 780619174,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220789,
+       "meals_id": 780619174,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353220790,
+       "meals_id": 780619174,
+       "name": "Senap"
+      },
+      {
+       "id": 353220791,
+       "meals_id": 780619174,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Bogfläskgryta med ris",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 353220802,
+       "meals_id": 780619180,
        "name": "Mjölk"
       }
      ],
