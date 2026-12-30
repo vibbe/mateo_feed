@@ -5,73 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "köket väljer",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353239150,
-       "meals_id": 780645139,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 353239151,
-       "meals_id": 780645139,
-       "name": "Vete"
-      },
-      {
-       "id": 353239152,
-       "meals_id": 780645139,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353239153,
-       "meals_id": 780645139,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "köket väljer",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353239154,
-       "meals_id": 780645140,
-       "name": "Vete"
-      },
-      {
-       "id": 353239155,
-       "meals_id": 780645140,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353239156,
-       "meals_id": 780645140,
-       "name": "Senap"
-      },
-      {
-       "id": 353239157,
-       "meals_id": 780645140,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -147,7 +84,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -168,6 +105,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": "Nyårsafton",
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

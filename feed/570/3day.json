@@ -5,58 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kycklinggryta ris",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353218831,
-       "meals_id": 780616783,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Blomkålssoppa, äppelpaj vaniljsås",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353218835,
-       "meals_id": 780616787,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353218836,
-       "meals_id": 780616787,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353218837,
-       "meals_id": 780616787,
-       "name": "Vete"
-      },
-      {
-       "id": 353218838,
-       "meals_id": 780616787,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -92,7 +44,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -135,6 +87,69 @@
        "id": 353218883,
        "meals_id": 780616823,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Wallenbergare Gräddsås potatismos Lax snittar",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353218885,
+       "meals_id": 780616841,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353218886,
+       "meals_id": 780616841,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353218887,
+       "meals_id": 780616841,
+       "name": "Ägg"
+      },
+      {
+       "id": 353218888,
+       "meals_id": 780616841,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fläskfile pepparsås potatisgratäng",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353218889,
+       "meals_id": 780616849,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353218890,
+       "meals_id": 780616849,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353218891,
+       "meals_id": 780616849,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353218892,
+       "meals_id": 780616849,
+       "name": "Sojabönor"
       }
      ],
      "labels": []

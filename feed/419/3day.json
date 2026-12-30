@@ -5,64 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ostgratinerad vegokorv med potatismos",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353228613,
-       "meals_id": 780627044,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353228614,
-       "meals_id": 780627044,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353228615,
-       "meals_id": 780627044,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ostgratinerad falukorv med potatismos",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353228616,
-       "meals_id": 780627049,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353228617,
-       "meals_id": 780627049,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Salladsbuffé",
-     "type": "Sallad",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -174,7 +120,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -228,6 +174,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

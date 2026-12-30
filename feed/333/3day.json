@@ -5,79 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar serveras med keso och lingonsylt",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353226690,
-       "meals_id": 780624703,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 138164207,
-       "meals_id": 780624703,
-       "name": "Potatis",
-       "color": "yellow",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Yoghurt med granola och flingor",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 353226700,
-       "meals_id": 780624707,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353226701,
-       "meals_id": 780624707,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353226702,
-       "meals_id": 780624707,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 353226703,
-       "meals_id": 780624707,
-       "name": "Råg"
-      },
-      {
-       "id": 353226704,
-       "meals_id": 780624707,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 138164209,
-       "meals_id": 780624707,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -164,7 +95,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -258,6 +189,14 @@
      ]
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": "NYÅRSAFTON",
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

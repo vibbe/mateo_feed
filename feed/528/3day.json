@@ -5,63 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Vegkorv med pasta",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353238600,
-       "meals_id": 780644361,
-       "name": "Vete"
-      },
-      {
-       "id": 353238601,
-       "meals_id": 780644361,
-       "name": "Fisk"
-      },
-      {
-       "id": 353238602,
-       "meals_id": 780644361,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Kycklingkorv med pasta",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353238603,
-       "meals_id": 780644364,
-       "name": "Vete"
-      },
-      {
-       "id": 353238604,
-       "meals_id": 780644364,
-       "name": "Fisk"
-      },
-      {
-       "id": 353238605,
-       "meals_id": 780644364,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -90,7 +37,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -115,6 +62,37 @@
       {
        "id": 353238611,
        "meals_id": 780644373,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Nyårsafton",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353238612,
+       "meals_id": 780644378,
+       "name": "Vete"
+      },
+      {
+       "id": 353238613,
+       "meals_id": 780644378,
+       "name": "Fisk"
+      },
+      {
+       "id": 353238614,
+       "meals_id": 780644378,
        "name": "Spannmål som innehåller gluten"
       }
      ],

@@ -5,68 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnstekt fisk med vitt vin och dill, potatis",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 353228393,
-       "meals_id": 780626712,
-       "name": "Fisk"
-      },
-      {
-       "id": 353228394,
-       "meals_id": 780626712,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353228395,
-       "meals_id": 780626712,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vitkål- och vegofärspaj",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 353228396,
-       "meals_id": 780626721,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353228397,
-       "meals_id": 780626721,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 353228398,
-       "meals_id": 780626721,
-       "name": "Ägg"
-      },
-      {
-       "id": 353228399,
-       "meals_id": 780626721,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -112,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -205,6 +147,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

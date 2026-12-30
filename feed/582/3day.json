@@ -5,84 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar med baconsås",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353230860,
-       "meals_id": 780630062,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353230861,
-       "meals_id": 780630062,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Björnbärskräm med mjölk",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Broccolisoppa med mjukt bröd",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353230866,
-       "meals_id": 780630071,
-       "name": "Vete"
-      },
-      {
-       "id": 353230867,
-       "meals_id": 780630071,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353230868,
-       "meals_id": 780630071,
-       "name": "Råg"
-      },
-      {
-       "id": 353230869,
-       "meals_id": 780630071,
-       "name": "Korn"
-      },
-      {
-       "id": 353230870,
-       "meals_id": 780630071,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353230871,
-       "meals_id": 780630071,
-       "name": "Selleri"
-      },
-      {
-       "id": 353230872,
-       "meals_id": 780630071,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -145,7 +71,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -193,6 +119,101 @@
       {
        "id": 353230917,
        "meals_id": 780630144,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig fisksoppa med räkor, aioli och mjukt bröd",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353230920,
+       "meals_id": 780630165,
+       "name": "Fisk"
+      },
+      {
+       "id": 353230921,
+       "meals_id": 780630165,
+       "name": "Kräftdjur"
+      },
+      {
+       "id": 353230922,
+       "meals_id": 780630165,
+       "name": "Blötdjur"
+      },
+      {
+       "id": 353230923,
+       "meals_id": 780630165,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353230924,
+       "meals_id": 780630165,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353230925,
+       "meals_id": 780630165,
+       "name": "Ägg"
+      },
+      {
+       "id": 353230926,
+       "meals_id": 780630165,
+       "name": "Vete"
+      },
+      {
+       "id": 353230927,
+       "meals_id": 780630165,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353230928,
+       "meals_id": 780630165,
+       "name": "Råg"
+      },
+      {
+       "id": 353230929,
+       "meals_id": 780630165,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pannacotta med bärkompott",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 353230932,
+       "meals_id": 780630170,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fläskfilé med skysås och potatisgratäng",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353230936,
+       "meals_id": 780630173,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353230937,
+       "meals_id": 780630173,
        "name": "Mjölk"
       }
      ],

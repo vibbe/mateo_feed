@@ -5,88 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ugnstekt fisk med vitt vin och dill, potatis, ärter",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353224663,
-       "meals_id": 780622951,
-       "name": "Fisk"
-      },
-      {
-       "id": 353224664,
-       "meals_id": 780622951,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353224665,
-       "meals_id": 780622951,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pannbiff, salsa, ris",
-     "type": "Lunch alt.",
-     "allergens": [
-      {
-       "id": 353224666,
-       "meals_id": 780622962,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Mangosoppa",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Dillköttgryta, potatis, slottsgrönsaker",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353224669,
-       "meals_id": 780622968,
-       "name": "Selleri"
-      },
-      {
-       "id": 353224670,
-       "meals_id": 780622968,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynsgröt",
-     "type": "Middag alt.",
-     "allergens": [
-      {
-       "id": 353224671,
-       "meals_id": 780622974,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -192,7 +114,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -326,6 +248,86 @@
        "id": 353224726,
        "meals_id": 780623073,
        "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Västerbottenröding, vitvinssås, potatis, romanescoblandning",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353224737,
+       "meals_id": 780623090,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353224738,
+       "meals_id": 780623090,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353224739,
+       "meals_id": 780623090,
+       "name": "Fisk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pepparkakscheescake",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 353224740,
+       "meals_id": 780623095,
+       "name": "Vete"
+      },
+      {
+       "id": 353224741,
+       "meals_id": 780623095,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353224742,
+       "meals_id": 780623095,
+       "name": "Ägg"
+      },
+      {
+       "id": 353224743,
+       "meals_id": 780623095,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Julskinka, legymsallad, potatis, grönsallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353224747,
+       "meals_id": 780623103,
+       "name": "Senap"
+      },
+      {
+       "id": 353224748,
+       "meals_id": 780623103,
+       "name": "Ägg"
+      },
+      {
+       "id": 353224749,
+       "meals_id": 780623103,
+       "name": "Mjölk"
       }
      ],
      "labels": []

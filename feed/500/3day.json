@@ -5,13 +5,13 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
   {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
+   "date": "2026-12-29",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
@@ -25,8 +25,8 @@
    "missing": false
   },
   {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
+   "date": "2026-12-30",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
@@ -40,14 +40,30 @@
    "missing": false
   },
   {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [],
+     "name": "GOTT NYTT ÅR!",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 353236939,
+       "meals_id": 780642176,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353236940,
+       "meals_id": 780642176,
+       "name": "Ägg"
+      },
+      {
+       "id": 353236941,
+       "meals_id": 780642176,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     }
    ],

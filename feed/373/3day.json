@@ -5,63 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korvstroganoff, ris",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 353226272,
-       "meals_id": 780624480,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353226273,
-       "meals_id": 780624480,
-       "name": "Senap"
-      },
-      {
-       "id": 353226274,
-       "meals_id": 780624480,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Krämig quornstroganoff med ris",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 353226283,
-       "meals_id": 780624486,
-       "name": "Ägg"
-      },
-      {
-       "id": 353226284,
-       "meals_id": 780624486,
-       "name": "Selleri"
-      },
-      {
-       "id": 353226285,
-       "meals_id": 780624486,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -122,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -195,6 +142,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

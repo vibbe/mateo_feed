@@ -5,88 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korv Forsell med ris",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 353220380,
-       "meals_id": 780618927,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353220381,
-       "meals_id": 780618927,
-       "name": "Senap"
-      },
-      {
-       "id": 353220382,
-       "meals_id": 780618927,
-       "name": "Laktos"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Sparrissoppa med brytbröd",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 353220385,
-       "meals_id": 780618930,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353220386,
-       "meals_id": 780618930,
-       "name": "Vete"
-      },
-      {
-       "id": 353220387,
-       "meals_id": 780618930,
-       "name": "Ägg"
-      },
-      {
-       "id": 353220388,
-       "meals_id": 780618930,
-       "name": "Laktos"
-      },
-      {
-       "id": 353220389,
-       "meals_id": 780618930,
-       "name": "Fisk"
-      },
-      {
-       "id": 353220390,
-       "meals_id": 780618930,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353220391,
-       "meals_id": 780618930,
-       "name": "Senap"
-      },
-      {
-       "id": 353220392,
-       "meals_id": 780618930,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -172,7 +94,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -222,6 +144,53 @@
        "name": "Senap"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Carbonara med pasta",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 353220493,
+       "meals_id": 780619012,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220494,
+       "meals_id": 780619012,
+       "name": "Laktos"
+      },
+      {
+       "id": 353220495,
+       "meals_id": 780619012,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353220496,
+       "meals_id": 780619012,
+       "name": "Senap"
+      },
+      {
+       "id": 353220497,
+       "meals_id": 780619012,
+       "name": "Sojabönor "
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Nyårs meny",
+     "type": " Kvällsmat",
+     "allergens": [],
      "labels": []
     }
    ],

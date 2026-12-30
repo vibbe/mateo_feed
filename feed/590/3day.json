@@ -5,37 +5,10 @@
  "organization": "Uppsala",
  "organizationSlug": "uppsala",
  "county": "Uppsala län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Frukostkorv med pepparrotssås och kokt potatis",
-     "type": "Lunch dagens husman",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Kycklinggryta med kokosmjölk och jasminris",
-     "type": "Dagens alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Rotselleribiffar med kall pepparrotssås och kokt potatis",
-     "type": "Dagens gröna",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -60,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -83,6 +56,33 @@
     {
      "name": "Wok med grönsaker, nudlar och kokosmjölk",
      "type": "Dagens gröna",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": "Nyårsafton",
+   "meals": [
+    {
+     "name": "Nyårsafton lunch med förrätt",
+     "type": "Lunch dagens husman",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Nyårsafton grön lunch med förrätt",
+     "type": "Dagens gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Hallon- och yoghurtswiss med maränger",
+     "type": "Efterrätt",
      "allergens": [],
      "labels": []
     }

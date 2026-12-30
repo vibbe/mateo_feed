@@ -5,79 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": "Jul lov",
-   "meals": [
-    {
-     "name": "Pytt i panna",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353227572,
-       "meals_id": 780625509,
-       "name": "Selleri"
-      }
-     ],
-     "labels": [
-      {
-       "id": 138164427,
-       "meals_id": 780625509,
-       "name": "Gris",
-       "color": "pink",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Fil/yoghurt med flingor",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 353227573,
-       "meals_id": 780625517,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353227574,
-       "meals_id": 780625517,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353227575,
-       "meals_id": 780625517,
-       "name": "Sojabönor "
-      },
-      {
-       "id": 353227576,
-       "meals_id": 780625517,
-       "name": "Råg"
-      },
-      {
-       "id": 353227577,
-       "meals_id": 780625517,
-       "name": "Havre"
-      }
-     ],
-     "labels": [
-      {
-       "id": 138164430,
-       "meals_id": 780625517,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -179,7 +110,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -236,6 +167,21 @@
        "icon": null
       }
      ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "STÄNGT",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
     }
    ],
    "relative": "tomorrow",

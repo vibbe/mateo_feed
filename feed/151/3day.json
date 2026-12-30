@@ -5,74 +5,10 @@
  "organization": "Strömsund",
  "organizationSlug": "stromsund",
  "county": "Jämtlands län",
- "today": "2026-12-29",
- "built": "2026-12-29T04:37:03+00:00",
+ "today": "2026-12-30",
+ "built": "2026-12-30T03:27:04+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Korvstroganoff, ris, coleslaw",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 335659129,
-       "meals_id": 755458774,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659130,
-       "meals_id": 755458774,
-       "name": "Senap"
-      },
-      {
-       "id": 335659131,
-       "meals_id": 755458774,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Tropisk kräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Leverbiff, brunsås, potatis, vitkålslingon",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 335659132,
-       "meals_id": 755458781,
-       "name": "Mjölk"
-      },
-      {
-       "id": 335659133,
-       "meals_id": 755458781,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 335659134,
-       "meals_id": 755458781,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 335659135,
-       "meals_id": 755458781,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-29",
    "weekday": "Tisdag",
@@ -140,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -199,6 +135,101 @@
        "id": 335659180,
        "meals_id": 755458865,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Grillad ryggbiff, potatisgratäng, rostade rotfrukter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 335659181,
+       "meals_id": 755458886,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659182,
+       "meals_id": 755458886,
+       "name": "Selleri"
+      },
+      {
+       "id": 335659183,
+       "meals_id": 755458886,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 335659184,
+       "meals_id": 755458886,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 335659185,
+       "meals_id": 755458886,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kökets pannacotta med havreflarn",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 335659192,
+       "meals_id": 755458897,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659193,
+       "meals_id": 755458897,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 335659194,
+       "meals_id": 755458897,
+       "name": "Havre"
+      },
+      {
+       "id": 335659195,
+       "meals_id": 755458897,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Renskavsgryta, potatismos, blomkål, rårörda lingon",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 335659196,
+       "meals_id": 755458904,
+       "name": "Mjölk"
+      },
+      {
+       "id": 335659197,
+       "meals_id": 755458904,
+       "name": "Selleri"
+      },
+      {
+       "id": 335659198,
+       "meals_id": 755458904,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 335659199,
+       "meals_id": 755458904,
+       "name": "Sojabönor"
       }
      ],
      "labels": []
