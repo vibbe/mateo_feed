@@ -5,88 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Spenatpinnar med kokt potatis och remouladsås",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353234294,
-       "meals_id": 780637616,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353234295,
-       "meals_id": 780637616,
-       "name": "Laktos"
-      },
-      {
-       "id": 353234296,
-       "meals_id": 780637616,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353234297,
-       "meals_id": 780637616,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353234298,
-       "meals_id": 780637616,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fiskpanett med kokt potatis och remouladsås",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353234299,
-       "meals_id": 780637618,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353234300,
-       "meals_id": 780637618,
-       "name": "Vete"
-      },
-      {
-       "id": 353234301,
-       "meals_id": 780637618,
-       "name": "Fisk"
-      },
-      {
-       "id": 353234302,
-       "meals_id": 780637618,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353234303,
-       "meals_id": 780637618,
-       "name": "Senap"
-      },
-      {
-       "id": 353234304,
-       "meals_id": 780637618,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -105,13 +27,21 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": "Nyårsafton",
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": "Nyårsdagen",
    "meals": [],
    "relative": "tomorrow",
    "missing": false

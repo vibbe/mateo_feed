@@ -5,47 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Gratinerad kasler med broccoligratäng & kokt potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171842,
-       "meals_id": 780668429,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Fruktsallad",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171843,
-       "meals_id": 780668430,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -80,7 +43,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -124,6 +87,43 @@
       {
        "id": 138171848,
        "meals_id": 780668451,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Grillad kyckling med paprikasås & potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171849,
+       "meals_id": 780668456,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Kokospannacotta",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171850,
+       "meals_id": 780668459,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"

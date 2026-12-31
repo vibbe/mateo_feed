@@ -5,75 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fläskköttsgryta med rotfrukter och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353229977,
-       "meals_id": 780628887,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353229978,
-       "meals_id": 780628887,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Chokladpudding med vispad grädde",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 353229979,
-       "meals_id": 780628891,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köttfärssås med pasta eller kokt potatis",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353229980,
-       "meals_id": 780628894,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353229981,
-       "meals_id": 780628894,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353229982,
-       "meals_id": 780628894,
-       "name": "Senap"
-      },
-      {
-       "id": 353229983,
-       "meals_id": 780628894,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -125,7 +60,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -215,6 +150,96 @@
        "id": 353230033,
        "meals_id": 780628945,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnsbakad lax med ost- och örttäcke samt kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353230045,
+       "meals_id": 780628962,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353230046,
+       "meals_id": 780628962,
+       "name": "Fisk"
+      },
+      {
+       "id": 353230047,
+       "meals_id": 780628962,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Hallonmousse med vispad grädde",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 353230052,
+       "meals_id": 780628965,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353230053,
+       "meals_id": 780628965,
+       "name": "Ägg"
+      },
+      {
+       "id": 353230054,
+       "meals_id": 780628965,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353230055,
+       "meals_id": 780628965,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353230056,
+       "meals_id": 780628965,
+       "name": "Mandel"
+      },
+      {
+       "id": 353230057,
+       "meals_id": 780628965,
+       "name": "Hasselnöt"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Wallenbergare med potatismos och brynt smör",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353230058,
+       "meals_id": 780628970,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353230059,
+       "meals_id": 780628970,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353230060,
+       "meals_id": 780628970,
+       "name": "Ägg"
       }
      ],
      "labels": []

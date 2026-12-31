@@ -5,75 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med potatis, gräddsås och grönsaker",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171623,
-       "meals_id": 780667512,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Ärtlimpa med sås",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171624,
-       "meals_id": 780667513,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Persika och grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171625,
-       "meals_id": 780667515,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Rösti med bacon",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171626,
-       "meals_id": 780667517,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -136,7 +71,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -183,6 +118,57 @@
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": "Nyårsdagen",
+   "meals": [
+    {
+     "name": "Varm rökt lax med potatis och romsås",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171634,
+       "meals_id": 780667540,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Citronrulltårta",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171635,
+       "meals_id": 780667541,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Kökets paj med dressing",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 138171636,
+       "meals_id": 780667542,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
       }
      ]
     }

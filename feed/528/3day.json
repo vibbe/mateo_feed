@@ -5,41 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Moussaka",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353238606,
-       "meals_id": 780644369,
-       "name": "Vete"
-      },
-      {
-       "id": 353238607,
-       "meals_id": 780644369,
-       "name": "Fisk"
-      },
-      {
-       "id": 353238608,
-       "meals_id": 780644369,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -68,7 +37,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -93,6 +62,37 @@
       {
        "id": 353238614,
        "meals_id": 780644378,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Nyårsdagen",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 353238615,
+       "meals_id": 780644382,
+       "name": "Vete"
+      },
+      {
+       "id": 353238616,
+       "meals_id": 780644382,
+       "name": "Fisk"
+      },
+      {
+       "id": 353238617,
+       "meals_id": 780644382,
        "name": "Spannmål som innehåller gluten"
       }
      ],

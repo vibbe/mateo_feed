@@ -5,41 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskburgare med brod, dressing, potatismos",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353234605,
-       "meals_id": 780638130,
-       "name": "Vete"
-      },
-      {
-       "id": 353234606,
-       "meals_id": 780638130,
-       "name": "Fisk"
-      },
-      {
-       "id": 353234607,
-       "meals_id": 780638130,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -74,13 +43,21 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": "Nyårsafton",
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": "Nyårsdagen",
    "meals": [],
    "relative": "tomorrow",
    "missing": false

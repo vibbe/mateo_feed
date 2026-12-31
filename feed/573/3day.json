@@ -5,47 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Blodpalt",
-     "type": "Lunch ML",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttkorv, potatismos, senapssås",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 353223449,
-       "meals_id": 780621504,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353223450,
-       "meals_id": 780621504,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353223451,
-       "meals_id": 780621504,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -96,7 +59,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -154,6 +117,74 @@
        "id": 353223492,
        "meals_id": 780621543,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt Lax, vitvinsås ,potatis",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 353223504,
+       "meals_id": 780621559,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353223505,
+       "meals_id": 780621559,
+       "name": "Blötdjur"
+      },
+      {
+       "id": 353223506,
+       "meals_id": 780621559,
+       "name": "Fisk"
+      },
+      {
+       "id": 353223507,
+       "meals_id": 780621559,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklingspett, currysås, ris",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 353223516,
+       "meals_id": 780621562,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353223517,
+       "meals_id": 780621562,
+       "name": "Senap"
+      },
+      {
+       "id": 353223518,
+       "meals_id": 780621562,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353223519,
+       "meals_id": 780621562,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 353223520,
+       "meals_id": 780621562,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

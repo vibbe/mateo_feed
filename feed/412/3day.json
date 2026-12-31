@@ -5,55 +5,10 @@
  "organization": "Malmö",
  "organizationSlug": "malmo",
  "county": "Skåne län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Ångad fisk med ägg- och persiljesås, potatis och rostade betor",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Julig Änglamat (pepparkaka, lingonsylt, vispad grädde)",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
-     "type": "Veckans Alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
-     "type": "Veckans Gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Varm smörgås med brieost och salami serveras med *grönsaker",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Smörgås med kyckling/curryröra och *grönsaker",
-     "type": "Veckans Kvällsalternativ",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -96,7 +51,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -130,6 +85,51 @@
     },
     {
      "name": "Räkmacka med citron/dillmajonnäs, *sallad och *ägg",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Smörgås med kyckling/curryröra och *grönsaker",
+     "type": "Veckans Kvällsalternativ",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": "Nyårsdag",
+   "meals": [
+    {
+     "name": "Bouillabaisse - fransk fisk- och skaldjurs gryta serveras med potatis och saffransaioli",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ananasmousse",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
+     "type": "Veckans Alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
+     "type": "Veckans Gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Polarpizza med skinka och *pizzasallad",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []

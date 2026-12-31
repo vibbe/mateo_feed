@@ -5,33 +5,10 @@
  "organization": "Gislaved",
  "organizationSlug": "gislaved",
  "county": "Jönköpings län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sprödbakad fisk serveras med kokt potatis och kall dillsås",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138162838,
-       "meals_id": 780617197,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -52,13 +29,21 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": "Nyårsafton",
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": "Nyårsdagen",
    "meals": [],
    "relative": "tomorrow",
    "missing": false

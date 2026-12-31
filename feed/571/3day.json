@@ -5,48 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Blodpudding, bacon",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 353220734,
-       "meals_id": 780619143,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar, potatis, sås, kokta grönsaker",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 353220740,
-       "meals_id": 780619148,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353220741,
-       "meals_id": 780619148,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -92,7 +54,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -150,6 +112,59 @@
        "id": 353220882,
        "meals_id": 780619212,
        "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt Lax, vitvinsås ,potatis",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 353220925,
+       "meals_id": 780619238,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353220926,
+       "meals_id": 780619238,
+       "name": "Blötdjur"
+      },
+      {
+       "id": 353220927,
+       "meals_id": 780619238,
+       "name": "Fisk"
+      },
+      {
+       "id": 353220928,
+       "meals_id": 780619238,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Köttgryta med rotfrukter, potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 353220932,
+       "meals_id": 780619247,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353220933,
+       "meals_id": 780619247,
+       "name": "Selleri"
       }
      ],
      "labels": []

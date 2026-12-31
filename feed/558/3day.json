@@ -5,70 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fläskköttsgryta med rotfrukter och kokt potatis",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353238259,
-       "meals_id": 780644013,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353238260,
-       "meals_id": 780644013,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Persikahalva med vaniljkvarg",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 353238261,
-       "meals_id": 780644016,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ugnspannkaka med sylt",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353238262,
-       "meals_id": 780644017,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353238263,
-       "meals_id": 780644017,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353238264,
-       "meals_id": 780644017,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -130,7 +70,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -195,6 +135,76 @@
        "id": 353238279,
        "meals_id": 780644036,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnsstekt laxfilé med hollandaisesås och kokt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353238280,
+       "meals_id": 780644041,
+       "name": "Fisk"
+      },
+      {
+       "id": 353238281,
+       "meals_id": 780644041,
+       "name": "Ägg"
+      },
+      {
+       "id": 353238282,
+       "meals_id": 780644041,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Chokladkaka",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 353238283,
+       "meals_id": 780644044,
+       "name": "Ägg"
+      },
+      {
+       "id": 353238284,
+       "meals_id": 780644044,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353238285,
+       "meals_id": 780644044,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Stekt kycklinglårfilé med dragonsås och rostad kulpotatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353238286,
+       "meals_id": 780644047,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353238287,
+       "meals_id": 780644047,
+       "name": "Mjölk"
       }
      ],
      "labels": []

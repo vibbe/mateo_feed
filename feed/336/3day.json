@@ -5,114 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskburgare serveras med bröd och dressing",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353227605,
-       "meals_id": 780625541,
-       "name": "Vete"
-      },
-      {
-       "id": 353227606,
-       "meals_id": 780625541,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353227607,
-       "meals_id": 780625541,
-       "name": "Havre"
-      },
-      {
-       "id": 353227608,
-       "meals_id": 780625541,
-       "name": "Selleri"
-      },
-      {
-       "id": 353227609,
-       "meals_id": 780625541,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353227610,
-       "meals_id": 780625541,
-       "name": "Senap"
-      },
-      {
-       "id": 353227611,
-       "meals_id": 780625541,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353227612,
-       "meals_id": 780625541,
-       "name": "Fisk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 138164437,
-       "meals_id": 780625541,
-       "name": "Fisk",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Mjölk med smörgås och pålägg",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 353227613,
-       "meals_id": 780625547,
-       "name": "Vete"
-      },
-      {
-       "id": 353227614,
-       "meals_id": 780625547,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353227615,
-       "meals_id": 780625547,
-       "name": "Havre"
-      },
-      {
-       "id": 353227616,
-       "meals_id": 780625547,
-       "name": "Råg"
-      },
-      {
-       "id": 353227617,
-       "meals_id": 780625547,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 138164439,
-       "meals_id": 780625547,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -169,7 +65,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -184,6 +80,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

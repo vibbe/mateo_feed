@@ -5,93 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-30",
- "built": "2026-12-30T03:27:04+00:00",
+ "today": "2026-12-31",
+ "built": "2026-12-31T03:37:41+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fisk Björkeby med kokt potatis och örtdressing",
-     "type": "Lunch 1",
-     "allergens": [
-      {
-       "id": 353229235,
-       "meals_id": 780627883,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353229236,
-       "meals_id": 780627883,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229237,
-       "meals_id": 780627883,
-       "name": "Fisk"
-      },
-      {
-       "id": 353229238,
-       "meals_id": 780627883,
-       "name": "Vete"
-      },
-      {
-       "id": 353229239,
-       "meals_id": 780627883,
-       "name": "Senap"
-      },
-      {
-       "id": 353229240,
-       "meals_id": 780627883,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risottobiffar med kokt potatis och örtdressing",
-     "type": "Lunch 2",
-     "allergens": [
-      {
-       "id": 353229248,
-       "meals_id": 780627891,
-       "name": "Senap"
-      },
-      {
-       "id": 353229249,
-       "meals_id": 780627891,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229250,
-       "meals_id": 780627891,
-       "name": "Fisk"
-      },
-      {
-       "id": 353229251,
-       "meals_id": 780627891,
-       "name": "Ägg"
-      },
-      {
-       "id": 353229252,
-       "meals_id": 780627891,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 353229253,
-       "meals_id": 780627891,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-30",
    "weekday": "Onsdag",
@@ -152,12 +69,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",
