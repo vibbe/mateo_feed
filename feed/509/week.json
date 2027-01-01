@@ -6,40 +6,131 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Korvstoganoff och ris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367130041,
+       "meals_id": 799990720,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk stoganoff med ris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367130042,
+       "meals_id": 799990721,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Kycklinggryta med bulgur",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kokosgryta med bulgur",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367130043,
+       "meals_id": 799990726,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Potatisbullar serveras med lingon sylt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "kycklingschnitzel, stekt potatis med vitlökssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367130044,
+       "meals_id": 799990736,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367130045,
+       "meals_id": 799990736,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367130046,
+       "meals_id": 799990736,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk schnitzel med stekt potatis och vitlöksdressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367130047,
+       "meals_id": 799990737,
+       "name": "Vete"
+      },
+      {
+       "id": 367130048,
+       "meals_id": 799990737,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

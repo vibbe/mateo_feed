@@ -6,39 +6,44 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pasta med skinksås",
+     "name": "Kebabskavsgryta med ärt- och bondbönor samt havreris",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353234601,
-       "meals_id": 780638123,
+       "id": 367126880,
+       "meals_id": 799986054,
        "name": "Vete"
       },
       {
-       "id": 353234602,
-       "meals_id": 780638123,
+       "id": 367126881,
+       "meals_id": 799986054,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353234603,
-       "meals_id": 780638123,
-       "name": "Senap"
+       "id": 367126882,
+       "meals_id": 799986054,
+       "name": "Havre"
       },
       {
-       "id": 353234604,
-       "meals_id": 780638123,
-       "name": "Sojabönor"
+       "id": 367126883,
+       "meals_id": 799986054,
+       "name": "Råg"
+      },
+      {
+       "id": 367126884,
+       "meals_id": 799986054,
+       "name": "Korn"
       }
      ],
      "labels": []
@@ -46,80 +51,107 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskburgare med brod, dressing, potatismos",
+     "name": "Ostpanerad kycklingschnitzel. klyftpotatis",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353234605,
-       "meals_id": 780638130,
-       "name": "Vete"
-      },
-      {
-       "id": 353234606,
-       "meals_id": 780638130,
-       "name": "Fisk"
-      },
-      {
-       "id": 353234607,
-       "meals_id": 780638130,
-       "name": "Spannmål som innehåller gluten"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kycklinglårfilé, bearnaisesås, potatisgratäng",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353234608,
-       "meals_id": 780638134,
+       "id": 367126885,
+       "meals_id": 799986060,
        "name": "Mjölk"
       },
       {
-       "id": 353234609,
-       "meals_id": 780638134,
+       "id": 367126886,
+       "meals_id": 799986060,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353234610,
-       "meals_id": 780638134,
+       "id": 367126887,
+       "meals_id": 799986060,
        "name": "Selleri"
       }
      ],
      "labels": []
-    },
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": "Trettondagen",
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
     {
-     "name": "Gott Nytt År!",
-     "type": "Dagens 2",
-     "allergens": [],
+     "name": "Pastagratäng med soja paprigano",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367126888,
+       "meals_id": 799986072,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367126889,
+       "meals_id": 799986072,
+       "name": "Vete"
+      },
+      {
+       "id": 367126890,
+       "meals_id": 799986072,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367126891,
+       "meals_id": 799986072,
+       "name": "Senap"
+      },
+      {
+       "id": 367126892,
+       "meals_id": 799986072,
+       "name": "Mjölk"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
-   "meals": []
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Majsbiff med bulgur och sweet chilidressing",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367126893,
+       "meals_id": 799986079,
+       "name": "Vete"
+      },
+      {
+       "id": 367126894,
+       "meals_id": 799986079,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367126895,
+       "meals_id": 799986079,
+       "name": "Havre"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

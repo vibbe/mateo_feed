@@ -6,45 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korvstroganoff serveras med pasta",
+     "name": "Köttbullar serveras med pasta",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138171138,
-       "meals_id": 780664668,
-       "name": "Korv",
-       "color": "pink",
-       "icon": null
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lasagne",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171143,
-       "meals_id": 780664676,
+       "id": 141049525,
+       "meals_id": 799982989,
        "name": "Färs",
        "color": "deep-orange",
        "icon": "pot"
@@ -54,18 +33,66 @@
    ]
   },
   {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt kyckling med kall sås och klyftpotatis",
+     "name": "Tomatsoppa serveras med nybakat bröd och ost",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138171145,
-       "meals_id": 780664683,
+       "id": 141049528,
+       "meals_id": 799982999,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt fisk serveras med kall sås och potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049533,
+       "meals_id": 799983011,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinggryta med curry serveras med ris",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049536,
+       "meals_id": 799983017,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -73,18 +100,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
   }
  ]
 }

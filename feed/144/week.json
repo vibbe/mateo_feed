@@ -6,60 +6,39 @@
  "organizationSlug": "sjobo",
  "county": "Skåne län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": "LOV",
-   "meals": [
-    {
-     "name": "Kökets val",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": "LOV",
-   "meals": [
-    {
-     "name": "Kökets val",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": "LOV",
-   "meals": [
-    {
-     "name": "Kökets val",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "NYÅRSAFTON",
    "meals": []
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": "TRETTONDAGEN",
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": "Stängd dag",
+   "meals": []
+  },
+  {
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "NYÅRSDAG",
+   "deviation": "LOV",
    "meals": []
   }
  ]

@@ -6,39 +6,79 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
+   "meals": [
+    {
+     "name": "Ugnsstekt quornfilé med klyftpotatis och aioli",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367128201,
+       "meals_id": 799988396,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367128202,
+       "meals_id": 799988396,
+       "name": "Senap"
+      },
+      {
+       "id": 367128203,
+       "meals_id": 799988396,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Stekt kycklinglårfilé med klyftpotatis och aioli",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367128204,
+       "meals_id": 799988398,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367128205,
+       "meals_id": 799988398,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": "Trettondagen",
    "meals": []
   },
   {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
+   "deviation": null,
    "meals": []
   }
  ]

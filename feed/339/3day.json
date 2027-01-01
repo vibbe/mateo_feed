@@ -6,14 +6,37 @@
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
  "today": "2027-01-01",
- "built": "2027-01-01T03:43:50+00:00",
- "fetched": "2026-12-25T22:05:57+00:00",
+ "built": "2027-01-01T22:47:15+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": [],
+   "meals": [
+    {
+     "name": "Nyårsafton",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 367119659,
+       "meals_id": 799974050,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367119660,
+       "meals_id": 799974050,
+       "name": "Fisk"
+      },
+      {
+       "id": 367119661,
+       "meals_id": 799974050,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "yesterday",
    "missing": false
   },
@@ -21,7 +44,30 @@
    "date": "2027-01-01",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": [],
+   "meals": [
+    {
+     "name": "Nyårsdagen",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 367119705,
+       "meals_id": 799974076,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367119706,
+       "meals_id": 799974076,
+       "name": "Fisk"
+      },
+      {
+       "id": 367119707,
+       "meals_id": 799974076,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
    "relative": "today",
    "missing": false
   },

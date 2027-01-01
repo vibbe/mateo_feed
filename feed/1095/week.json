@@ -6,13 +6,13 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
@@ -28,8 +28,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138168078,
-       "meals_id": 780650944,
+       "id": 141046928,
+       "meals_id": 799969918,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -39,7 +39,7 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
@@ -55,8 +55,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138168089,
-       "meals_id": 780650974,
+       "id": 141046931,
+       "meals_id": 799969938,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -66,8 +66,14 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
@@ -82,8 +88,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138168096,
-       "meals_id": 780650994,
+       "id": 141046934,
+       "meals_id": 799969966,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -93,16 +99,31 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Kockens val",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046935,
+       "meals_id": 799969983,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

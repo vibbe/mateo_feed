@@ -6,40 +6,92 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367129721,
+       "meals_id": 799990392,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367129722,
+       "meals_id": 799990396,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367129723,
+       "meals_id": 799990400,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Köket väljer",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367129724,
+       "meals_id": 799990404,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

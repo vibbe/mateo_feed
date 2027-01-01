@@ -6,53 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-24",
-  "to": "2027-01-03"
+  "from": "2026-12-31",
+  "to": "2027-01-10"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": []
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -73,6 +31,139 @@
   },
   {
    "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korvstoganoff och ris",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367130041,
+       "meals_id": 799990720,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk stoganoff med ris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367130042,
+       "meals_id": 799990721,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinggryta med bulgur",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kokosgryta med bulgur",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367130043,
+       "meals_id": 799990726,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Potatisbullar serveras med lingon sylt",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "kycklingschnitzel, stekt potatis med vitlökssås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367130044,
+       "meals_id": 799990736,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367130045,
+       "meals_id": 799990736,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367130046,
+       "meals_id": 799990736,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk schnitzel med stekt potatis och vitlöksdressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367130047,
+       "meals_id": 799990737,
+       "name": "Vete"
+      },
+      {
+       "id": 367130048,
+       "meals_id": 799990737,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-10",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

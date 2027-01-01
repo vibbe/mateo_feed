@@ -6,48 +6,48 @@
  "organizationSlug": "malmo",
  "county": "Skåne län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fläskkorv med pepparrotssås, kokt potatis och morötter",
+     "name": "Ugnsbakad falukorv, potatismos och kokta morötter",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Körsbärskräm serveras med *kaffegrädde",
+     "name": "Drottningkräm serveras med *kaffegrädde",
      "type": "Dessert",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
+     "name": "Pytt i panna serveras med *rödbetor och *stekt ägg",
      "type": "Veckans Alternativ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
+     "name": "Vegetarisk lasagnette serveras med kokta grönsaker",
      "type": "Veckans Gröna",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Broccolisoppa serveras med *bröd och *pålägg",
+     "name": "Jordärtskockssoppa serveras med *bröd och *ost",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Smörgås med kyckling/curryröra och *grönsaker",
+     "name": "Grönkål och fetaostpaj serveras med *grönsak",
      "type": "Veckans Kvällsalternativ",
      "allergens": [],
      "labels": []
@@ -55,42 +55,42 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
-   "deviation": null,
+   "deviation": "Trettonafton",
    "meals": [
     {
-     "name": "Ångad fisk med ägg- och persiljesås, potatis och rostade betor",
+     "name": "Kokt lax med romsås, potatis och klostergrönsaker",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Julig Änglamat (pepparkaka, lingonsylt, vispad grädde)",
+     "name": "Aprikoshalva med *vispad grädde",
      "type": "Dessert",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
+     "name": "Pytt i panna serveras med *rödbetor och *stekt ägg",
      "type": "Veckans Alternativ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
+     "name": "Vegetarisk lasagnette serveras med kokta grönsaker",
      "type": "Veckans Gröna",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Varm smörgås med brieost och salami serveras med *grönsaker",
+     "name": "Smörrebröd: leverpastej/bacon och brieost/marmelad med *sallad och *grönsak",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Smörgås med kyckling/curryröra och *grönsaker",
+     "name": "Grönkål och fetaostpaj serveras med *grönsak",
      "type": "Veckans Kvällsalternativ",
      "allergens": [],
      "labels": []
@@ -98,42 +98,85 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": "Trettondedag jul",
+   "meals": [
+    {
+     "name": "Skinkstek med gräddsås, kokt potatis, rödkål och *gelé",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Citronfromage",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pytt i panna serveras med *rödbetor och *stekt ägg",
+     "type": "Veckans Alternativ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk lasagnette serveras med kokta grönsaker",
+     "type": "Veckans Gröna",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Löksill, potatis serveras med gräddfil och rödlök",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Grönkål och fetaostpaj serveras med *grönsak",
+     "type": "Veckans Kvällsalternativ",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Wallenbergare med potatismos, smält smör och ärtor",
+     "name": "Ängamatsoppa serveras med frikadeller och *kuvertbröd",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Päronsoppa serveras med vaniljkvarg",
+     "name": "Ostkaka serveras med *jordgubbssylt",
      "type": "Dessert",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
+     "name": "Pytt i panna serveras med *rödbetor och *stekt ägg",
      "type": "Veckans Alternativ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
+     "name": "Vegetarisk lasagnette serveras med kokta grönsaker",
      "type": "Veckans Gröna",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Lasagnette serveras med *blandad sallad",
+     "name": "Broccoligratäng serveras med skinka",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Smörgås med kyckling/curryröra och *grönsaker",
+     "name": "Grönkål och fetaostpaj serveras med *grönsak",
      "type": "Veckans Kvällsalternativ",
      "allergens": [],
      "labels": []
@@ -141,85 +184,42 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": [
-    {
-     "name": "Förrätt - Krustad med laxröra och *citron Huvudrätt - Fläskfilé, potatisgratäng, rödvinssås och slottsgrönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Chokladmoussetårta med exotisk fruktspegel",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
-     "type": "Veckans Alternativ",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
-     "type": "Veckans Gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Räkmacka med citron/dillmajonnäs, *sallad och *ägg",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Smörgås med kyckling/curryröra och *grönsaker",
-     "type": "Veckans Kvällsalternativ",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdag",
+   "deviation": null,
    "meals": [
     {
-     "name": "Bouillabaisse - fransk fisk- och skaldjurs gryta serveras med potatis och saffransaioli",
+     "name": "Kåldolmar med gräddsås, kokt potatis och ärtor *lingonsylt",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Ananasmousse",
+     "name": "Brylépudding serveras med *ljus sirap",
      "type": "Dessert",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Köttbullar med gräddsås, potatis och kokta grönsaker *lingonsylt",
+     "name": "Pytt i panna serveras med *rödbetor och *stekt ägg",
      "type": "Veckans Alternativ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Vegetarisk schnitzel med champinjonsås, potatis och kokta grönsaker",
+     "name": "Vegetarisk lasagnette serveras med kokta grönsaker",
      "type": "Veckans Gröna",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Polarpizza med skinka och *pizzasallad",
+     "name": "Bakad potatis med kall rostbiffröra och *grönsaker",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Smörgås med kyckling/curryröra och *grönsaker",
+     "name": "Grönkål och fetaostpaj serveras med *grönsak",
      "type": "Veckans Kvällsalternativ",
      "allergens": [],
      "labels": []

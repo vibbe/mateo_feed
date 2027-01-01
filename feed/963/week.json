@@ -6,30 +6,30 @@
  "organizationSlug": "aneby",
  "county": "Jönköpings län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttfärslimpa med kokt potatis, gräddsås, varma grönsaker & **lingonsylt",
+     "name": "Korv stroganoff med kokt ris och varma grönsaker",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Hemkokt hallonkräm",
+     "name": "*Vaniljglass med *chokladsås",
      "type": "Dessert",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "*Baconfyllda potatisbullar med **lingonsylt",
+     "name": "Hemkokt drottningkräm serveras med *äggsmörgås",
      "type": "Kvällsmål",
      "allergens": [],
      "labels": []
@@ -37,24 +37,24 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "*Raggmunk serveras med stekt fläsk, råkost och **lingonsylt",
+     "name": "*Pannbiff med kokt potatis, brunsås och varma grönsaker. Serveras med **lingonsylt",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "*Blåbärssoppa serveras med skorpa",
+     "name": "*Toscapäron med grädde",
      "type": "Dessert",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Grön ärtpuré & *smörgås",
+     "name": "*Ugnsbakad potatis fylld med skagenröra",
      "type": "Kvällsmål",
      "allergens": [],
      "labels": []
@@ -62,24 +62,49 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": "Trettondagen",
+   "meals": [
+    {
+     "name": "Rotfruktsgratäng serveras med rostbiff och varma grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "*Krämig chokladmousse",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "*Svampcrepes",
+     "type": "Kvällsmål",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "*Lättpanerad fisk med kokt potatis, *kall sås och varma grönsaker",
+     "name": "Köttfärssås med pasta, råkost & varma grönsaker",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "*Vaniljruta",
+     "name": "*Äppelpaj med vaniljsås",
      "type": "Dessert",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "*Varmkorv med potatismos",
+     "name": "Fläskpannkaka serveras med **lingonsylt",
      "type": "Kvällsmål",
      "allergens": [],
      "labels": []
@@ -87,49 +112,24 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": [
-    {
-     "name": "Förrätt: Hummersoppa toppad med färskost, Helstekt fläskfilé med hasselbackspotatis, rödvinsås och smörslungade grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vit chokladpannacotta med hallonsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Hönötårta med rostbiffröra",
-     "type": "Kvällsmål",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
+   "deviation": null,
    "meals": [
     {
-     "name": "*Ugnsbakad lax med kokt potatis, varma grönsaker och *kall skagensås",
+     "name": "Potatis- och purjolöksoppa & *smörgås",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "*Citronpaj med vispad grädde",
+     "name": "*Katrinplommonkaka med lättvispad grädde",
      "type": "Dessert",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Köttfärspaj serveras med *vitlöksdressing",
+     "name": "*Grillkorv med klyftpotatis och *coleslaw",
      "type": "Kvällsmål",
      "allergens": [],
      "labels": []

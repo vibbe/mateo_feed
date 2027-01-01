@@ -6,27 +6,27 @@
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Gratinerad falukorv med äpple ock lök, potatismos och grönsaker",
+     "name": "Stekt strömming med skirat smör, potatismos och grönsaker",
      "type": "Lunch",
      "allergens": [],
      "labels": [
       {
-       "id": 138168130,
-       "meals_id": 780651060,
-       "name": "Korv",
-       "color": "deep-orange",
-       "icon": "pork"
+       "id": 141046518,
+       "meals_id": 799967926,
+       "name": "Fisk & skaldjur",
+       "color": "light-blue",
+       "icon": "fish"
       }
      ]
     },
@@ -36,8 +36,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138168131,
-       "meals_id": 780651063,
+       "id": 141046520,
+       "meals_id": 799967937,
        "name": "Dessert & fikabröd",
        "color": "deep-orange",
        "icon": "dessert"
@@ -45,195 +45,13 @@
      ]
     },
     {
-     "name": "Köttfärssoppa med rotsaker och ostsmörgås",
+     "name": "Ugnspannkaka med sylt, grönsaker",
      "type": "Middag",
      "allergens": [],
      "labels": [
       {
-       "id": 138168135,
-       "meals_id": 780651070,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt fiskfilé, Grönsaker, Gräslökssås (varm), Kokt potatis",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168144,
-       "meals_id": 780651087,
-       "name": "Potatis och rotfrukter",
-       "color": "green",
-       "icon": "carrot"
-      },
-      {
-       "id": 138168145,
-       "meals_id": 780651087,
-       "name": "Sås & tillbehör",
-       "color": "brown",
-       "icon": null
-      },
-      {
-       "id": 138168146,
-       "meals_id": 780651087,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      },
-      {
-       "id": 138168147,
-       "meals_id": 780651087,
-       "name": "Sallad, grönsaker och råkost",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Fruktsoppa",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168149,
-       "meals_id": 780651090,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Nötköttbulle med grönsaker 50/50, Rödbetssallad, Kokt potatis, Grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168151,
-       "meals_id": 780651098,
-       "name": "Sallad, grönsaker och råkost",
-       "color": "green",
-       "icon": null
-      },
-      {
-       "id": 138168152,
-       "meals_id": 780651098,
-       "name": "Potatis och rotfrukter",
-       "color": "green",
-       "icon": "carrot"
-      },
-      {
-       "id": 138168153,
-       "meals_id": 780651098,
-       "name": "Köttfärs ",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med currysås, ris och bukettgrönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168165,
-       "meals_id": 780651121,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Fruktkräm",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168166,
-       "meals_id": 780651124,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Raggmunk med bacon, lingonsylt och grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168169,
-       "meals_id": 780651130,
-       "name": "Fläsk",
-       "color": "deep-orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Krustader med skagenröra. Pastrami med potatisgratäng, bearnaisesås och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168181,
-       "meals_id": 780651151,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Mintpäron med vispad grädde",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168184,
-       "meals_id": 780651157,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Ostpaj med blandsallad och dressing",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138168188,
-       "meals_id": 780651163,
+       "id": 141046522,
+       "meals_id": 799967939,
        "name": "Äggrätter",
        "color": "yellow",
        "icon": "egg"
@@ -243,32 +61,32 @@
    ]
   },
   {
-   "date": "2027-01-01",
-   "weekday": "Fredag",
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Inkokt lax med romsås, kokt potatis och grönsaker",
+     "name": "Pasta med ost- och skinksås, grönsaker",
      "type": "Lunch",
      "allergens": [],
      "labels": [
       {
-       "id": 138168196,
-       "meals_id": 780651184,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
+       "id": 141046526,
+       "meals_id": 799967967,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
       }
      ]
     },
     {
-     "name": "Rulltårtsbakelse",
+     "name": "Fruktsoppa",
      "type": "Efterrätt",
      "allergens": [],
      "labels": [
       {
-       "id": 138168197,
-       "meals_id": 780651185,
+       "id": 141046528,
+       "meals_id": 799967972,
        "name": "Dessert & fikabröd",
        "color": "deep-orange",
        "icon": "dessert"
@@ -276,13 +94,160 @@
      ]
     },
     {
-     "name": "Kasslergratäng med kokt potatis och grönsaker",
+     "name": "Stekt prinskorv, stuvad spenat, kokt potatis och grönsaker",
      "type": "Middag",
      "allergens": [],
      "labels": [
       {
-       "id": 138168199,
-       "meals_id": 780651190,
+       "id": 141046529,
+       "meals_id": 799967975,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Dovhjorts färsbiff med gräddsås, potatismos, svart vinbärsgelé och grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046533,
+       "meals_id": 799968005,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Ängladessert",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046535,
+       "meals_id": 799968017,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Kokt skinka med mimosasallad, kokt potatis och grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046537,
+       "meals_id": 799968022,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Redd grönsakssoppa",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046542,
+       "meals_id": 799968050,
+       "name": "Grönsaksrätt",
+       "color": "lime",
+       "icon": "climate"
+      }
+     ]
+    },
+    {
+     "name": "Kesokaka med jordgubbsylt",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046543,
+       "meals_id": 799968051,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Köttbullar med gräddsås, kokt potatis, lingonsylt och grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046544,
+       "meals_id": 799968053,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kokt fläskkorv med rotmos och grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046547,
+       "meals_id": 799968075,
+       "name": "Fläsk",
+       "color": "deep-orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Fruktsoppa",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046549,
+       "meals_id": 799968080,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Lasagnettegratäng med skinka och grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046550,
+       "meals_id": 799968085,
        "name": "Fläsk",
        "color": "deep-orange",
        "icon": "pork"

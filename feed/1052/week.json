@@ -6,66 +6,45 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Tacobuffé",
+     "name": "Korv med Tillbehör",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138169615,
-       "meals_id": 780657954,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
+       "id": 141048115,
+       "meals_id": 799976064,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt fisk med kall sås",
+     "name": "Köttfärssås med pasta",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138169616,
-       "meals_id": 780657962,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Stekt kyckling med klyftpotatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138169619,
-       "meals_id": 780657979,
+       "id": 141048116,
+       "meals_id": 799976089,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -75,12 +54,12 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Nyårsafton",
+     "name": "Trettondagsafton",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -88,15 +67,44 @@
    ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Currykyckling med ris",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141048117,
+       "meals_id": 799976111,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Nyårsdagen",
+     "name": "Mac and cheese",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": []
+     "labels": [
+      {
+       "id": 141048118,
+       "meals_id": 799976127,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
     }
    ]
   }

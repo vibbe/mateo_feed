@@ -6,61 +6,222 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
+     "name": "Kebabskavsgryta med ärt- och bondbönor samt havreris",
      "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367129037,
+       "meals_id": 799989376,
+       "name": "Vete"
+      },
+      {
+       "id": 367129038,
+       "meals_id": 799989376,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129039,
+       "meals_id": 799989376,
+       "name": "Havre"
+      },
+      {
+       "id": 367129040,
+       "meals_id": 799989376,
+       "name": "Råg"
+      },
+      {
+       "id": 367129041,
+       "meals_id": 799989376,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kebabskavsgryta med havreris",
+     "type": "Dagens 2",
      "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
+     "name": "Spenatpinnar med kokt potatis och remouladsås",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 367129042,
+       "meals_id": 799989382,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367129043,
+       "meals_id": 799989382,
+       "name": "Laktos"
+      },
+      {
+       "id": 367129044,
+       "meals_id": 799989382,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129045,
+       "meals_id": 799989382,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367129046,
+       "meals_id": 799989382,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnsstekt laxfilé med kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129047,
+       "meals_id": 799989384,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367129048,
+       "meals_id": 799989384,
+       "name": "Fisk"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
+     "name": "Tomatsoppa med nybakade baguetter",
      "type": "Dagens 1",
-     "allergens": [],
+     "allergens": [
+      {
+       "id": 367129049,
+       "meals_id": 799989389,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367129050,
+       "meals_id": 799989389,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129051,
+       "meals_id": 799989389,
+       "name": "Senap"
+      },
+      {
+       "id": 367129052,
+       "meals_id": 799989389,
+       "name": "Sojabönor"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Pastagratäng Vegonara",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367129053,
+       "meals_id": 799989391,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367129054,
+       "meals_id": 799989391,
+       "name": "Vete"
+      },
+      {
+       "id": 367129055,
+       "meals_id": 799989391,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129056,
+       "meals_id": 799989391,
+       "name": "Senap"
+      },
+      {
+       "id": 367129057,
+       "meals_id": 799989391,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pastagratäng med kyckling",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129058,
+       "meals_id": 799989392,
+       "name": "Vete"
+      },
+      {
+       "id": 367129059,
+       "meals_id": 799989392,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129060,
+       "meals_id": 799989392,
+       "name": "Senap"
+      },
+      {
+       "id": 367129061,
+       "meals_id": 799989392,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367129062,
+       "meals_id": 799989392,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

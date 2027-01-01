@@ -6,53 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-24",
-  "to": "2027-01-03"
+  "from": "2026-12-31",
+  "to": "2027-01-10"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": []
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -73,6 +31,172 @@
   },
   {
    "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "15",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk lasagne med sojafärs",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129505,
+       "meals_id": 799990029,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367129506,
+       "meals_id": 799990029,
+       "name": "Vete"
+      },
+      {
+       "id": 367129507,
+       "meals_id": 799990029,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129508,
+       "meals_id": 799990029,
+       "name": "Senap"
+      },
+      {
+       "id": 367129509,
+       "meals_id": 799990029,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "15",
+     "type": "Sallad",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt kycklinglårfilé med klyftpotatis och aioli",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129510,
+       "meals_id": 799990034,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367129511,
+       "meals_id": 799990034,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": "Trettondagen",
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig broccolisoppa med ost och mjukt bröd",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129512,
+       "meals_id": 799990041,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129513,
+       "meals_id": 799990041,
+       "name": "Senap"
+      },
+      {
+       "id": 367129514,
+       "meals_id": 799990041,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367129515,
+       "meals_id": 799990041,
+       "name": "Selleri"
+      },
+      {
+       "id": 367129516,
+       "meals_id": 799990041,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367129517,
+       "meals_id": 799990041,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Majsbiff med bulgur och sweet chilidressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129518,
+       "meals_id": 799990045,
+       "name": "Vete"
+      },
+      {
+       "id": 367129519,
+       "meals_id": 799990045,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367129520,
+       "meals_id": 799990045,
+       "name": "Havre"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-10",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

@@ -6,45 +6,45 @@
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stängt",
+     "name": "Kökets val",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 353223923,
-       "meals_id": 780622076,
+       "id": 367115324,
+       "meals_id": 799969824,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353223924,
-       "meals_id": 780622076,
+       "id": 367115325,
+       "meals_id": 799969824,
        "name": "Selleri"
       },
       {
-       "id": 353223925,
-       "meals_id": 780622076,
+       "id": 367115326,
+       "meals_id": 799969824,
        "name": "Mjölk"
       },
       {
-       "id": 353223926,
-       "meals_id": 780622076,
+       "id": 367115327,
+       "meals_id": 799969824,
        "name": "Laktos"
       }
      ],
      "labels": [
       {
-       "id": 138163627,
-       "meals_id": 780622076,
+       "id": 141046921,
+       "meals_id": 799969824,
        "name": "Pastasås/rätt",
        "color": "deep-purple",
        "icon": null
@@ -54,39 +54,39 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stängt",
+     "name": "Kökets val",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 353223927,
-       "meals_id": 780622107,
+       "id": 367115336,
+       "meals_id": 799969850,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353223928,
-       "meals_id": 780622107,
+       "id": 367115337,
+       "meals_id": 799969850,
        "name": "Selleri"
       },
       {
-       "id": 353223929,
-       "meals_id": 780622107,
+       "id": 367115338,
+       "meals_id": 799969850,
        "name": "Mjölk"
       },
       {
-       "id": 353223930,
-       "meals_id": 780622107,
+       "id": 367115339,
+       "meals_id": 799969850,
        "name": "Laktos"
       }
      ],
      "labels": [
       {
-       "id": 138163638,
-       "meals_id": 780622107,
+       "id": 141046924,
+       "meals_id": 799969850,
        "name": "Pastasås/rätt",
        "color": "deep-purple",
        "icon": null
@@ -96,39 +96,45 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stängt",
+     "name": "Stängt planeringsdag",
      "type": "Lunch",
      "allergens": [
       {
-       "id": 353223946,
-       "meals_id": 780622132,
+       "id": 367115346,
+       "meals_id": 799969878,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353223947,
-       "meals_id": 780622132,
+       "id": 367115347,
+       "meals_id": 799969878,
        "name": "Selleri"
       },
       {
-       "id": 353223948,
-       "meals_id": 780622132,
+       "id": 367115348,
+       "meals_id": 799969878,
        "name": "Mjölk"
       },
       {
-       "id": 353223949,
-       "meals_id": 780622132,
+       "id": 367115349,
+       "meals_id": 799969878,
        "name": "Laktos"
       }
      ],
      "labels": [
       {
-       "id": 138163647,
-       "meals_id": 780622132,
+       "id": 141046926,
+       "meals_id": 799969878,
        "name": "Pastasås/rätt",
        "color": "deep-purple",
        "icon": null
@@ -138,16 +144,46 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Kökets val",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 367115350,
+       "meals_id": 799969897,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367115351,
+       "meals_id": 799969897,
+       "name": "Selleri"
+      },
+      {
+       "id": 367115352,
+       "meals_id": 799969897,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367115353,
+       "meals_id": 799969897,
+       "name": "Laktos"
+      }
+     ],
+     "labels": [
+      {
+       "id": 141046927,
+       "meals_id": 799969897,
+       "name": "Pastasås/rätt",
+       "color": "deep-purple",
+       "icon": null
+      }
+     ]
+    }
+   ]
   }
  ]
 }

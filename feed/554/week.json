@@ -6,321 +6,347 @@
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fisksoppa Bouillabaisse med potatis",
+     "name": "Gratinerad korv med tomat & potatis",
+     "type": "Nr: 1",
+     "allergens": [
+      {
+       "id": 367111378,
+       "meals_id": 799965603,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367111379,
+       "meals_id": 799965603,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367111380,
+       "meals_id": 799965603,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pocherad fisk med senapssås & potatis",
      "type": "Nr: 2",
      "allergens": [
       {
-       "id": 353218976,
-       "meals_id": 780616931,
+       "id": 367111381,
+       "meals_id": 799965609,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 353218977,
-       "meals_id": 780616931,
-       "name": "Ägg"
-      },
-      {
-       "id": 353218978,
-       "meals_id": 780616931,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353218979,
-       "meals_id": 780616931,
+       "id": 367111382,
+       "meals_id": 799965609,
        "name": "Mjölk"
       },
       {
-       "id": 353218980,
-       "meals_id": 780616931,
-       "name": "Fisk"
+       "id": 367111383,
+       "meals_id": 799965609,
+       "name": "Laktos"
       },
       {
-       "id": 353218981,
-       "meals_id": 780616931,
-       "name": "Blötdjur"
-      },
-      {
-       "id": 353218982,
-       "meals_id": 780616931,
-       "name": "Kräftdjur"
+       "id": 367111384,
+       "meals_id": 799965609,
+       "name": "Senap"
       }
      ],
      "labels": []
     },
     {
-     "name": "Herrgårdslimpa med gräddsås & potatismos",
+     "name": "Kyckling med dijonsenapssås & klyftpotatis",
      "type": "Nr: 3",
      "allergens": [
       {
-       "id": 353218987,
-       "meals_id": 780616937,
+       "id": 367111385,
+       "meals_id": 799965611,
        "name": "Mjölk"
       },
       {
-       "id": 353218988,
-       "meals_id": 780616937,
+       "id": 367111386,
+       "meals_id": 799965611,
        "name": "Laktos"
-      },
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Viltmästargryta med potatis",
+     "type": "Nr: 4",
+     "allergens": [
       {
-       "id": 353218989,
-       "meals_id": 780616937,
+       "id": 367111391,
+       "meals_id": 799965614,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 353218990,
-       "meals_id": 780616937,
+       "id": 367111392,
+       "meals_id": 799965614,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367111393,
+       "meals_id": 799965614,
+       "name": "Laktos"
+      },
+      {
+       "id": 367111394,
+       "meals_id": 799965614,
+       "name": "Senap"
+      },
+      {
+       "id": 367111395,
+       "meals_id": 799965614,
        "name": "Ägg"
       }
      ],
      "labels": []
     },
     {
-     "name": "Portergryta med potatis",
-     "type": "Nr: 5",
+     "name": "Ugnspannkaka med bacon",
+     "type": "Nr: 6",
      "allergens": [
       {
-       "id": 353218995,
-       "meals_id": 780616943,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 367111397,
+       "meals_id": 799965622,
+       "name": "Ägg"
       },
       {
-       "id": 353218996,
-       "meals_id": 780616943,
+       "id": 367111398,
+       "meals_id": 799965622,
        "name": "Mjölk"
+      },
+      {
+       "id": 367111399,
+       "meals_id": 799965622,
+       "name": "Laktos"
+      },
+      {
+       "id": 367111400,
+       "meals_id": 799965622,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
     },
     {
-     "name": "Sparrissoppa med cremé + Körsbärskompott",
+     "name": "Jordärtskockssoppa + Smulpaj",
      "type": "Nr: 7",
      "allergens": [
       {
-       "id": 353218997,
-       "meals_id": 780616947,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353218998,
-       "meals_id": 780616947,
-       "name": "Vete"
-      },
-      {
-       "id": 353218999,
-       "meals_id": 780616947,
-       "name": "Ägg"
-      },
-      {
-       "id": 353219000,
-       "meals_id": 780616947,
-       "name": "Laktos"
-      },
-      {
-       "id": 353219001,
-       "meals_id": 780616947,
-       "name": "Fisk"
-      },
-      {
-       "id": 353219002,
-       "meals_id": 780616947,
+       "id": 367111401,
+       "meals_id": 799965628,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353219003,
-       "meals_id": 780616947,
-       "name": "Senap"
+       "id": 367111402,
+       "meals_id": 799965628,
+       "name": "Ägg"
       },
       {
-       "id": 353219004,
-       "meals_id": 780616947,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 367111403,
+       "meals_id": 799965628,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367111404,
+       "meals_id": 799965628,
+       "name": "Laktos"
+      },
+      {
+       "id": 367111405,
+       "meals_id": 799965628,
+       "name": "Vete"
+      },
+      {
+       "id": 367111406,
+       "meals_id": 799965628,
+       "name": "Fisk"
+      },
+      {
+       "id": 367111407,
+       "meals_id": 799965628,
+       "name": "Senap"
       }
      ],
      "labels": []
     },
     {
-     "name": "Fisksoppa Bouillabaisse med potatismos",
+     "name": "Gratinerad korv med tomat & potatismos",
+     "type": "Nr: 8",
+     "allergens": [
+      {
+       "id": 367111408,
+       "meals_id": 799965631,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367111409,
+       "meals_id": 799965631,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pocherad fisk med senapssås & potatismos",
      "type": "Nr: 9",
      "allergens": [
       {
-       "id": 353219017,
-       "meals_id": 780616960,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353219018,
-       "meals_id": 780616960,
+       "id": 367111410,
+       "meals_id": 799965633,
        "name": "Mjölk"
       },
       {
-       "id": 353219019,
-       "meals_id": 780616960,
+       "id": 367111411,
+       "meals_id": 799965633,
        "name": "Laktos"
       },
       {
-       "id": 353219020,
-       "meals_id": 780616960,
-       "name": "Ägg"
-      },
-      {
-       "id": 353219021,
-       "meals_id": 780616960,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353219022,
-       "meals_id": 780616960,
+       "id": 367111412,
+       "meals_id": 799965633,
        "name": "Fisk"
       },
       {
-       "id": 353219023,
-       "meals_id": 780616960,
-       "name": "Blötdjur"
-      },
-      {
-       "id": 353219024,
-       "meals_id": 780616960,
-       "name": "Kräftdjur"
+       "id": 367111413,
+       "meals_id": 799965633,
+       "name": "Senap"
       }
      ],
      "labels": []
     },
     {
-     "name": "Korv med potatismos & sås",
+     "name": "Kyckling med dijonsenapssås & potatismos",
      "type": "Nr: 10",
      "allergens": [
       {
-       "id": 353219044,
-       "meals_id": 780616965,
+       "id": 367111418,
+       "meals_id": 799965638,
        "name": "Mjölk"
       },
       {
-       "id": 353219045,
-       "meals_id": 780616965,
+       "id": 367111419,
+       "meals_id": 799965638,
        "name": "Laktos"
       },
       {
-       "id": 353219046,
-       "meals_id": 780616965,
+       "id": 367111420,
+       "meals_id": 799965638,
+       "name": "Ägg"
+      },
+      {
+       "id": 367111421,
+       "meals_id": 799965638,
+       "name": "Senap"
+      },
+      {
+       "id": 367111422,
+       "meals_id": 799965638,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 353219047,
-       "meals_id": 780616965,
-       "name": "Senap"
+       "id": 367111423,
+       "meals_id": 799965638,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367111424,
+       "meals_id": 799965638,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 367111425,
+       "meals_id": 799965638,
+       "name": "Selleri"
       }
      ],
      "labels": []
     },
     {
-     "name": "Ostgratinerade Crepes (veg)",
+     "name": "Vegetarisk Schnitzel med örtsmör & stekt potatis",
      "type": "Nr: 11 ",
      "allergens": [
       {
-       "id": 353219050,
-       "meals_id": 780616971,
+       "id": 367111429,
+       "meals_id": 799965645,
        "name": "Mjölk"
       },
       {
-       "id": 353219051,
-       "meals_id": 780616971,
-       "name": "Ägg"
+       "id": 367111430,
+       "meals_id": 799965645,
+       "name": "Laktos"
       },
       {
-       "id": 353219052,
-       "meals_id": 780616971,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353219053,
-       "meals_id": 780616971,
-       "name": "Kräftdjur"
-      },
-      {
-       "id": 353219054,
-       "meals_id": 780616971,
-       "name": "Selleri"
-      },
-      {
-       "id": 353219055,
-       "meals_id": 780616971,
-       "name": "Hasselnöt"
+       "id": 367111431,
+       "meals_id": 799965645,
+       "name": "Sojabönor "
       }
      ],
      "labels": []
     },
     {
-     "name": "Paj -Köttfärs med sås",
+     "name": "Paj -Kyckling med sås",
      "type": "Nr: 12",
      "allergens": [
       {
-       "id": 353219056,
-       "meals_id": 780616976,
+       "id": 367111432,
+       "meals_id": 799965648,
        "name": "Vete"
       },
       {
-       "id": 353219057,
-       "meals_id": 780616976,
+       "id": 367111433,
+       "meals_id": 799965648,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353219058,
-       "meals_id": 780616976,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353219059,
-       "meals_id": 780616976,
-       "name": "Laktos"
-      },
-      {
-       "id": 353219060,
-       "meals_id": 780616976,
+       "id": 367111434,
+       "meals_id": 799965648,
        "name": "Ägg"
       },
       {
-       "id": 353219061,
-       "meals_id": 780616976,
+       "id": 367111435,
+       "meals_id": 799965648,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367111436,
+       "meals_id": 799965648,
+       "name": "Laktos"
+      },
+      {
+       "id": 367111437,
+       "meals_id": 799965648,
        "name": "Senap"
       }
      ],
      "labels": []
     },
     {
-     "name": "Chokladkaka med mousse",
+     "name": "Nyponsoppa med mandelbiskvier",
      "type": "Efterrätt 1",
      "allergens": [
       {
-       "id": 353219063,
-       "meals_id": 780616983,
-       "name": "Ägg"
-      },
-      {
-       "id": 353219064,
-       "meals_id": 780616983,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353219065,
-       "meals_id": 780616983,
-       "name": "Mjölk"
+       "id": 367111438,
+       "meals_id": 799965652,
+       "name": "Mandel"
       }
      ],
      "labels": []
@@ -328,19 +354,19 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

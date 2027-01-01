@@ -6,80 +6,71 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Green nuggets med ris",
+     "name": "Vegokorvstroganoff med havreris",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353233950,
-       "meals_id": 780637184,
-       "name": "Vete"
-      },
-      {
-       "id": 353233951,
-       "meals_id": 780637184,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353233952,
-       "meals_id": 780637184,
-       "name": "Senap"
-      },
-      {
-       "id": 353233953,
-       "meals_id": 780637184,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Chicken nuggets med ris",
-     "type": "Dagens 2",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Tortellinigratäng",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353233954,
-       "meals_id": 780637189,
+       "id": 367126412,
+       "meals_id": 799985356,
        "name": "Ägg"
       },
       {
-       "id": 353233955,
-       "meals_id": 780637189,
+       "id": 367126413,
+       "meals_id": 799985356,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353233956,
-       "meals_id": 780637189,
+       "id": 367126414,
+       "meals_id": 799985356,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
     },
     {
-     "name": "Tortellinigratäng",
+     "name": "Korvstrognoff med havreris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367126415,
+       "meals_id": 799985359,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pannkaka med sylt",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367126416,
+       "meals_id": 799985363,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pannkaka med sylt",
      "type": "Dagens 2",
      "allergens": [],
      "labels": []
@@ -87,44 +78,19 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Spenatpinnar med potatis",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353233957,
-       "meals_id": 780637196,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fiskpanett med potatis",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353233958,
-       "meals_id": 780637197,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

@@ -6,28 +6,28 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
+     "name": "köket väljer",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 353239013,
-       "meals_id": 780644990,
+       "id": 367131362,
+       "meals_id": 799992599,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 353239014,
-       "meals_id": 780644990,
+       "id": 367131363,
+       "meals_id": 799992599,
        "name": "Mjölk"
       }
      ],
@@ -36,27 +36,27 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
+     "name": "köket väljer",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 353239015,
-       "meals_id": 780644995,
+       "id": 367131364,
+       "meals_id": 799992606,
        "name": "Selleri"
       },
       {
-       "id": 353239016,
-       "meals_id": 780644995,
+       "id": 367131365,
+       "meals_id": 799992606,
        "name": "Mjölk"
       },
       {
-       "id": 353239017,
-       "meals_id": 780644995,
+       "id": 367131366,
+       "meals_id": 799992606,
        "name": "Svaveldioxid eller sulfit"
       }
      ],
@@ -65,27 +65,33 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
+     "name": "köket väljer",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 353239018,
-       "meals_id": 780645002,
+       "id": 367131367,
+       "meals_id": 799992611,
        "name": "Sojabönor"
       },
       {
-       "id": 353239019,
-       "meals_id": 780645002,
+       "id": 367131368,
+       "meals_id": 799992611,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 353239020,
-       "meals_id": 780645002,
+       "id": 367131369,
+       "meals_id": 799992611,
        "name": "Selleri"
       }
      ],
@@ -94,16 +100,33 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "köket väljer",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367131370,
+       "meals_id": 799992617,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367131371,
+       "meals_id": 799992617,
+       "name": "Selleri"
+      },
+      {
+       "id": 367131372,
+       "meals_id": 799992617,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

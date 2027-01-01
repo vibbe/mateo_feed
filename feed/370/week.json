@@ -6,13 +6,13 @@
  "organizationSlug": "tierp",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
@@ -22,8 +22,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138163596,
-       "meals_id": 780621960,
+       "id": 141047083,
+       "meals_id": 799970831,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -36,8 +36,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138163597,
-       "meals_id": 780621963,
+       "id": 141047085,
+       "meals_id": 799970841,
        "name": "Köket väljer",
        "color": "teal",
        "icon": "coffee"
@@ -47,7 +47,7 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
@@ -57,8 +57,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138163599,
-       "meals_id": 780621978,
+       "id": 141047088,
+       "meals_id": 799970864,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -71,8 +71,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138163601,
-       "meals_id": 780621981,
+       "id": 141047090,
+       "meals_id": 799970869,
        "name": "Köket väljer",
        "color": "teal",
        "icon": "coffee"
@@ -82,8 +82,14 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
@@ -92,8 +98,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138163602,
-       "meals_id": 780621995,
+       "id": 141047096,
+       "meals_id": 799970896,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -106,8 +112,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138163603,
-       "meals_id": 780621998,
+       "id": 141047099,
+       "meals_id": 799970900,
        "name": "Köket väljer",
        "color": "teal",
        "icon": "coffee"
@@ -117,16 +123,39 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Kökets val av vegetariskt",
+     "type": "Alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141047106,
+       "meals_id": 799970924,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    },
+    {
+     "name": "Kökets val",
+     "type": "Alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141047108,
+       "meals_id": 799970927,
+       "name": "Köket väljer",
+       "color": "teal",
+       "icon": "coffee"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

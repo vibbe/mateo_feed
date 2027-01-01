@@ -6,13 +6,13 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
@@ -23,27 +23,46 @@
      "labels": []
     },
     {
-     "name": "Ugnsbakad falukorv med pasta",
+     "name": "Potatisbullar med lingonberedning",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "köket väljer",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Pasta med köttbullar",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 353238866,
-       "meals_id": 780644714,
+       "id": 367131257,
+       "meals_id": 799992418,
        "name": "Vete"
       },
       {
-       "id": 353238867,
-       "meals_id": 780644714,
+       "id": 367131258,
+       "meals_id": 799992418,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353238868,
-       "meals_id": 780644714,
+       "id": 367131259,
+       "meals_id": 799992418,
        "name": "Senap"
       },
       {
-       "id": 353238869,
-       "meals_id": 780644714,
+       "id": 367131260,
+       "meals_id": 799992418,
        "name": "Sojabönor"
       }
      ],
@@ -52,39 +71,47 @@
    ]
   },
   {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
-     "type": "Dagens 1",
-     "allergens": [],
+     "name": "Stängt",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367131261,
+       "meals_id": 799992421,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367131262,
+       "meals_id": 799992421,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367131263,
+       "meals_id": 799992421,
+       "name": "Senap"
+      },
+      {
+       "id": 367131264,
+       "meals_id": 799992421,
+       "name": "Sojabönor"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []

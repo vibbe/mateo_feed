@@ -6,40 +6,151 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Potatisbullar med lingon",
+     "type": "Dagens 2",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Tortellini med ricotta och spenat i tomatsås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367128488,
+       "meals_id": 799988739,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367128489,
+       "meals_id": 799988739,
+       "name": "Vete"
+      },
+      {
+       "id": 367128490,
+       "meals_id": 799988739,
+       "name": "Ägg"
+      },
+      {
+       "id": 367128491,
+       "meals_id": 799988739,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": []
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Broccolisoppa",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367128492,
+       "meals_id": 799988745,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367128493,
+       "meals_id": 799988745,
+       "name": "Senap"
+      },
+      {
+       "id": 367128494,
+       "meals_id": 799988745,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367128495,
+       "meals_id": 799988745,
+       "name": "Selleri"
+      },
+      {
+       "id": 367128496,
+       "meals_id": 799988745,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367128497,
+       "meals_id": 799988745,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Kryddig chili sin carne med havreris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367128498,
+       "meals_id": 799988751,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367128499,
+       "meals_id": 799988751,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367128500,
+       "meals_id": 799988751,
+       "name": "Vete"
+      },
+      {
+       "id": 367128501,
+       "meals_id": 799988751,
+       "name": "Havre"
+      },
+      {
+       "id": 367128502,
+       "meals_id": 799988751,
+       "name": "Råg"
+      },
+      {
+       "id": 367128503,
+       "meals_id": 799988751,
+       "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

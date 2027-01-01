@@ -6,24 +6,24 @@
  "organizationSlug": "sundsvall",
  "county": "Västernorrlands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingköttbullar med stuvade makaroner",
+     "name": "Potatisbullar med baconcrisp",
      "type": "Dagens lunch ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Vegobullar med stuvade makaroner",
+     "name": "Potatisbullar med stekt vegoskinkfärs",
      "type": "Dagens lunch",
      "allergens": [],
      "labels": []
@@ -31,7 +31,7 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
@@ -40,28 +40,28 @@
      "type": "Dagens lunch ",
      "allergens": [],
      "labels": []
-    },
-    {
-     "name": "Husets Grönsaksbiffar med kall sås och kokt potatis",
-     "type": "Dagens lunch",
-     "allergens": [],
-     "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingkorvstroganoff med kokt ris",
+     "name": "Husets soppa med mjukt bröd och pålägg",
      "type": "Dagens lunch ",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Husets vegokorvgryta med kokt ris",
+     "name": "Husets grönsakssoppa med mjukt bröd och pålägg",
      "type": "Dagens lunch",
      "allergens": [],
      "labels": []
@@ -69,16 +69,23 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Mustig chili con carnegryta med tortillabröd",
+     "type": "Dagens lunch ",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Chili sin carnegryta med tortillabröd",
+     "type": "Dagens lunch",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   }
  ]
 }

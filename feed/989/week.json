@@ -6,35 +6,62 @@
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korvrätt",
+     "name": "Färsrätt",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 138167724,
-       "meals_id": 780648787,
-       "name": "Korv",
-       "color": "deep-orange",
-       "icon": "pork"
+       "id": 141046241,
+       "meals_id": 799965896,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Äggrätt",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046245,
+       "meals_id": 799965907,
+       "name": "Äggrätter",
+       "color": "yellow",
+       "icon": "egg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
@@ -43,8 +70,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138167726,
-       "meals_id": 780648802,
+       "id": 141046254,
+       "meals_id": 799965931,
        "name": "Fisk & skaldjur",
        "color": "light-blue",
        "icon": "fish"
@@ -54,37 +81,25 @@
    ]
   },
   {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
+   "date": "2027-01-08",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingrätt",
+     "name": "Korvrätt",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 138167729,
-       "meals_id": 780648817,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
+       "id": 141046260,
+       "meals_id": 799965950,
+       "name": "Korv",
+       "color": "deep-orange",
+       "icon": "pork"
       }
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
   }
  ]
 }

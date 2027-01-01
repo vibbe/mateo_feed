@@ -6,38 +6,38 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttgryta med potatis och grönsaker",
+     "name": "Köttbullar med potatis, sås och grönsaker",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138171619,
-       "meals_id": 780667501,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
+       "id": 141049900,
+       "meals_id": 799985640,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
       }
      ]
     },
     {
-     "name": "Spenatlasagne",
+     "name": "Veg bullar med sås, potatis och grönsaker",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 138171620,
-       "meals_id": 780667502,
+       "id": 141049901,
+       "meals_id": 799985643,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -45,13 +45,13 @@
      ]
     },
     {
-     "name": "Jordgubbskräm och mjölk",
+     "name": "Hallonkräm med mjölk",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 138171621,
-       "meals_id": 780667504,
+       "id": 141049902,
+       "meals_id": 799985644,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -59,13 +59,13 @@
      ]
     },
     {
-     "name": "Julsoppa med smörgås och pålägg",
+     "name": "Kökets soppa med smörgås och pålägg",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 138171622,
-       "meals_id": 780667507,
+       "id": 141049903,
+       "meals_id": 799985645,
        "name": "Soppa",
        "color": "green",
        "icon": "soup"
@@ -75,18 +75,81 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt kyckling med potatis, gräddsås och grönsaker",
+     "name": "Köttkorv med pepparrotssås, potatis och grönsaker",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138171623,
-       "meals_id": 780667512,
+       "id": 141049904,
+       "meals_id": 799985651,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Taco fisk med potatis och grönsaker",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049905,
+       "meals_id": 799985653,
+       "name": "Fisk",
+       "color": "blue",
+       "icon": "fish"
+      }
+     ]
+    },
+    {
+     "name": "Chokladpudding med grädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049906,
+       "meals_id": 799985655,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Pytt i panna med stekt ägg och rödbetor",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049907,
+       "meals_id": 799985657,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kalkon med sås och potatis, rödkål",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049908,
+       "meals_id": 799985661,
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
@@ -94,27 +157,13 @@
      ]
     },
     {
-     "name": "Ärtlimpa med sås",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171624,
-       "meals_id": 780667513,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    },
-    {
-     "name": "Persika och grädde",
+     "name": "Lingonbakat äpple",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 138171625,
-       "meals_id": 780667515,
+       "id": 141049909,
+       "meals_id": 799985663,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -122,13 +171,13 @@
      ]
     },
     {
-     "name": "Rösti med bacon",
+     "name": "Smörgåstårta",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 138171626,
-       "meals_id": 780667517,
+       "id": 141049910,
+       "meals_id": 799985664,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
@@ -138,32 +187,32 @@
    ]
   },
   {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fiskbiff med skirat smör och potatis, grönsaker",
+     "name": "Korvgryta med potatis och grönsaker",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138171627,
-       "meals_id": 780667521,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
+       "id": 141049911,
+       "meals_id": 799985668,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
       }
      ]
     },
     {
-     "name": "Grönsaksbiff",
+     "name": "Grönsaksgryta",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 138171628,
-       "meals_id": 780667525,
+       "id": 141049912,
+       "meals_id": 799985669,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -171,13 +220,13 @@
      ]
     },
     {
-     "name": "Vad köket erbjuder",
+     "name": "Silvia kaka",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 138171629,
-       "meals_id": 780667527,
+       "id": 141049913,
+       "meals_id": 799985672,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -185,97 +234,62 @@
      ]
     },
     {
-     "name": "Korv, bröd med potatismos och räksallad",
+     "name": "Äggröra med köttbullar och korv",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 138171630,
-       "meals_id": 780667528,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
+       "id": 141049914,
+       "meals_id": 799985674,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": [
-    {
-     "name": "Fläskfilé med potatiskaka, sås och grönsaker",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171631,
-       "meals_id": 780667531,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    },
-    {
-     "name": "Vispad pannacotta med bär och crisp",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171632,
-       "meals_id": 780667532,
-       "name": "Dessert",
-       "color": "lime",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Ekekullens smörrebröd",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138171633,
-       "meals_id": 780667535,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
+   "deviation": null,
    "meals": [
     {
-     "name": "Varm rökt lax med potatis och romsås",
+     "name": "Mustig grönsakssoppa med bröd",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138171634,
-       "meals_id": 780667540,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
+       "id": 141049915,
+       "meals_id": 799985677,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
       }
      ]
     },
     {
-     "name": "Citronrulltårta",
+     "name": "Isterband med dillstuvad potatis",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049916,
+       "meals_id": 799985679,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Bärpaj med vaniljsås",
      "type": "Dessert",
      "allergens": [],
      "labels": [
       {
-       "id": 138171635,
-       "meals_id": 780667541,
+       "id": 141049917,
+       "meals_id": 799985680,
        "name": "Dessert",
        "color": "lime",
        "icon": "dessert"
@@ -283,18 +297,10 @@
      ]
     },
     {
-     "name": "Kökets paj med dressing",
+     "name": "Fiskgratäng med curry och potatismos",
      "type": "Kvällsmat",
      "allergens": [],
-     "labels": [
-      {
-       "id": 138171636,
-       "meals_id": 780667542,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
+     "labels": []
     }
    ]
   }

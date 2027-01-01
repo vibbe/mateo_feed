@@ -6,120 +6,11 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "range": {
-  "from": "2026-12-24",
-  "to": "2027-01-03"
+  "from": "2026-12-31",
+  "to": "2027-01-10"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-25",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-26",
-   "weekday": "Lördag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-27",
-   "weekday": "Söndag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2026-12-28",
-   "weekday": "Måndag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Kockens vegetariska veckans val",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ugnsrostad klyftpotatis med krispiga kycklingnuggets",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353231855,
-       "meals_id": 780632428,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer vegetariskt",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Rotfruktsmedaljong med lingonröra",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353231856,
-       "meals_id": 780632443,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Köket väljer vegetariskt",
-     "type": "Dagens 1",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Köttbullar med stuvade makaroner",
-     "type": "Dagens 2",
-     "allergens": [
-      {
-       "id": 353231857,
-       "meals_id": 780632455,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353231858,
-       "meals_id": 780632455,
-       "name": "Senap"
-      },
-      {
-       "id": 353231859,
-       "meals_id": 780632455,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ]
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -140,6 +31,223 @@
   },
   {
    "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Måndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krispiga spenatpinnar i ugn",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367124197,
+       "meals_id": 799980541,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367124198,
+       "meals_id": 799980541,
+       "name": "Laktos"
+      },
+      {
+       "id": 367124199,
+       "meals_id": 799980541,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklingköttbullar med potatismos",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367124200,
+       "meals_id": 799980544,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krispiga spenatpinnar i ugn",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367124201,
+       "meals_id": 799980556,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367124202,
+       "meals_id": 799980556,
+       "name": "Laktos"
+      },
+      {
+       "id": 367124203,
+       "meals_id": 799980556,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Korvstroganoff med ris",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367124204,
+       "meals_id": 799980559,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Broccolibiffar med kokt potatis",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367124205,
+       "meals_id": 799980569,
+       "name": "Ägg"
+      },
+      {
+       "id": 367124206,
+       "meals_id": 799980569,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367124207,
+       "meals_id": 799980569,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskpanetter med remouladsås och kokt potatis",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367124208,
+       "meals_id": 799980571,
+       "name": "Vete"
+      },
+      {
+       "id": 367124209,
+       "meals_id": 799980571,
+       "name": "Fisk"
+      },
+      {
+       "id": 367124210,
+       "meals_id": 799980571,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367124211,
+       "meals_id": 799980571,
+       "name": "Senap"
+      },
+      {
+       "id": 367124212,
+       "meals_id": 799980571,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367124213,
+       "meals_id": 799980571,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Sojafärspytt i panna",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367124214,
+       "meals_id": 799980581,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367124215,
+       "meals_id": 799980581,
+       "name": "Selleri"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kycklingkebabpytt med vitlöksdressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367124216,
+       "meals_id": 799980585,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367124217,
+       "meals_id": 799980585,
+       "name": "Ägg"
+      },
+      {
+       "id": 367124218,
+       "meals_id": 799980585,
+       "name": "Senap"
+      },
+      {
+       "id": 367124219,
+       "meals_id": 799980585,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-10",
    "weekday": "Söndag",
    "deviation": null,
    "meals": []

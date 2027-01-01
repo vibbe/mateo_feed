@@ -6,13 +6,13 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
@@ -28,8 +28,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138170677,
-       "meals_id": 780663214,
+       "id": 141049144,
+       "meals_id": 799981443,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -39,7 +39,7 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
@@ -55,8 +55,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138170682,
-       "meals_id": 780663232,
+       "id": 141049145,
+       "meals_id": 799981450,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -66,12 +66,53 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kockens val",
+     "name": "Kyckling i currysås med kökets val av gryn",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049148,
+       "meals_id": 799981458,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049149,
+       "meals_id": 799981460,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fredag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korv med potatismos",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": []
@@ -82,8 +123,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138170685,
-       "meals_id": 780663245,
+       "id": 141049150,
+       "meals_id": 799981468,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -91,18 +132,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
   }
  ]
 }

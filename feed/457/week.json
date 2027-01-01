@@ -6,34 +6,34 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Blodpudding med lingon",
+     "name": "Pannkaka med hallon",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235289,
-       "meals_id": 780639566,
-       "name": "Vete"
+       "id": 367127653,
+       "meals_id": 799987628,
+       "name": "Mjölk"
       },
       {
-       "id": 353235290,
-       "meals_id": 780639566,
+       "id": 367127654,
+       "meals_id": 799987628,
+       "name": "Ägg"
+      },
+      {
+       "id": 367127655,
+       "meals_id": 799987628,
        "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353235291,
-       "meals_id": 780639566,
-       "name": "Råg"
       }
      ],
      "labels": []
@@ -41,18 +41,18 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korvstroganoff med ris",
+     "name": "Köttfärssås med pasta",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235292,
-       "meals_id": 780639568,
-       "name": "Mjölk"
+       "id": 367127656,
+       "meals_id": 799987635,
+       "name": "Selleri"
       }
      ],
      "labels": []
@@ -60,37 +60,48 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Havets lasagne på lax",
+     "name": "Broccolisoppa med pasta hembakat bröd och pålägg",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235293,
-       "meals_id": 780639570,
+       "id": 367127657,
+       "meals_id": 799987643,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353235294,
-       "meals_id": 780639570,
+       "id": 367127658,
+       "meals_id": 799987643,
        "name": "Senap"
       },
       {
-       "id": 353235295,
-       "meals_id": 780639570,
+       "id": 367127659,
+       "meals_id": 799987643,
        "name": "Sojabönor"
       },
       {
-       "id": 353235296,
-       "meals_id": 780639570,
-       "name": "Fisk"
+       "id": 367127660,
+       "meals_id": 799987643,
+       "name": "Selleri"
       },
       {
-       "id": 353235297,
-       "meals_id": 780639570,
+       "id": 367127661,
+       "meals_id": 799987643,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367127662,
+       "meals_id": 799987643,
        "name": "Mjölk"
       }
      ],
@@ -99,16 +110,38 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Ost och skinkpaj med aioli",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367127663,
+       "meals_id": 799987651,
+       "name": "Vete"
+      },
+      {
+       "id": 367127664,
+       "meals_id": 799987651,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367127665,
+       "meals_id": 799987651,
+       "name": "Ägg"
+      },
+      {
+       "id": 367127666,
+       "meals_id": 799987651,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

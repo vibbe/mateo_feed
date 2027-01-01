@@ -6,24 +6,24 @@
  "organizationSlug": "svedala",
  "county": "Skåne län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt falukorv med stuvad grönsaker och kokt potatis",
+     "name": "Köttfärssås med spagetti",
      "type": "Lunch 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Grön ärtsoppa med pepparrotscréme och bröd, Dessert",
+     "name": "Stekt wienerkorv med potatismos och tomatsås",
      "type": "Lunch 2",
      "allergens": [],
      "labels": []
@@ -31,18 +31,18 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt fisk med kokt potatis och reuladsås",
+     "name": "Västkustsoppa med fisk och rotfrukter med bröd",
      "type": "Lunch 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Grön ärtsoppa med pepparrotscréme och bröd, Dessert",
+     "name": "Stekt wienerkorv med potatismos och tomatsås",
      "type": "Lunch 2",
      "allergens": [],
      "labels": []
@@ -50,45 +50,63 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Fläskpannkaka med lingon",
+     "name": "Falsk fläskfilé med potatiskaka och champinjonsås",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pytt i panna med stekt ägg och rödbetor",
      "type": "Lunch 1",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Köttfärspaj med ost och dressing",
+     "name": "Potatis och purjolökssoppa med bacon och bröd Dessert",
      "type": "Lunch 2",
      "allergens": [],
      "labels": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": [
+    },
     {
-     "name": "Fläskfilé med potatisgratäng och rödvinssky",
-     "type": "Lunch 1",
+     "name": "Krusbärskräm med lättvispad grädde",
+     "type": "Dessert 2",
      "allergens": [],
      "labels": []
     }
    ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
+   "deviation": null,
    "meals": [
     {
-     "name": "Kyckling Marengo med ris",
+     "name": "Kyckling i krämig apelsinsås med ris",
      "type": "Lunch 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Potatis och purjolökssoppa med bacon och bröd Dessert",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Inlagda päron med kardemummagrädde",
+     "type": "Dessert 2",
      "allergens": [],
      "labels": []
     }

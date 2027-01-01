@@ -6,16 +6,16 @@ The API is undocumented but public and needs no key. It was found in the JS bund
 
 **Feeds:** every unit has a weekly RSS and JSON feed with the coming week's menu, linked in the tables below, and a 3-day feed (yesterday, today, tomorrow) at the same address with `3day.xml` / `3day.json` instead. See the [README](README.md) for details, or [https://vibbe.github.io/mateo_feed/feed/index.json](https://vibbe.github.io/mateo_feed/feed/index.json) for all units in machine-readable form.
 
-**Fetched:** 2026-12-25 (updated automatically every Friday)
+**Fetched:** 2027-01-01 (updated automatically every Friday)
 
 - 22 counties (21 Swedish counties plus "Övrigt", which holds organizations not tied to a county: Mateo)
-- 290 organizations (47 with published units). Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization.
-- **919 units in total**
+- 290 organizations (48 with published units). Most are municipalities; some municipalities have more than one organization (for example a separate one for education), and Mateo has its own demo organization.
+- **924 units in total**
 
 Units per type:
 
-- Preschool: 396
-- School: 356
+- Preschool: 400
+- School: 357
 - Retirement home: 88
 - Home care: 25
 - Day program: 22
@@ -35,7 +35,7 @@ Units per type:
 Example:
 
 ```bash
-curl -s "https://meny-api.mateo.se/api/v1/days/23?from=2026-12-28&to=2027-01-01"
+curl -s "https://meny-api.mateo.se/api/v1/days/23?from=2027-01-04&to=2027-01-08"
 ```
 
 `unitId` in the tables is the id that `/days/{unitId}` takes. It is also the number at the end of the meny.mateo.se URL. The meny.mateo.se links are built from the same id and slug but have not been checked one by one.
@@ -789,6 +789,16 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 | 207 | Tjambo | Preschool | [meny.mateo.se](https://meny.mateo.se/mala/207) | [RSS](https://vibbe.github.io/mateo_feed/feed/207/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/207/week.json) |
 | 653 | Äldreboende | Retirement home | [meny.mateo.se](https://meny.mateo.se/mala/653) | [RSS](https://vibbe.github.io/mateo_feed/feed/653/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/653/week.json) |
 
+### Sorsele (`sorsele`, 5 units)
+
+| unitId | Name | Type | Menu | Feed |
+|---:|---|---|---|---|
+| 1237 | Blåhaken fsk | Preschool | [meny.mateo.se](https://meny.mateo.se/sorsele/1237) | [RSS](https://vibbe.github.io/mateo_feed/feed/1237/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1237/week.json) |
+| 1238 | Humlan fsk | Preschool | [meny.mateo.se](https://meny.mateo.se/sorsele/1238) | [RSS](https://vibbe.github.io/mateo_feed/feed/1238/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1238/week.json) |
+| 1240 | Nyckelpigan fsk | Preschool | [meny.mateo.se](https://meny.mateo.se/sorsele/1240) | [RSS](https://vibbe.github.io/mateo_feed/feed/1240/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1240/week.json) |
+| 1239 | Trollsländan fsk | Preschool | [meny.mateo.se](https://meny.mateo.se/sorsele/1239) | [RSS](https://vibbe.github.io/mateo_feed/feed/1239/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1239/week.json) |
+| 1236 | Vindelälvskolan | School | [meny.mateo.se](https://meny.mateo.se/sorsele/1236) | [RSS](https://vibbe.github.io/mateo_feed/feed/1236/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/1236/week.json) |
+
 ### Umeå (`umea`, 128 units)
 
 | unitId | Name | Type | Menu | Feed |
@@ -940,7 +950,7 @@ Grouped by county, then by municipality (organization). Municipalities that are 
 | 388 | Vilhelmina särskilt boende | Retirement home | [meny.mateo.se](https://meny.mateo.se/vilhelmina/388) | [RSS](https://vibbe.github.io/mateo_feed/feed/388/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/388/week.json) |
 | 376 | Volgsjö skola | School | [meny.mateo.se](https://meny.mateo.se/vilhelmina/376) | [RSS](https://vibbe.github.io/mateo_feed/feed/376/rss.xml) · [JSON](https://vibbe.github.io/mateo_feed/feed/376/week.json) |
 
-**Signed up but no units published yet:** Dorotea (`dorotea`), Lycksele (`lycksele`), Nordmaling (`nordmaling`), Norsjö (`norsjo`), Robertsfors (`robertsfors`), Skellefteå (`skelleftea`), Sorsele (`sorsele`), Storuman (`storuman`), Vindeln (`vindeln`), Vännäs (`vannas`), Åsele (`asele`)
+**Signed up but no units published yet:** Dorotea (`dorotea`), Lycksele (`lycksele`), Nordmaling (`nordmaling`), Norsjö (`norsjo`), Robertsfors (`robertsfors`), Skellefteå (`skelleftea`), Storuman (`storuman`), Vindeln (`vindeln`), Vännäs (`vannas`), Åsele (`asele`)
 
 ## Västernorrlands län
 

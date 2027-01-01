@@ -6,24 +6,24 @@
  "organizationSlug": "svedala",
  "county": "Skåne län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
-   "deviation": "JULLOV",
+   "deviation": null,
    "meals": [
     {
-     "name": "Kockens val",
+     "name": "Kockens gröna val",
      "type": "Dagens gröna lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Kockens val",
+     "name": "Kockens val fisk",
      "type": "Lunch",
      "allergens": [],
      "labels": []
@@ -37,18 +37,18 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
-   "deviation": "JULLOV",
+   "deviation": null,
    "meals": [
     {
-     "name": "Kockens val",
+     "name": "Kockens gröna val",
      "type": "Dagens gröna lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Kockens val",
+     "name": "Kockens gröna val",
      "type": "Lunch",
      "allergens": [],
      "labels": []
@@ -62,9 +62,47 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
-   "deviation": "JULLOV",
+   "deviation": "TRETTONDAGEN",
+   "meals": [
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål em",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kockens gröna val",
+     "type": "Dagens gröna lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kockens val",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Mellanmål",
+     "type": "Mellanmål em",
+     "allergens": [],
+     "labels": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fredag",
+   "deviation": null,
    "meals": [
     {
      "name": "Kockens val",
@@ -85,18 +123,6 @@
      "labels": []
     }
    ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "GOTT NYTT ÅR",
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
-   "weekday": "Fredag",
-   "deviation": "GOTT NYTT ÅR",
-   "meals": []
   }
  ]
 }

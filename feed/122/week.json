@@ -6,66 +6,24 @@
  "organizationSlug": "gislaved",
  "county": "Jönköpings län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Chili con carne serveras med ris",
+     "name": "Krämig pastagratäng med tomat",
      "type": "Lunch",
      "allergens": [],
      "labels": [
       {
-       "id": 138162837,
-       "meals_id": 780617184,
-       "name": "Nötkött",
-       "color": "red",
-       "icon": "meat"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "weekday": "Tisdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Sprödbakad fisk serveras med kokt potatis och kall dillsås",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138162838,
-       "meals_id": 780617197,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Spenatsoppa med ägghalva serveras med mjukt bröd",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138162840,
-       "meals_id": 780617211,
+       "id": 141046185,
+       "meals_id": 799965355,
        "name": "Lakto-ovo-vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -75,16 +33,73 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
+   "date": "2027-01-05",
+   "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Gulaschsoppa på nötfärs serveras med mjukt bröd",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046188,
+       "meals_id": 799965375,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": "Trettondag jul",
    "meals": []
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttkorv med rotfruktsmos",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046192,
+       "meals_id": 799965404,
+       "name": "Fläskkött",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
-   "meals": []
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kyckling i dragonsås serveras med bulgur",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046193,
+       "meals_id": 799965413,
+       "name": "Fågel",
+       "color": "yellow",
+       "icon": "chicken"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

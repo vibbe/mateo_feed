@@ -6,36 +6,30 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Potatisbullar med hummus och lingon",
+     "name": "Vegobollar med brunsås kokt potatis",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353232285,
-       "meals_id": 780633533,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
+     "allergens": [],
      "labels": []
     },
     {
-     "name": "Potatisbullar med hummus och lingon",
+     "name": "Köttbullar med brunsås och kokt potatis",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 353232286,
-       "meals_id": 780633536,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 367124664,
+       "meals_id": 799981735,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -43,30 +37,29 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korvstroganoff på sojakorv med ris",
+     "name": "Linsgryta med bulgur",
      "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353232287,
-       "meals_id": 780633543,
-       "name": "Mjölk"
-      }
-     ],
+     "allergens": [],
      "labels": []
     },
     {
-     "name": "Korvstroganoff med ris",
+     "name": "Kycklinggryta med bulgur",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 353232288,
-       "meals_id": 780633546,
+       "id": 367124665,
+       "meals_id": 799981743,
        "name": "Mjölk"
+      },
+      {
+       "id": 367124666,
+       "meals_id": 799981743,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
@@ -74,44 +67,55 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Grönsaksgratäng med kokt potatis",
+     "name": "Grönsaksbiff med vitlöksdressing och ris",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353232289,
-       "meals_id": 780633552,
-       "name": "Mjölk"
+       "id": 367124667,
+       "meals_id": 799981752,
+       "name": "Havre"
       }
      ],
      "labels": []
     },
     {
-     "name": "Fiskgratäng med kokt potatis",
+     "name": "Vegetarisk schnitzel med vitlöksdressing och ris",
      "type": "Dagens 2",
      "allergens": [
       {
-       "id": 353232290,
-       "meals_id": 780633554,
-       "name": "Fisk"
+       "id": 367124668,
+       "meals_id": 799981754,
+       "name": "Vete"
       },
       {
-       "id": 353232291,
-       "meals_id": 780633554,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353232292,
-       "meals_id": 780633554,
+       "id": 367124669,
+       "meals_id": 799981754,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353232293,
-       "meals_id": 780633554,
+       "id": 367124670,
+       "meals_id": 799981754,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367124671,
+       "meals_id": 799981754,
+       "name": "Ägg"
+      },
+      {
+       "id": 367124672,
+       "meals_id": 799981754,
        "name": "Senap"
       }
      ],
@@ -120,16 +124,75 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Pasta med grönsaksås",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367124673,
+       "meals_id": 799981762,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367124674,
+       "meals_id": 799981762,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367124675,
+       "meals_id": 799981762,
+       "name": "Vete"
+      },
+      {
+       "id": 367124676,
+       "meals_id": 799981762,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367124677,
+       "meals_id": 799981762,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pasta med ost- och skinksås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367124678,
+       "meals_id": 799981766,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367124679,
+       "meals_id": 799981766,
+       "name": "Vete"
+      },
+      {
+       "id": 367124680,
+       "meals_id": 799981766,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367124681,
+       "meals_id": 799981766,
+       "name": "Senap"
+      },
+      {
+       "id": 367124682,
+       "meals_id": 799981766,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

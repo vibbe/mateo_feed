@@ -6,39 +6,44 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "köket väljer",
+     "name": "potatisbullar",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235493,
-       "meals_id": 780639953,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 353235494,
-       "meals_id": 780639953,
+       "id": 367127893,
+       "meals_id": 799988036,
        "name": "Vete"
       },
       {
-       "id": 353235495,
-       "meals_id": 780639953,
+       "id": 367127894,
+       "meals_id": 799988036,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353235496,
-       "meals_id": 780639953,
-       "name": "Senap"
+       "id": 367127895,
+       "meals_id": 799988036,
+       "name": "Havre"
+      },
+      {
+       "id": 367127896,
+       "meals_id": 799988036,
+       "name": "Råg"
+      },
+      {
+       "id": 367127897,
+       "meals_id": 799988036,
+       "name": "Korn"
       }
      ],
      "labels": []
@@ -46,38 +51,28 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "köket väljer",
+     "name": "pasta och köttbullar",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235497,
-       "meals_id": 780639960,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353235498,
-       "meals_id": 780639960,
-       "name": "Laktos"
-      },
-      {
-       "id": 353235499,
-       "meals_id": 780639960,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353235500,
-       "meals_id": 780639960,
+       "id": 367127898,
+       "meals_id": 799988042,
        "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 353235501,
-       "meals_id": 780639960,
+       "id": 367127899,
+       "meals_id": 799988042,
        "name": "Senap"
+      },
+      {
+       "id": 367127900,
+       "meals_id": 799988042,
+       "name": "Spannmål som innehåller gluten"
       }
      ],
      "labels": []
@@ -85,29 +80,78 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": "Trettondagen",
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
-     "type": "Dagens 2",
-     "allergens": [],
+     "name": "grönsakssoppa, bröd ,ost",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367127901,
+       "meals_id": 799988053,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367127902,
+       "meals_id": 799988053,
+       "name": "Vete"
+      },
+      {
+       "id": 367127903,
+       "meals_id": 799988053,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367127904,
+       "meals_id": 799988053,
+       "name": "Senap"
+      },
+      {
+       "id": 367127905,
+       "meals_id": 799988053,
+       "name": "Mjölk"
+      }
+     ],
      "labels": []
     }
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
-   "meals": []
+   "deviation": null,
+   "meals": [
+    {
+     "name": "spagetti och köttfärssås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367127906,
+       "meals_id": 799988061,
+       "name": "Vete"
+      },
+      {
+       "id": 367127907,
+       "meals_id": 799988061,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367127908,
+       "meals_id": 799988061,
+       "name": "Havre"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

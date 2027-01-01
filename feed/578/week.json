@@ -6,40 +6,162 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Ugnsstekt falukorv med pasta",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367131615,
+       "meals_id": 799993022,
+       "name": "Vete"
+      },
+      {
+       "id": 367131616,
+       "meals_id": 799993022,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367131617,
+       "meals_id": 799993022,
+       "name": "Senap"
+      },
+      {
+       "id": 367131618,
+       "meals_id": 799993022,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Majsbiff med bulgur och sweet chilidressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367131619,
+       "meals_id": 799993027,
+       "name": "Vete"
+      },
+      {
+       "id": 367131620,
+       "meals_id": 799993027,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367131621,
+       "meals_id": 799993027,
+       "name": "Havre"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
-   "deviation": null,
+   "deviation": "Trettondagen",
    "meals": []
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": []
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pastagratäng med soja paprigano",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367131622,
+       "meals_id": 799993034,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367131623,
+       "meals_id": 799993034,
+       "name": "Vete"
+      },
+      {
+       "id": 367131624,
+       "meals_id": 799993034,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367131625,
+       "meals_id": 799993034,
+       "name": "Senap"
+      },
+      {
+       "id": 367131626,
+       "meals_id": 799993034,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
-   "meals": []
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Fiskpanett med kokt potatis och remouladsås",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367131627,
+       "meals_id": 799993039,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367131628,
+       "meals_id": 799993039,
+       "name": "Vete"
+      },
+      {
+       "id": 367131629,
+       "meals_id": 799993039,
+       "name": "Fisk"
+      },
+      {
+       "id": 367131630,
+       "meals_id": 799993039,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367131631,
+       "meals_id": 799993039,
+       "name": "Senap"
+      },
+      {
+       "id": 367131632,
+       "meals_id": 799993039,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

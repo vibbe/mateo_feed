@@ -6,24 +6,24 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korvstroganoff serveras med ris eller potatis",
+     "name": "Lunchkorv med stuvad vitkål och kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138169697,
-       "meals_id": 780658468,
+       "id": 141048213,
+       "meals_id": 799976610,
        "name": "Korv",
        "color": "pink",
        "icon": null
@@ -31,48 +31,40 @@
      ]
     },
     {
-     "name": "Äggröra med köttbullar",
+     "name": "Björnbär & äpplekräm med grädd- mjölk",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 138169698,
-       "meals_id": 780658473,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
+       "id": 141048216,
+       "meals_id": 799976619,
+       "name": "Dessert",
+       "color": "lime",
+       "icon": "dessert"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Pannbiff serveras med gräddsås och kokt potatis",
+     "name": "Stekt fläsk med löksås och kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
-     "labels": [
-      {
-       "id": 138169699,
-       "meals_id": 780658491,
-       "name": "Färs",
-       "color": "deep-orange",
-       "icon": "pot"
-      }
-     ]
+     "labels": []
     },
     {
-     "name": "Potatis och purjolökssoppa serveras med bröd och pålägg",
+     "name": "Mannagrynsgröt med bröd och pålägg",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 138169700,
-       "meals_id": 780658497,
+       "id": 141048221,
+       "meals_id": 799976633,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -82,67 +74,18 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Dillkött serveras med kokt potatis",
+     "name": "Stekt spätta med en kall citron och kaprissås serveras med kokt potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138169704,
-       "meals_id": 780658518,
-       "name": "Kött/skinka",
-       "color": "orange",
-       "icon": "pork"
-      }
-     ]
-    },
-    {
-     "name": "Vegetarisk pytt i panna med stekt ägg",
-     "type": "Kvällsmat",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138169707,
-       "meals_id": 780658530,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "FÖRRÄTT: 2 sorters krustader, räkröra- & svampfyllning",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138169711,
-       "meals_id": 780658543,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Lax med kall romsås och potatiskaka",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138169712,
-       "meals_id": 780658546,
+       "id": 141048225,
+       "meals_id": 799976656,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -150,13 +93,48 @@
      ]
     },
     {
-     "name": "Ljummen Västerbottenpaj med kallskuret, ostar och mimosasallad",
+     "name": "Grönkålssoppa med ägghalva",
      "type": "Kvällsmat",
      "allergens": [],
      "labels": [
       {
-       "id": 138169713,
-       "meals_id": 780658551,
+       "id": 141048228,
+       "meals_id": 799976658,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pytt i panna med stekt ägg",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141048233,
+       "meals_id": 799976678,
+       "name": "Kött/skinka",
+       "color": "orange",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Lasagne med spenat och fetaost",
+     "type": "Kvällsmat",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141048235,
+       "meals_id": 799976686,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -166,18 +144,18 @@
    ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Örtmarinerad karré serveras med äppelcidersås och rostad potatis",
+     "name": "Fläskköttsgryta med smak av grönpeppar",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138169717,
-       "meals_id": 780658567,
+       "id": 141048241,
+       "meals_id": 799976700,
        "name": "Kött/skinka",
        "color": "orange",
        "icon": "pork"
@@ -185,18 +163,10 @@
      ]
     },
     {
-     "name": "Janssons frestelse med prinskorv",
+     "name": "Bakad potatis med skinkröra",
      "type": "Kvällsmat",
      "allergens": [],
-     "labels": [
-      {
-       "id": 138169719,
-       "meals_id": 780658574,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      }
-     ]
+     "labels": []
     }
    ]
   }

@@ -6,40 +6,164 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "15",
+     "type": "Dagens 1",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegetarisk lasagne med sojafärs",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129505,
+       "meals_id": 799990029,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367129506,
+       "meals_id": 799990029,
+       "name": "Vete"
+      },
+      {
+       "id": 367129507,
+       "meals_id": 799990029,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129508,
+       "meals_id": 799990029,
+       "name": "Senap"
+      },
+      {
+       "id": 367129509,
+       "meals_id": 799990029,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "15",
+     "type": "Sallad",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Stekt kycklinglårfilé med klyftpotatis och aioli",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129510,
+       "meals_id": 799990034,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367129511,
+       "meals_id": 799990034,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
-   "deviation": null,
+   "deviation": "Trettondagen",
    "meals": []
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": []
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Krämig broccolisoppa med ost och mjukt bröd",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129512,
+       "meals_id": 799990041,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129513,
+       "meals_id": 799990041,
+       "name": "Senap"
+      },
+      {
+       "id": 367129514,
+       "meals_id": 799990041,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367129515,
+       "meals_id": 799990041,
+       "name": "Selleri"
+      },
+      {
+       "id": 367129516,
+       "meals_id": 799990041,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367129517,
+       "meals_id": 799990041,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "Nyårsdagen",
-   "meals": []
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Majsbiff med bulgur och sweet chilidressing",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367129518,
+       "meals_id": 799990045,
+       "name": "Vete"
+      },
+      {
+       "id": 367129519,
+       "meals_id": 799990045,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367129520,
+       "meals_id": 799990045,
+       "name": "Havre"
+      }
+     ],
+     "labels": []
+    }
+   ]
   }
  ]
 }

@@ -6,27 +6,27 @@
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Korvrätt",
+     "name": "Färsrätt",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 138167507,
-       "meals_id": 780646992,
-       "name": "Korv",
-       "color": "deep-orange",
-       "icon": "pork"
+       "id": 141046145,
+       "meals_id": 799965103,
+       "name": "Köttfärs ",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     },
@@ -36,8 +36,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138167509,
-       "meals_id": 780647001,
+       "id": 141046146,
+       "meals_id": 799965104,
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"
@@ -47,8 +47,49 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Äggrätt",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046147,
+       "meals_id": 799965109,
+       "name": "Äggrätter",
+       "color": "yellow",
+       "icon": "egg"
+      }
+     ]
+    },
+    {
+     "name": "Vegetarisk rätt",
+     "type": "Lunch 2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046148,
+       "meals_id": 799965112,
+       "name": "Vegetarisk",
+       "color": "teal",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": null,
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
@@ -57,8 +98,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138167513,
-       "meals_id": 780647022,
+       "id": 141046149,
+       "meals_id": 799965117,
        "name": "Fisk & skaldjur",
        "color": "light-blue",
        "icon": "fish"
@@ -71,8 +112,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138167514,
-       "meals_id": 780647030,
+       "id": 141046150,
+       "meals_id": 799965118,
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"
@@ -82,21 +123,21 @@
    ]
   },
   {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
+   "date": "2027-01-08",
+   "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "Kycklingrätt",
+     "name": "Korvrätt",
      "type": "Lunch 1",
      "allergens": [],
      "labels": [
       {
-       "id": 138167519,
-       "meals_id": 780647050,
-       "name": "Kyckling",
-       "color": "yellow",
-       "icon": "chicken"
+       "id": 141046151,
+       "meals_id": 799965120,
+       "name": "Korv",
+       "color": "deep-orange",
+       "icon": "pork"
       }
      ]
     },
@@ -106,8 +147,8 @@
      "allergens": [],
      "labels": [
       {
-       "id": 138167521,
-       "meals_id": 780647058,
+       "id": 141046152,
+       "meals_id": 799965122,
        "name": "Vegetarisk",
        "color": "teal",
        "icon": "vegetarian"
@@ -115,18 +156,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
-   "weekday": "Fredag",
-   "deviation": null,
-   "meals": []
   }
  ]
 }

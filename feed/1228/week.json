@@ -6,24 +6,24 @@
  "organizationSlug": "timra",
  "county": "Västernorrlands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Ugnspannkaka",
+     "name": "Potatisbullar med Bacon",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Ugnspannkaka",
+     "name": "Potatisbullar",
      "type": "Vegetarisk",
      "allergens": [],
      "labels": []
@@ -31,18 +31,18 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Krämig kycklinggryta med örter och kokt ris",
+     "name": "Kycklingkylett currysås med ris",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "Mexikansk grönsaksgryta med krossade tomater majs och kokt ris",
+     "name": "Vegoschnitzel med kokt ris och currysås",
      "type": "Vegetarisk",
      "allergens": [],
      "labels": []
@@ -50,18 +50,24 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
+   "deviation": "trettondagen",
+   "meals": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Panerad fisk med kokt potatis och dillmajonnäs",
+     "name": "Grönsaksbiff Caribbean med dragonsås och kokt potatis",
      "type": "Lunch",
      "allergens": [],
      "labels": []
     },
     {
-     "name": "VegoNuggets med dillmajonnäs, potatis",
+     "name": "Grönsaksbiff Caribbean med dragonsås och kokt potatis",
      "type": "Vegetarisk",
      "allergens": [],
      "labels": []
@@ -69,16 +75,23 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "nyår",
-   "meals": []
-  },
-  {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
-   "deviation": "nyår",
-   "meals": []
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklingkebabgryta med kokt ris",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Vegansk kebabgryta med tomat och kokt ris",
+     "type": "Vegetarisk",
+     "allergens": [],
+     "labels": []
+    }
+   ]
   }
  ]
 }

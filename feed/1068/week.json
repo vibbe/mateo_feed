@@ -6,38 +6,38 @@
  "organizationSlug": "varberg",
  "county": "Hallands län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köttgryta med potatis/ris",
+     "name": "Köttbullar, sås och potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138170528,
-       "meals_id": 780662698,
-       "name": "Kött",
-       "color": "red",
-       "icon": "meat"
+       "id": 141049013,
+       "meals_id": 799980926,
+       "name": "Färs",
+       "color": "deep-orange",
+       "icon": "pot"
       }
      ]
     },
     {
-     "name": "Spenatlasagne",
+     "name": "Veg bullar med sås",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 138170530,
-       "meals_id": 780662701,
+       "id": 141049014,
+       "meals_id": 799980927,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -47,53 +47,18 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stekt kyckling med potatis och gräddsås",
+     "name": "Tacofisk med potatis",
      "type": "Lunch alt1",
      "allergens": [],
      "labels": [
       {
-       "id": 138170534,
-       "meals_id": 780662709,
-       "name": "Fågel",
-       "color": "yellow",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Ärtlimpa med sås",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138170536,
-       "meals_id": 780662713,
-       "name": "Vegetariskt",
-       "color": "green",
-       "icon": "vegetarian"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskbiff med skirat smör och potatis",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 138170541,
-       "meals_id": 780662723,
+       "id": 141049018,
+       "meals_id": 799980942,
        "name": "Fisk",
        "color": "blue",
        "icon": "fish"
@@ -101,13 +66,13 @@
      ]
     },
     {
-     "name": "Grönsaksbiff",
+     "name": "Kökets vegetariska",
      "type": "Lunch alt2",
      "allergens": [],
      "labels": [
       {
-       "id": 138170542,
-       "meals_id": 780662724,
+       "id": 141049020,
+       "meals_id": 799980944,
        "name": "Vegetariskt",
        "color": "green",
        "icon": "vegetarian"
@@ -117,16 +82,80 @@
    ]
   },
   {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
+   "date": "2027-01-06",
+   "weekday": "Onsdag",
+   "deviation": "Trettondedag jul",
    "meals": []
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-07",
+   "weekday": "Torsdag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korvgryta med pasta/ris",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049023,
+       "meals_id": 799980956,
+       "name": "Korv",
+       "color": "pink",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049026,
+       "meals_id": 799980959,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Mustig grönsakssoppa med bröd",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049029,
+       "meals_id": 799980966,
+       "name": "Soppa",
+       "color": "green",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Kökets vegetariska",
+     "type": "Lunch alt2",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049030,
+       "meals_id": 799980967,
+       "name": "Vegetariskt",
+       "color": "green",
+       "icon": "vegetarian"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

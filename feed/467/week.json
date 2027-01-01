@@ -6,23 +6,35 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stängt",
+     "name": "Vegetarisk Pytt med rödbetor,",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235975,
-       "meals_id": 780640743,
+       "id": 367128475,
+       "meals_id": 799988668,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pytt i Panna med röbetor.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367128476,
+       "meals_id": 799988669,
        "name": "Mjölk"
       }
      ],
@@ -31,36 +43,23 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
-   "meals": [
-    {
-     "name": "Stängt",
-     "type": "Dagens 1",
-     "allergens": [
-      {
-       "id": 353235976,
-       "meals_id": 780640748,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ]
+   "meals": []
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Stängt",
+     "name": "Stängt.",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235977,
-       "meals_id": 780640753,
+       "id": 367128477,
+       "meals_id": 799988674,
        "name": "Mjölk"
       }
      ],
@@ -69,18 +68,35 @@
    ]
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Gott Nytt År.",
+     "name": "Rotfruktsmedaljong kokt potatis & brun sås.",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235978,
-       "meals_id": 780640759,
+       "id": 367128478,
+       "meals_id": 799988680,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Pannbiff med kokt potatis & brun sås.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367128479,
+       "meals_id": 799988682,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367128480,
+       "meals_id": 799988682,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []
@@ -88,17 +104,29 @@
    ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
    "meals": [
     {
-     "name": "God Fortsättning.",
+     "name": "Veg Schnitzel med bröd & potatis mos.",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353235979,
-       "meals_id": 780640763,
+       "id": 367128481,
+       "meals_id": 799988688,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fiskburgare med bröd & potatismos.",
+     "type": "Dagens 2",
+     "allergens": [
+      {
+       "id": 367128482,
+       "meals_id": 799988689,
        "name": "Mjölk"
       }
      ],

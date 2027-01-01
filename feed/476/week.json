@@ -6,13 +6,13 @@
  "organizationSlug": "umea",
  "county": "Västerbottens län",
  "week": {
-  "from": "2026-12-28",
-  "to": "2027-01-01"
+  "from": "2027-01-04",
+  "to": "2027-01-08"
  },
- "fetched": "2026-12-25T22:05:57+00:00",
+ "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2027-01-04",
    "weekday": "Måndag",
    "deviation": null,
    "meals": [
@@ -21,33 +21,33 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353236698,
-       "meals_id": 780641744,
+       "id": 367129268,
+       "meals_id": 799989690,
        "name": "Mjölk"
       },
       {
-       "id": 353236699,
-       "meals_id": 780641744,
+       "id": 367129269,
+       "meals_id": 799989690,
        "name": "Ägg"
       },
       {
-       "id": 353236700,
-       "meals_id": 780641744,
+       "id": 367129270,
+       "meals_id": 799989690,
        "name": "Spannmål som innehåller gluten"
       },
       {
-       "id": 353236701,
-       "meals_id": 780641744,
+       "id": 367129271,
+       "meals_id": 799989690,
        "name": "Sojabönor"
       },
       {
-       "id": 353236702,
-       "meals_id": 780641744,
+       "id": 367129272,
+       "meals_id": 799989690,
        "name": "Mandel"
       },
       {
-       "id": 353236703,
-       "meals_id": 780641744,
+       "id": 367129273,
+       "meals_id": 799989690,
        "name": "Hasselnöt"
       }
      ],
@@ -56,7 +56,7 @@
    ]
   },
   {
-   "date": "2026-12-29",
+   "date": "2027-01-05",
    "weekday": "Tisdag",
    "deviation": null,
    "meals": [
@@ -65,14 +65,14 @@
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353236704,
-       "meals_id": 780641746,
-       "name": "Mjölk"
+       "id": 367129274,
+       "meals_id": 799989693,
+       "name": "Svaveldioxid eller sulfit"
       },
       {
-       "id": 353236705,
-       "meals_id": 780641746,
-       "name": "Svaveldioxid eller sulfit"
+       "id": 367129275,
+       "meals_id": 799989693,
+       "name": "Mjölk"
       }
      ],
      "labels": []
@@ -80,17 +80,17 @@
    ]
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "weekday": "Onsdag",
    "deviation": null,
    "meals": [
     {
-     "name": "Köket väljer",
+     "name": "Lovdag",
      "type": "Dagens 1",
      "allergens": [
       {
-       "id": 353236706,
-       "meals_id": 780641748,
+       "id": 367129276,
+       "meals_id": 799989697,
        "name": "Mjölk"
       }
      ],
@@ -99,13 +99,51 @@
    ]
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-07",
    "weekday": "Torsdag",
    "deviation": null,
-   "meals": []
+   "meals": [
+    {
+     "name": "Soppa Mjukt bröd pålägg",
+     "type": "Dagens 1",
+     "allergens": [
+      {
+       "id": 367129277,
+       "meals_id": 799989701,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367129278,
+       "meals_id": 799989701,
+       "name": "Ägg"
+      },
+      {
+       "id": 367129279,
+       "meals_id": 799989701,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367129280,
+       "meals_id": 799989701,
+       "name": "Sojabönor"
+      },
+      {
+       "id": 367129281,
+       "meals_id": 799989701,
+       "name": "Mandel"
+      },
+      {
+       "id": 367129282,
+       "meals_id": 799989701,
+       "name": "Hasselnöt"
+      }
+     ],
+     "labels": []
+    }
+   ]
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-08",
    "weekday": "Fredag",
    "deviation": null,
    "meals": []
