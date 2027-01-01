@@ -5,115 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-31",
- "built": "2026-12-31T03:37:41+00:00",
+ "today": "2027-01-01",
+ "built": "2027-01-01T03:43:50+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatis- och purjolökssoppa, mjukt bröd, ost",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353230094,
-       "meals_id": 780629002,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353230095,
-       "meals_id": 780629002,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353230096,
-       "meals_id": 780629002,
-       "name": "Korn"
-      },
-      {
-       "id": 353230097,
-       "meals_id": 780629002,
-       "name": "Råg"
-      },
-      {
-       "id": 353230098,
-       "meals_id": 780629002,
-       "name": "Vete"
-      },
-      {
-       "id": 353230099,
-       "meals_id": 780629002,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353230100,
-       "meals_id": 780629002,
-       "name": "Havre"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynspudding, saftsås",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 353230104,
-       "meals_id": 780629009,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353230105,
-       "meals_id": 780629009,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Raggmunk, stekt fläsk, morötter",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353230113,
-       "meals_id": 780629015,
-       "name": "Laktos"
-      },
-      {
-       "id": 353230114,
-       "meals_id": 780629015,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353230115,
-       "meals_id": 780629015,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353230116,
-       "meals_id": 780629015,
-       "name": "Vete"
-      },
-      {
-       "id": 353230117,
-       "meals_id": 780629015,
-       "name": "Ägg"
-      },
-      {
-       "id": 353230118,
-       "meals_id": 780629015,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -191,7 +86,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -256,6 +151,81 @@
        "id": 353230210,
        "meals_id": 780629076,
        "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar, brunsås, potatis, slottsgrönsaker",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353230244,
+       "meals_id": 780629096,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353230245,
+       "meals_id": 780629096,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 353230246,
+       "meals_id": 780629096,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Äppelpaj, vaniljsås",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 353230249,
+       "meals_id": 780629103,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353230250,
+       "meals_id": 780629103,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353230251,
+       "meals_id": 780629103,
+       "name": "Vete"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kalvsylta, rödbetssallad, potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353230252,
+       "meals_id": 780629104,
+       "name": "Senap"
+      },
+      {
+       "id": 353230253,
+       "meals_id": 780629104,
+       "name": "Ägg"
+      },
+      {
+       "id": 353230254,
+       "meals_id": 780629104,
+       "name": "Mjölk"
       }
      ],
      "labels": []

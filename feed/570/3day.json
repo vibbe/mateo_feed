@@ -5,58 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-31",
- "built": "2026-12-31T03:37:41+00:00",
+ "today": "2027-01-01",
+ "built": "2027-01-01T03:43:50+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Lasagne",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353218873,
-       "meals_id": 780616818,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353218874,
-       "meals_id": 780616818,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353218875,
-       "meals_id": 780616818,
-       "name": "Senap"
-      },
-      {
-       "id": 353218876,
-       "meals_id": 780616818,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Bogfläskgryta med ris",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353218883,
-       "meals_id": 780616823,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -117,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -170,6 +122,14 @@
      "labels": []
     }
    ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
    "relative": "tomorrow",
    "missing": false
   }

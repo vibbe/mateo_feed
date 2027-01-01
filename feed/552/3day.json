@@ -5,63 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2026-12-31",
- "built": "2026-12-31T03:37:41+00:00",
+ "today": "2027-01-01",
+ "built": "2027-01-01T03:43:50+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pyttipanna serveras med rödbetor",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 353220449,
-       "meals_id": 780618983,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353220450,
-       "meals_id": 780618983,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Korv med potatismos & sås",
-     "type": " Kvällsmat",
-     "allergens": [
-      {
-       "id": 353220462,
-       "meals_id": 780618988,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353220463,
-       "meals_id": 780618988,
-       "name": "Laktos"
-      },
-      {
-       "id": 353220464,
-       "meals_id": 780618988,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353220465,
-       "meals_id": 780618988,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -106,7 +53,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -176,6 +123,38 @@
        "name": "Korn"
       }
      ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kycklinglårfilé med dijonsenapssås & klyftpotatis",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 353220567,
+       "meals_id": 780619059,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353220568,
+       "meals_id": 780619059,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Toast Skagen",
+     "type": " Kvällsmat",
+     "allergens": [],
      "labels": []
     }
    ],

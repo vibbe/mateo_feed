@@ -5,31 +5,10 @@
  "organization": "Sundsvall",
  "organizationSlug": "sundsvall",
  "county": "Västernorrlands län",
- "today": "2026-12-31",
- "built": "2026-12-31T03:37:41+00:00",
+ "today": "2027-01-01",
+ "built": "2027-01-01T03:43:50+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pannbiff med gräddsås, kokt potatis och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Korvgryta med rotfrukter, kokt potatis och grönsaker",
-     "type": "Middag",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -54,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -76,6 +55,33 @@
     },
     {
      "name": "Ananaspaj med vispad grädde",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt kycklingfilé med rödvinssås, stekt potatis och grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Gräddstuvad pytt i panna med skivade rödbetor och blandade grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Fläder- och krusbärskräm med gräddmjölk",
      "type": "Dessert",
      "allergens": [],
      "labels": []

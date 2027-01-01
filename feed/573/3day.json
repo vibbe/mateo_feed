@@ -5,63 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2026-12-31",
- "built": "2026-12-31T03:37:41+00:00",
+ "today": "2027-01-01",
+ "built": "2027-01-01T03:43:50+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fiskgratäng med tacosmak, kokt potatis",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 353223467,
-       "meals_id": 780621518,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353223468,
-       "meals_id": 780621518,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353223469,
-       "meals_id": 780621518,
-       "name": "Fisk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Gräddstuvad pytt i panna",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 353223473,
-       "meals_id": 780621522,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353223474,
-       "meals_id": 780621522,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353223475,
-       "meals_id": 780621522,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -122,7 +69,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -185,6 +132,74 @@
        "id": 353223520,
        "meals_id": 780621562,
        "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Portergryta, potatis",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 353223521,
+       "meals_id": 780621576,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353223522,
+       "meals_id": 780621576,
+       "name": "Korn"
+      },
+      {
+       "id": 353223523,
+       "meals_id": 780621576,
+       "name": "Selleri"
+      },
+      {
+       "id": 353223524,
+       "meals_id": 780621576,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353223525,
+       "meals_id": 780621576,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353223526,
+       "meals_id": 780621576,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Medelhavsbiff, paprikasås, ugnstekt potatis",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 353223528,
+       "meals_id": 780621580,
+       "name": "Selleri"
+      },
+      {
+       "id": 353223529,
+       "meals_id": 780621580,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353223530,
+       "meals_id": 780621580,
+       "name": "Mjölk"
       }
      ],
      "labels": []

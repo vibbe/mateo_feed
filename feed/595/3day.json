@@ -5,90 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2026-12-31",
- "built": "2026-12-31T03:37:41+00:00",
+ "today": "2027-01-01",
+ "built": "2027-01-01T03:43:50+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Isterband, stuvad potatis, rödbetor",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353229761,
-       "meals_id": 780628651,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353229762,
-       "meals_id": 780628651,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Ananassoppa med gräddklick",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 353229763,
-       "meals_id": 780628658,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229764,
-       "meals_id": 780628658,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Gräddstuvad pytt i panna med stekt ägg och rödbetor",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 353229767,
-       "meals_id": 780628663,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353229768,
-       "meals_id": 780628663,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353229769,
-       "meals_id": 780628663,
-       "name": "Sojabönor"
-      },
-      {
-       "id": 353229770,
-       "meals_id": 780628663,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353229771,
-       "meals_id": 780628663,
-       "name": "Ägg"
-      },
-      {
-       "id": 353229772,
-       "meals_id": 780628663,
-       "name": "Senap"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -221,7 +141,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -296,6 +216,81 @@
        "id": 353229835,
        "meals_id": 780628724,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Pocherad fisk, äggsås, potatis, gröna ärter",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 353229846,
+       "meals_id": 780628747,
+       "name": "Fisk"
+      },
+      {
+       "id": 353229847,
+       "meals_id": 780628747,
+       "name": "Ägg"
+      },
+      {
+       "id": 353229848,
+       "meals_id": 780628747,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Päronkaka med vaniljsås",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 353229853,
+       "meals_id": 780628753,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353229854,
+       "meals_id": 780628753,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Champinjoncrepes med kall sås och grönsallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 353229865,
+       "meals_id": 780628761,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 353229866,
+       "meals_id": 780628761,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353229867,
+       "meals_id": 780628761,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353229868,
+       "meals_id": 780628761,
+       "name": "Ägg"
       }
      ],
      "labels": []

@@ -5,69 +5,10 @@
  "organization": "Vaxholm",
  "organizationSlug": "vaxholm",
  "county": "Stockholms län",
- "today": "2026-12-31",
- "built": "2026-12-31T03:37:41+00:00",
+ "today": "2027-01-01",
+ "built": "2027-01-01T03:43:50+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatisbullar serveras med lingonsylt",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 353227638,
-       "meals_id": 780625572,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 138164444,
-       "meals_id": 780625572,
-       "name": "Potatis",
-       "color": "yellow",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Smoothie med knäckebröd",
-     "type": "Mellanmål",
-     "allergens": [
-      {
-       "id": 353227644,
-       "meals_id": 780625578,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353227645,
-       "meals_id": 780625578,
-       "name": "Råg"
-      },
-      {
-       "id": 353227646,
-       "meals_id": 780625578,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": [
-      {
-       "id": 138164445,
-       "meals_id": 780625578,
-       "name": "Mellanmål",
-       "color": "green",
-       "icon": null
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -80,12 +21,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

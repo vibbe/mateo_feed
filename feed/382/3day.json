@@ -5,115 +5,10 @@
  "organization": "Vilhelmina",
  "organizationSlug": "vilhelmina",
  "county": "Västerbottens län",
- "today": "2026-12-31",
- "built": "2026-12-31T03:37:41+00:00",
+ "today": "2027-01-01",
+ "built": "2027-01-01T03:43:50+00:00",
  "fetched": "2026-12-25T22:05:57+00:00",
  "days": [
-  {
-   "date": "2026-12-30",
-   "weekday": "Onsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Potatis- och purjolökssoppa, mjukt bröd, ost",
-     "type": "Måltid 1",
-     "allergens": [
-      {
-       "id": 353227017,
-       "meals_id": 780624907,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 353227018,
-       "meals_id": 780624907,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353227019,
-       "meals_id": 780624907,
-       "name": "Korn"
-      },
-      {
-       "id": 353227020,
-       "meals_id": 780624907,
-       "name": "Råg"
-      },
-      {
-       "id": 353227021,
-       "meals_id": 780624907,
-       "name": "Vete"
-      },
-      {
-       "id": 353227022,
-       "meals_id": 780624907,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353227023,
-       "meals_id": 780624907,
-       "name": "Havre"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Raggmunk, stekt fläsk, morötter",
-     "type": "Måltid 2",
-     "allergens": [
-      {
-       "id": 353227028,
-       "meals_id": 780624911,
-       "name": "Laktos"
-      },
-      {
-       "id": 353227029,
-       "meals_id": 780624911,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353227030,
-       "meals_id": 780624911,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 353227031,
-       "meals_id": 780624911,
-       "name": "Vete"
-      },
-      {
-       "id": 353227032,
-       "meals_id": 780624911,
-       "name": "Ägg"
-      },
-      {
-       "id": 353227033,
-       "meals_id": 780624911,
-       "name": "Selleri"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Risgrynspudding, saftsås",
-     "type": "Måltid 3 efterrätt",
-     "allergens": [
-      {
-       "id": 353227038,
-       "meals_id": 780624918,
-       "name": "Mjölk"
-      },
-      {
-       "id": 353227039,
-       "meals_id": 780624918,
-       "name": "Ägg"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2026-12-31",
    "weekday": "Torsdag",
@@ -191,7 +86,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -256,6 +151,81 @@
        "id": 353227082,
        "meals_id": 780624958,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lördag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttbullar, brunsås, potatis, slottsgrönsaker",
+     "type": "Måltid 1",
+     "allergens": [
+      {
+       "id": 353227095,
+       "meals_id": 780624972,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353227096,
+       "meals_id": 780624972,
+       "name": "Sojabönor "
+      },
+      {
+       "id": 353227097,
+       "meals_id": 780624972,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Kalvsylta, rödbetssallad, potatis",
+     "type": "Måltid 2",
+     "allergens": [
+      {
+       "id": 353227098,
+       "meals_id": 780624974,
+       "name": "Senap"
+      },
+      {
+       "id": 353227099,
+       "meals_id": 780624974,
+       "name": "Ägg"
+      },
+      {
+       "id": 353227100,
+       "meals_id": 780624974,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Äppelpaj, vaniljsås",
+     "type": "Måltid 3 efterrätt",
+     "allergens": [
+      {
+       "id": 353227101,
+       "meals_id": 780624978,
+       "name": "Mjölk"
+      },
+      {
+       "id": 353227102,
+       "meals_id": 780624978,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 353227103,
+       "meals_id": 780624978,
+       "name": "Vete"
       }
      ],
      "labels": []
