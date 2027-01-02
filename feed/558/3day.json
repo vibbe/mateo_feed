@@ -5,80 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Fisk- och skaldjurssoppa med aioli",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 367130707,
-       "meals_id": 799991742,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 367130708,
-       "meals_id": 799991742,
-       "name": "Ägg"
-      },
-      {
-       "id": 367130709,
-       "meals_id": 799991742,
-       "name": "Fisk"
-      },
-      {
-       "id": 367130710,
-       "meals_id": 799991742,
-       "name": "Kräftdjur"
-      },
-      {
-       "id": 367130711,
-       "meals_id": 799991742,
-       "name": "Blötdjur"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Vaniljpannacotta",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 367130712,
-       "meals_id": 799991745,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fläskfilé med potatisgratäng och rödvinssky",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 367130713,
-       "meals_id": 799991746,
-       "name": "Mjölk"
-      },
-      {
-       "id": 367130714,
-       "meals_id": 799991746,
-       "name": "Svaveldioxid eller sulfit"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -146,7 +76,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -241,6 +171,91 @@
        "id": 367130736,
        "meals_id": 799991767,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Korvstroganoff ris potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 367130737,
+       "meals_id": 799991773,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367130738,
+       "meals_id": 799991773,
+       "name": "Senap"
+      },
+      {
+       "id": 367130739,
+       "meals_id": 799991773,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Fruktcocktail med vispad grädde",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 367130740,
+       "meals_id": 799991776,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Panerad skärgårdstorsk med remouladsås och kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 367130741,
+       "meals_id": 799991777,
+       "name": "Vete"
+      },
+      {
+       "id": 367130742,
+       "meals_id": 799991777,
+       "name": "Fisk"
+      },
+      {
+       "id": 367130743,
+       "meals_id": 799991777,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367130744,
+       "meals_id": 799991777,
+       "name": "Senap"
+      },
+      {
+       "id": 367130745,
+       "meals_id": 799991777,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367130746,
+       "meals_id": 799991777,
+       "name": "Ägg"
+      },
+      {
+       "id": 367130747,
+       "meals_id": 799991777,
+       "name": "Svaveldioxid eller sulfit"
       }
      ],
      "labels": []

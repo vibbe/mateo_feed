@@ -5,53 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Pastrami med potatisgratäng, bearnaisesås och grönsaker",
-     "type": "Lunch alt 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141046949,
-       "meals_id": 799970222,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Erbjuds ej",
-     "type": "Lunch alt 2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Mintpäron med vispad grädde",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141046950,
-       "meals_id": 799970231,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -92,7 +49,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -128,6 +85,49 @@
       {
        "id": 141046954,
        "meals_id": 799970287,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kalops med kokt potatis, inlagd rödbeta och grönsaker",
+     "type": "Lunch alt 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046955,
+       "meals_id": 799970299,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Erbjuds ej",
+     "type": "Lunch alt 2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Morotskaka med frosting",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046957,
+       "meals_id": 799970311,
        "name": "Dessert & fikabröd",
        "color": "deep-orange",
        "icon": "dessert"

@@ -5,47 +5,10 @@
  "organization": "Varberg",
  "organizationSlug": "varberg",
  "county": "Hallands län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "FÖRRÄTT: 2 sorters krustader, räkröra- & svampfyllning",
-     "type": "Lunch alt1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141049842,
-       "meals_id": 799985448,
-       "name": "Tillbehör",
-       "color": "blue",
-       "icon": "pot"
-      }
-     ]
-    },
-    {
-     "name": "Lax med kall romsås och potatiskaka",
-     "type": "Lunch alt2",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141049843,
-       "meals_id": 799985451,
-       "name": "Fisk",
-       "color": "blue",
-       "icon": "fish"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -66,7 +29,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -85,6 +48,29 @@
        "name": "Fågel",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Söndagsstek med gräddsås och kokt potatis",
+     "type": "Lunch alt1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141049846,
+       "meals_id": 799985463,
+       "name": "Kött",
+       "color": "red",
+       "icon": "meat"
       }
      ]
     }

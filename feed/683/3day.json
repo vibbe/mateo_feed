@@ -5,81 +5,10 @@
  "organization": "Mölndal - vård och omsorg\n",
  "organizationSlug": "molndal-ao",
  "county": "Västra Götalands län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Rödlöksmarinerad kyckling med madeira sås",
-     "type": "Lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141047079,
-       "meals_id": 799970815,
-       "name": "Fågel",
-       "color": "amber",
-       "icon": "chicken"
-      }
-     ]
-    },
-    {
-     "name": "Klyftpotatis",
-     "type": "Tillbehör lunch 1",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141047080,
-       "meals_id": 799970819,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Varma grönsaker",
-     "type": "Varma grönsaker",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141047081,
-       "meals_id": 799970822,
-       "name": "Tillbehör",
-       "color": "blue-gray",
-       "icon": null
-      }
-     ]
-    },
-    {
-     "name": "Chokladmoussetårta",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141047082,
-       "meals_id": 799970827,
-       "name": "Dessert",
-       "color": "yellow",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Skaldjurspaj, 2 sorters ost, kex och vindruvor",
-     "type": "Kvällsmål",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -148,7 +77,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -276,6 +205,99 @@
       {
        "id": 141047111,
        "meals_id": 799970934,
+       "name": "Chark",
+       "color": "deep-orange",
+       "icon": null
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Schnitzel med rödvinssås",
+     "type": "Lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141047117,
+       "meals_id": 799970960,
+       "name": "Gris",
+       "color": "pink",
+       "icon": "pork"
+      }
+     ]
+    },
+    {
+     "name": "Stekt potatis",
+     "type": "Tillbehör lunch 1",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141047120,
+       "meals_id": 799970968,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Gröna grönsaker",
+     "type": "Varma grönsaker",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141047121,
+       "meals_id": 799970972,
+       "name": "Tillbehör",
+       "color": "blue-gray",
+       "icon": null
+      }
+     ]
+    },
+    {
+     "name": "Drottning mousse",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141047124,
+       "meals_id": 799970977,
+       "name": "Dessert",
+       "color": "yellow",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Italiensk kycklingsoppa med bröd",
+     "type": "Kvällsmål",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141047125,
+       "meals_id": 799970983,
+       "name": "Soppa",
+       "color": "brown",
+       "icon": "soup"
+      }
+     ]
+    },
+    {
+     "name": "Två korv med bröd",
+     "type": "Veckans kvällsalternativ",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141047126,
+       "meals_id": 799970986,
        "name": "Chark",
        "color": "deep-orange",
        "icon": null

@@ -5,57 +5,10 @@
  "organization": "Kävlinge Omsorg",
  "organizationSlug": "kavlinge",
  "county": "Skåne län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Carbonara med pasta",
-     "type": " Lunch dagens",
-     "allergens": [
-      {
-       "id": 367112732,
-       "meals_id": 799967678,
-       "name": "Mjölk"
-      },
-      {
-       "id": 367112733,
-       "meals_id": 799967678,
-       "name": "Laktos"
-      },
-      {
-       "id": 367112734,
-       "meals_id": 799967678,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 367112735,
-       "meals_id": 799967678,
-       "name": "Senap"
-      },
-      {
-       "id": 367112736,
-       "meals_id": 799967678,
-       "name": "Sojabönor "
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Nyårs meny",
-     "type": " Kvällsmat",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -126,7 +79,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -155,6 +108,74 @@
      "name": "Toast Skagen",
      "type": " Kvällsmat",
      "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stek med svampsås & potatis",
+     "type": " Lunch dagens",
+     "allergens": [
+      {
+       "id": 367112803,
+       "meals_id": 799967784,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367112804,
+       "meals_id": 799967784,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367112805,
+       "meals_id": 799967784,
+       "name": "Laktos"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Stekt inlagd sill med hovmästarsås och potatis",
+     "type": " Kvällsmat",
+     "allergens": [
+      {
+       "id": 367112806,
+       "meals_id": 799967788,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367112807,
+       "meals_id": 799967788,
+       "name": "Senap"
+      },
+      {
+       "id": 367112808,
+       "meals_id": 799967788,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367112809,
+       "meals_id": 799967788,
+       "name": "Vete"
+      },
+      {
+       "id": 367112810,
+       "meals_id": 799967788,
+       "name": "Fisk"
+      },
+      {
+       "id": 367112811,
+       "meals_id": 799967788,
+       "name": "Spannmål som innehåller gluten"
+      }
+     ],
      "labels": []
     }
    ],

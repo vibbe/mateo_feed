@@ -5,37 +5,10 @@
  "organization": "Härjedalen",
  "organizationSlug": "harjedalen",
  "county": "Jämtlands län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": [
-    {
-     "name": "Oxfilé från Härjedalen serveras med potatisgratäng, bearnaise och rödvinssås",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Skavgryta med champinjoner, soltorkade tomater och klyftpotatis",
-     "type": "Lunch alternativ2",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Varmkorv serveras med mos och majonnäsgurka",
-     "type": "Middag",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -60,7 +33,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -82,6 +55,33 @@
     },
     {
      "name": "Grönsaksbiff serveras med potatis, grönsaker och kall sås",
+     "type": "Middag",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Slottsstek med gräddsås och kokt potatis",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Blodpudding serveras med bacon",
+     "type": "Lunch alternativ2",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Flötgröt",
      "type": "Middag",
      "allergens": [],
      "labels": []

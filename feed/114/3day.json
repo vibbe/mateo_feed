@@ -5,37 +5,10 @@
  "organization": "Uppsala",
  "organizationSlug": "uppsala",
  "county": "Uppsala län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": [
-    {
-     "name": "Nyårsafton lunch med förrätt",
-     "type": "Lunch dagens husman",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Nyårsafton grön lunch med förrätt",
-     "type": "Dagens gröna",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Hallon- och yoghurtswiss med maränger",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -60,12 +33,20 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
    "date": "2027-01-02",
    "weekday": "Lördag",
+   "deviation": null,
+   "meals": [],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
    "deviation": null,
    "meals": [],
    "relative": "tomorrow",

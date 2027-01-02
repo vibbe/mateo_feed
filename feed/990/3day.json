@@ -5,61 +5,10 @@
  "organization": "Östhammar",
  "organizationSlug": "osthammar",
  "county": "Uppsala län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Krustader med skagenröra. Pastrami med potatisgratäng, bearnaisesås och grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141046491,
-       "meals_id": 799967797,
-       "name": "Fisk & skaldjur",
-       "color": "light-blue",
-       "icon": "fish"
-      }
-     ]
-    },
-    {
-     "name": "Mintpäron med vispad grädde",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141046493,
-       "meals_id": 799967802,
-       "name": "Dessert & fikabröd",
-       "color": "deep-orange",
-       "icon": "dessert"
-      }
-     ]
-    },
-    {
-     "name": "Ostpaj med blandsallad och dressing",
-     "type": "Middag",
-     "allergens": [],
-     "labels": [
-      {
-       "id": 141046495,
-       "meals_id": 799967808,
-       "name": "Äggrätter",
-       "color": "yellow",
-       "icon": "egg"
-      }
-     ]
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -108,7 +57,7 @@
      ]
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -155,6 +104,57 @@
        "name": "Kyckling",
        "color": "yellow",
        "icon": "chicken"
+      }
+     ]
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kalops med kokt potatis, inlagd rödbeta och grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046514,
+       "meals_id": 799967899,
+       "name": "Nötkött",
+       "color": "red",
+       "icon": "meat"
+      }
+     ]
+    },
+    {
+     "name": "Konserverad frukt med vispad grädde",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046515,
+       "meals_id": 799967908,
+       "name": "Dessert & fikabröd",
+       "color": "deep-orange",
+       "icon": "dessert"
+      }
+     ]
+    },
+    {
+     "name": "Omelette med sparrisstuvning, kokt potatis och grönsaker",
+     "type": "Middag",
+     "allergens": [],
+     "labels": [
+      {
+       "id": 141046516,
+       "meals_id": 799967911,
+       "name": "Äggrätter",
+       "color": "yellow",
+       "icon": "egg"
       }
      ]
     }

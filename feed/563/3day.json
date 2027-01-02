@@ -5,43 +5,10 @@
  "organization": "Älvkarleby",
  "organizationSlug": "alvkarleby",
  "county": "Uppsala län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Krämig räksoppa",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Nyårstårta",
-     "type": "Efterrätt",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Helstekt fläskfilé med bearnaisesås, efterrätt: cheesecake med björnbär",
-     "type": "Middag",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Potatisgratäng",
-     "type": "Serveras med",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -78,7 +45,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -107,6 +74,39 @@
     {
      "name": "Kokt potatis",
      "type": "Serveras med",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Köttfärslimpa med champinjonsås",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Örtstekt kulpotatis",
+     "type": "Serveras med",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Ostkaka med (sylt)",
+     "type": "Efterrätt",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Spenatsoppa med ägghalva",
+     "type": "Middag",
      "allergens": [],
      "labels": []
     }

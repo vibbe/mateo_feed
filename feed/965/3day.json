@@ -5,31 +5,10 @@
  "organization": "Aneby",
  "organizationSlug": "aneby",
  "county": "Jönköpings län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": "Nyårsafton",
-   "meals": [
-    {
-     "name": "Förrätt: Hummersoppa toppad med färskost, Helstekt fläskfilé med hasselbackspotatis, rödvinsås och smörslungade grönsaker",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Vit chokladpannacotta med hallonsås",
-     "type": "Dessert",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -48,7 +27,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -64,6 +43,27 @@
     },
     {
      "name": "*Chokladtoscakaka",
+     "type": "Dessert",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Burgundisk köttgryta med kokt potatis och varma grönsaker",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "*Ugnsstekta kaneläpplen med vaniljsås",
      "type": "Dessert",
      "allergens": [],
      "labels": []

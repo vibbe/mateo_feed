@@ -5,43 +5,10 @@
  "organization": "Gävle",
  "organizationSlug": "gavle",
  "county": "Gävleborgs län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Jordärtskockssoppa, Skinkstek, bearnaisesås, potatiskaka, grönsallad, Pannacotta, bärcouli",
-     "type": "Lunch",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Jordärtskockssoppa, Quornfilé, bearnaisesås, potatiskaka, grönsallad, Pannacotta, bärcouli",
-     "type": "Lunch vegetarisk",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Ost- och skinkpaj med Rhode Islandsås och sallad",
-     "type": "Middag",
-     "allergens": [],
-     "labels": []
-    },
-    {
-     "name": "Spenat- och salladsostpaj med Rhode Islandsås och sallad",
-     "type": "Middag veg",
-     "allergens": [],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -72,7 +39,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -100,6 +67,39 @@
     },
     {
      "name": "Raggmunk med keso, lingonsylt och varm grönsak",
+     "type": "Middag veg",
+     "allergens": [],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Havets Wallenbergare med brynt smör, potatismos, rårörda lingon och varm grönsak",
+     "type": "Lunch",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Kökets färsbiff med brynt smör, potatismos, rårörda lingon och varm grönsak",
+     "type": "Lunch vegetarisk",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Potatis- och purjolökssoppa med ugnspannkaka och sylt",
+     "type": "Middag",
+     "allergens": [],
+     "labels": []
+    },
+    {
+     "name": "Potatis- och purjolökssoppa med ugnspannkaka och sylt",
      "type": "Middag veg",
      "allergens": [],
      "labels": []

@@ -5,105 +5,10 @@
  "organization": "Umeå",
  "organizationSlug": "umea",
  "county": "Västerbottens län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Krämig fisksoppa med räkor, aioli och mjukt bröd",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 367123840,
-       "meals_id": 799979261,
-       "name": "Fisk"
-      },
-      {
-       "id": 367123841,
-       "meals_id": 799979261,
-       "name": "Kräftdjur"
-      },
-      {
-       "id": 367123842,
-       "meals_id": 799979261,
-       "name": "Blötdjur"
-      },
-      {
-       "id": 367123843,
-       "meals_id": 799979261,
-       "name": "Mjölk"
-      },
-      {
-       "id": 367123844,
-       "meals_id": 799979261,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 367123845,
-       "meals_id": 799979261,
-       "name": "Ägg"
-      },
-      {
-       "id": 367123846,
-       "meals_id": 799979261,
-       "name": "Vete"
-      },
-      {
-       "id": 367123847,
-       "meals_id": 799979261,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 367123848,
-       "meals_id": 799979261,
-       "name": "Råg"
-      },
-      {
-       "id": 367123849,
-       "meals_id": 799979261,
-       "name": "Korn"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Pannacotta med bärkompott",
-     "type": "Dessert",
-     "allergens": [
-      {
-       "id": 367123850,
-       "meals_id": 799979266,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fläskfilé med skysås och potatisgratäng",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 367123851,
-       "meals_id": 799979271,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 367123852,
-       "meals_id": 799979271,
-       "name": "Mjölk"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -191,7 +96,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -271,6 +176,86 @@
        "id": 367123875,
        "meals_id": 799979328,
        "name": "Korn"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Stekt kycklinglårfilé med dragonsås och stekt potatis",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 367123876,
+       "meals_id": 799979342,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367123877,
+       "meals_id": 799979342,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367123878,
+       "meals_id": 799979342,
+       "name": "Senap"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Stekta äpplen med vaniljsås",
+     "type": "Dessert",
+     "allergens": [
+      {
+       "id": 367123879,
+       "meals_id": 799979345,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Ugnsbakad kummel med pankotäcke, kall dillsås och kokt potatis",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 367123880,
+       "meals_id": 799979353,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367123881,
+       "meals_id": 799979353,
+       "name": "Ägg"
+      },
+      {
+       "id": 367123882,
+       "meals_id": 799979353,
+       "name": "Senap"
+      },
+      {
+       "id": 367123883,
+       "meals_id": 799979353,
+       "name": "Svaveldioxid eller sulfit"
+      },
+      {
+       "id": 367123884,
+       "meals_id": 799979353,
+       "name": "Fisk"
+      },
+      {
+       "id": 367123885,
+       "meals_id": 799979353,
+       "name": "Vete"
       }
      ],
      "labels": []

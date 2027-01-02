@@ -5,73 +5,10 @@
  "organization": "Arvidsjaur",
  "organizationSlug": "arvidsjaur",
  "county": "Norrbottens län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Wallenbergare Gräddsås potatismos Lax snittar",
-     "type": "Lunch ML",
-     "allergens": [
-      {
-       "id": 367115816,
-       "meals_id": 799970693,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 367115817,
-       "meals_id": 799970693,
-       "name": "Mjölk"
-      },
-      {
-       "id": 367115818,
-       "meals_id": 799970693,
-       "name": "Ägg"
-      },
-      {
-       "id": 367115819,
-       "meals_id": 799970693,
-       "name": "Vete"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Fläskfile pepparsås potatisgratäng",
-     "type": "Middag ML",
-     "allergens": [
-      {
-       "id": 367115821,
-       "meals_id": 799970699,
-       "name": "Mjölk"
-      },
-      {
-       "id": 367115822,
-       "meals_id": 799970699,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 367115823,
-       "meals_id": 799970699,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 367115824,
-       "meals_id": 799970699,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -137,7 +74,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -200,6 +137,64 @@
        "id": 367115844,
        "meals_id": 799970726,
        "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Lasagne",
+     "type": "Lunch ML",
+     "allergens": [
+      {
+       "id": 367115857,
+       "meals_id": 799970746,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367115858,
+       "meals_id": 799970746,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367115859,
+       "meals_id": 799970746,
+       "name": "Senap"
+      },
+      {
+       "id": 367115860,
+       "meals_id": 799970746,
+       "name": "Sojabönor"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Äggakaka",
+     "type": "Middag ML",
+     "allergens": [
+      {
+       "id": 367115861,
+       "meals_id": 799970749,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367115862,
+       "meals_id": 799970749,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367115863,
+       "meals_id": 799970749,
+       "name": "Ägg"
       }
      ],
      "labels": []

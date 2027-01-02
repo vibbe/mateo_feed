@@ -5,145 +5,10 @@
  "organization": "Heby",
  "organizationSlug": "heby",
  "county": "Uppsala län",
- "today": "2027-01-01",
- "built": "2027-01-01T22:47:15+00:00",
+ "today": "2027-01-02",
+ "built": "2027-01-02T01:48:33+00:00",
  "fetched": "2027-01-01T22:47:15+00:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weekday": "Torsdag",
-   "deviation": null,
-   "meals": [
-    {
-     "name": "Nyårssupé",
-     "type": "Lunch",
-     "allergens": [
-      {
-       "id": 367122295,
-       "meals_id": 799977270,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 367122296,
-       "meals_id": 799977270,
-       "name": "Senap"
-      },
-      {
-       "id": 367122297,
-       "meals_id": 799977270,
-       "name": "Mjölk"
-      },
-      {
-       "id": 367122298,
-       "meals_id": 799977270,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 367122299,
-       "meals_id": 799977270,
-       "name": "Sojabönor"
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Päronhalva med after eight och glass",
-     "type": "Efterrätt",
-     "allergens": [
-      {
-       "id": 367122308,
-       "meals_id": 799977273,
-       "name": "Laktos"
-      },
-      {
-       "id": 367122309,
-       "meals_id": 799977273,
-       "name": "Mjölk"
-      },
-      {
-       "id": 367122310,
-       "meals_id": 799977273,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 367122311,
-       "meals_id": 799977273,
-       "name": "Ägg"
-      },
-      {
-       "id": 367122312,
-       "meals_id": 799977273,
-       "name": "Nötter"
-      },
-      {
-       "id": 367122313,
-       "meals_id": 799977273,
-       "name": "Jordnötter "
-      }
-     ],
-     "labels": []
-    },
-    {
-     "name": "Smörgåstårta och cider",
-     "type": "Middag",
-     "allergens": [
-      {
-       "id": 367122321,
-       "meals_id": 799977281,
-       "name": "Spannmål som innehåller gluten"
-      },
-      {
-       "id": 367122322,
-       "meals_id": 799977281,
-       "name": "Vete"
-      },
-      {
-       "id": 367122323,
-       "meals_id": 799977281,
-       "name": "Råg"
-      },
-      {
-       "id": 367122324,
-       "meals_id": 799977281,
-       "name": "Senap"
-      },
-      {
-       "id": 367122325,
-       "meals_id": 799977281,
-       "name": "Ägg"
-      },
-      {
-       "id": 367122326,
-       "meals_id": 799977281,
-       "name": "Mjölk"
-      },
-      {
-       "id": 367122327,
-       "meals_id": 799977281,
-       "name": "Svaveldioxid eller sulfit"
-      },
-      {
-       "id": 367122328,
-       "meals_id": 799977281,
-       "name": "Blötdjur"
-      },
-      {
-       "id": 367122329,
-       "meals_id": 799977281,
-       "name": "Fisk"
-      },
-      {
-       "id": 367122330,
-       "meals_id": 799977281,
-       "name": "Kräftdjur"
-      }
-     ],
-     "labels": []
-    }
-   ],
-   "relative": "yesterday",
-   "missing": false
-  },
   {
    "date": "2027-01-01",
    "weekday": "Fredag",
@@ -221,7 +86,7 @@
      "labels": []
     }
    ],
-   "relative": "today",
+   "relative": "yesterday",
    "missing": false
   },
   {
@@ -291,6 +156,71 @@
        "id": 367122393,
        "meals_id": 799977330,
        "name": "Ägg"
+      }
+     ],
+     "labels": []
+    }
+   ],
+   "relative": "today",
+   "missing": false
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Söndag",
+   "deviation": null,
+   "meals": [
+    {
+     "name": "Kerolsk gryta, potatis, broccoli",
+     "type": "Lunch",
+     "allergens": [
+      {
+       "id": 367122414,
+       "meals_id": 799977344,
+       "name": "Spannmål som innehåller gluten"
+      },
+      {
+       "id": 367122415,
+       "meals_id": 799977344,
+       "name": "Senap"
+      },
+      {
+       "id": 367122416,
+       "meals_id": 799977344,
+       "name": "Mjölk"
+      },
+      {
+       "id": 367122417,
+       "meals_id": 799977344,
+       "name": "Svaveldioxid eller sulfit"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Chokladpudding med vispad grädde",
+     "type": "Efterrätt",
+     "allergens": [
+      {
+       "id": 367122419,
+       "meals_id": 799977345,
+       "name": "Mjölk"
+      }
+     ],
+     "labels": []
+    },
+    {
+     "name": "Gertruds rotfruktslåda med falukorv och grönsallad",
+     "type": "Middag",
+     "allergens": [
+      {
+       "id": 367122420,
+       "meals_id": 799977347,
+       "name": "Selleri"
+      },
+      {
+       "id": 367122421,
+       "meals_id": 799977347,
+       "name": "Mjölk"
       }
      ],
      "labels": []
